@@ -8,3 +8,6 @@ audio_src.zip
 tools/twemoji/
 __pycache__/
 .claude/settings.local.json
+# API 키 파일 (절대 GitHub에 올리지 않음)
+.env
+.env.*
