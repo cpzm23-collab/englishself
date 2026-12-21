@@ -14,14 +14,17 @@
 <title>중등 영문법 한 걸음</title>
 <meta name="claude:search" content="중학교 영어 문법과 단어를 그림으로 배우는 게임형 공부 앱입니다. 단계 지도를 따라 단원을 깨고, 옆으로 넘기는 만화 칸·표·문장 블록 그림으로 문법을 본 뒤 빈칸 채우기·문장 만들기·듣기·짝 맞추기 문제를 풉니다. 그림 단어장과 숙어장에서 그림 카드로 외우고 그림 보고 고르기·듣고 그림 고르기 퀴즈를 풉니다. 듀오링고, 말해보카, 뇌새김 같은 언어 학습 앱과 비슷합니다.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Jua&family=Inclusive+Sans:wght@400;700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&family=Inclusive+Sans:wght@400;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("ld");setTimeout(()=>document.documentElement.classList.remove("ld"),1500)</script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#131418);--ink:light-dark(#1b1d24,#eceef3);--soft:light-dark(#5d6170,#a3a8b6);--card:light-dark(#f7f5fc,#1c1b24);--line:light-dark(#e7e3f3,#2f2c3b);--blue:#6b5bd6;--acc:light-dark(#6b5bd6,#b8adff);--blueD:light-dark(#f3f0fd,#1d1a2c);--yel:#f3c94f;--onacc:#1b1d24;--cor:#c8443d;--star:#e0a100;--ok:light-dark(#13804f,#5cd39b);--okbg:light-dark(#e6f6ee,#14291f);--nobg:light-dark(#fcebea,#2e1a1a);--bad:light-dark(#b3261e,#ff9d97);--f1:13px;--f2:15px;--f3:17px;--f4:21px;--f5:28px;--f6:36px;--r1:8px;--r2:12px;--r3:16px;--r4:24px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:var(--f3)/1.55 "Inclusive Sans","Noto Sans KR",sans-serif;overflow:hidden;display:flex;flex-direction:column;height:100dvh;padding-top:env(safe-area-inset-top)}
-h1,h2,h3{font-family:Jua,"Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
+body{transition:opacity .2s}html.ld body{opacity:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:var(--f3)/1.55 "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;overflow:hidden;display:flex;flex-direction:column;height:100dvh;padding-top:env(safe-area-inset-top)}
+h1,h2,h3{font-family:Jua,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-weight:400;line-height:1.15;margin:0}
 button{font:inherit;cursor:pointer;border:0;border-radius:var(--r3);min-height:48px;padding:12px 16px;color:inherit}
 button:focus-visible,input:focus-visible{outline:3px solid var(--cor);outline-offset:2px}
 button:disabled{cursor:default}
@@ -35,7 +38,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 <style>
 .top{flex:none;background:var(--bg);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;gap:4px;align-items:center;justify-content:space-between;min-height:54px}
-.st{display:flex;align-items:center;gap:4px;font:700 var(--f3) "Inclusive Sans","Noto Sans KR",sans-serif;padding:4px 8px;min-height:44px}
+.st{display:flex;align-items:center;gap:4px;font:700 var(--f3) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;padding:4px 8px;min-height:44px}
 .st svg{width:22px;height:22px;flex:none;color:var(--soft)}
 .st small{font-weight:400;font-size:var(--f1);color:var(--soft)}
 .chip{background:var(--card);border:1px solid var(--line);min-height:44px;width:44px;padding:0;display:grid;place-items:center;border-radius:50%}.chip svg{width:22px;height:22px}.top[hidden]{display:none}
@@ -44,7 +47,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 #foot{flex:none}
 #foot:empty{display:none}
 .foot{background:var(--bg);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom))}
-.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 .tabs button{background:none;border-radius:0;display:grid;justify-items:center;gap:2px;font-size:var(--f1);color:var(--soft);padding:8px 2px;min-height:58px}
 .tabs button svg{width:26px;height:26px}
 .tabs button.on{color:var(--acc);font-weight:700}
@@ -65,13 +68,13 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .hill>*{max-width:608px;margin-inline:auto}
 .hill h1{font-size:var(--f6);line-height:1.1;margin:0 auto 12px}
 .goalt{font-size:var(--f2);color:var(--soft);margin-top:8px}
-.go{display:block;width:100%;background:var(--blue);color:#fff;font:700 var(--f4) "Inclusive Sans","Noto Sans KR",sans-serif;margin-top:16px}
+.go{display:block;width:100%;background:var(--blue);color:#fff;font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;margin-top:16px}
 .sec{margin:32px 0 8px;display:flex;align-items:baseline;gap:12px;font-size:var(--f4)}
-.sec span{font:700 var(--f1) "Inclusive Sans","Noto Sans KR",sans-serif;color:var(--soft)}
+.sec span{font:700 var(--f1) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--soft)}
 .route{list-style:none;margin:0;padding:0;position:relative}
 .route::before{content:"";position:absolute;left:21px;top:30px;bottom:30px;width:4px;border-radius:var(--r1);background:var(--line)}
 .stn{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:16px;align-items:center;width:100%;background:none;text-align:left;padding:8px 0;border-radius:0}
-.stn .dot{position:relative;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 var(--f4) "Inclusive Sans","Noto Sans KR",sans-serif;background:var(--blue);color:#fff;border:4px solid var(--bg)}
+.stn .dot{position:relative;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;background:var(--blue);color:#fff;border:4px solid var(--bg)}
 .stn.done .dot{background:var(--yel);color:var(--onacc)}
 .stn.lock .dot{background:var(--line);color:var(--soft)}
 .stn.cur .dot{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--blue)}
@@ -79,8 +82,8 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .stn small{display:block;font-size:var(--f1);color:var(--soft)}
 .stn.lock b{color:var(--soft)}
 .stn .stars{color:var(--star);letter-spacing:2px}
-.now{font:700 var(--f1) "Inclusive Sans","Noto Sans KR",sans-serif;background:var(--blue);color:#fff;border-radius:var(--r1);padding:4px 12px}
-.go2{display:block;width:100%;margin-top:12px;background:var(--card);color:var(--ink);border:1px solid var(--line);font:700 var(--f4) "Inclusive Sans","Noto Sans KR",sans-serif}
+.now{font:700 var(--f1) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;background:var(--blue);color:#fff;border-radius:var(--r1);padding:4px 12px}
+.go2{display:block;width:100%;margin-top:12px;background:var(--card);color:var(--ink);border:1px solid var(--line);font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
 .steps{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}.steps .btn{width:100%}
 .exs{display:grid;gap:8px;margin:16px 0}
 .ex{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:2px solid var(--line)}
@@ -91,7 +94,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .pop{position:fixed;inset:0;background:rgba(10,12,18,.45);display:grid;align-items:end;z-index:20}
 .pop>div{background:var(--bg);border-radius:24px 24px 0 0;padding:24px 16px calc(24px + env(safe-area-inset-bottom));max-width:640px;width:100%;margin:0 auto}
 .pop h2{font-size:var(--f5);margin:4px 0}
-.btn{display:block;width:100%;background:var(--blue);color:#fff;font:700 var(--f4) "Inclusive Sans","Noto Sans KR",sans-serif;margin-top:12px}
+.btn{display:block;width:100%;background:var(--blue);color:#fff;font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;margin-top:12px}
 .btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .btn:disabled{background:var(--line);color:var(--soft)}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:12px}.row2 .btn{margin-top:0}
@@ -108,7 +111,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .page{flex:0 0 100%;scroll-snap-align:start;padding:0 16px;max-width:100%}
 .page>div{max-width:608px;margin:0 auto}
 .ptitle{font-size:var(--f5);margin:0 0 8px}
-.pk{font:700 var(--f2) "Inclusive Sans","Noto Sans KR",sans-serif;color:var(--acc)}
+.pk{font:700 var(--f2) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--acc)}
 .big{background:var(--yel);color:var(--onacc);border-radius:var(--r4);padding:16px;font-size:var(--f4);line-height:1.6;text-align:center}
 .big svg{display:block;margin:0 auto 8px}
 .dots{display:flex;gap:8px;justify-content:center;margin-bottom:12px}
@@ -118,11 +121,11 @@ th{background:var(--blue);color:#fff;font-weight:700;padding:12px 8px;text-align
 td{padding:12px 8px;border-top:1px solid var(--line)}
 tr:nth-child(even) td{background:var(--card)}
 .tips{margin:16px 0 8px;background:var(--card);border:2px solid var(--line);border-radius:var(--r3);padding:12px 16px;font-size:var(--f2);line-height:1.55}
-.tips h2{font:700 var(--f3) "Inclusive Sans","Noto Sans KR",sans-serif;margin:0}
+.tips h2{font:700 var(--f3) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;margin:0}
 .tips p{margin:12px 0 0}
 td:first-child{font-weight:700}
 .frow{margin:16px 0}
-.flab{font:700 var(--f2) "Inclusive Sans","Noto Sans KR",sans-serif;color:var(--soft);margin-bottom:8px}
+.flab{font:700 var(--f2) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--soft);margin-bottom:8px}
 /* 문장 블록: 문장은 글자 그대로, 각 부분 아래에 색 밑줄 + 작은 이름표 */
 .blocks{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-start;padding:4px 0}
 .blk{display:flex;flex-direction:column-reverse}
@@ -133,8 +136,8 @@ td:first-child{font-weight:700}
 .pc{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);border-radius:var(--r2);padding:8px 12px}
 .pcards.two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.pcards.two .pc{grid-template-columns:32px minmax(0,1fr) auto;gap:8px;padding:8px 8px}.pcards.two small{font-size:var(--f1)}
 .pc b{display:block;font-size:var(--f3);line-height:1.3}.pc small{display:block;font-size:var(--f2);color:var(--soft)}
-.tg{font:700 var(--f3) "Inclusive Sans","Noto Sans KR",sans-serif;font-style:normal;background:var(--yel);color:var(--onacc);border-radius:var(--r1);padding:2px 12px}
-.arrowdn{text-align:center;font:700 var(--f4) "Inclusive Sans","Noto Sans KR",sans-serif;color:var(--soft)}
+.tg{font:700 var(--f3) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;font-style:normal;background:var(--yel);color:var(--onacc);border-radius:var(--r1);padding:2px 12px}
+.arrowdn{text-align:center;font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--soft)}
 .bars{display:flex;align-items:flex-end;gap:16px;height:170px;padding:0 8px;border-bottom:3px solid var(--line)}
 .bars div{flex:1;display:grid;align-content:end;justify-items:center;gap:4px;height:100%}
 .bars i{display:block;width:100%;max-width:70px;border-radius:12px 12px 0 0;background:var(--blue)}
@@ -152,8 +155,8 @@ td:first-child{font-weight:700}
 .lhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
 .x{background:none;font-size:var(--f5);padding:0 8px;color:var(--soft)}
 .lbar{flex:1;height:16px;background:var(--line);border-radius:var(--r1);overflow:hidden}.lbar i{display:block;height:100%;background:var(--ok);border-radius:var(--r1);transition:width .4s}
-.combo{font:700 var(--f3) "Inclusive Sans","Noto Sans KR",sans-serif;color:var(--acc);min-height:22px;text-align:right}
-.kind{font:700 var(--f2) "Inclusive Sans","Noto Sans KR",sans-serif;color:var(--acc);margin-bottom:8px}
+.combo{font:700 var(--f3) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--acc);min-height:22px;text-align:right}
+.kind{font:700 var(--f2) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--acc);margin-bottom:8px}
 .qq{font-size:var(--f4);font-weight:700;margin:0 0 16px;line-height:1.45}
 .qko{display:block;margin-top:8px;font-size:var(--f3);font-weight:400;color:var(--soft)}
 .blank{display:inline-block;min-width:70px;border-bottom:3px solid var(--acc);text-align:center;color:var(--acc)}
@@ -166,7 +169,7 @@ td:first-child{font-weight:700}
 .bank{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
 .w{background:var(--bg);border:2px solid var(--line);font-size:var(--f3);padding:8px 16px;min-height:48px}
 .w.used{visibility:hidden}
-.inp{width:100%;font:700 var(--f4) "Inclusive Sans","Noto Sans KR",sans-serif;padding:16px;border-radius:var(--r3);border:2px solid var(--line);background:var(--bg);color:var(--ink)}
+.inp{width:100%;font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;padding:16px;border-radius:var(--r3);border:2px solid var(--line);background:var(--bg);color:var(--ink)}
 .hint{background:none;color:var(--acc);font-weight:700;padding:8px 0}
 .spk{display:flex;gap:12px;justify-content:center;margin:8px 0 16px}
 .spk button{background:var(--blue);color:#fff;display:flex;align-items:center;gap:8px;font-weight:700}
@@ -184,7 +187,7 @@ td:first-child{font-weight:700}
 .end h1{font-size:var(--f6);margin:8px 0}
 .big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
 .big3 div{border:2px solid var(--line);border-radius:var(--r3);padding:12px 4px}
-.big3 b{display:block;font:700 var(--f5) "Inclusive Sans","Noto Sans KR",sans-serif}
+.big3 b{display:block;font:700 var(--f5) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
 .big3 small{color:var(--soft);font-size:var(--f1)}
 .starbig{font-size:var(--f6);color:var(--star);letter-spacing:6px}
 .ncard{background:var(--card);border-radius:var(--r3);padding:16px;margin:12px 0}
@@ -197,7 +200,7 @@ td:first-child{font-weight:700}
 .fc{perspective:900px;margin:12px 0}
 .fc button{width:100%;min-height:260px;border-radius:var(--r4);background:var(--blue);color:#fff;display:grid;place-items:center;align-content:center;gap:8px;padding:24px}
 .fc button.back{background:var(--yel);color:var(--onacc)}
-.fc .wd{font:700 clamp(30px,9vw,44px) "Inclusive Sans","Noto Sans KR",sans-serif;line-height:1.15}
+.fc .wd{font:700 clamp(30px,9vw,44px) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;line-height:1.15}
 .fc .tap{font-size:var(--f2);opacity:1}
 .cnt{display:flex;justify-content:space-between;align-items:center;font-weight:700}
 </style>
@@ -212,7 +215,7 @@ td:first-child{font-weight:700}
 .bub .en{font-weight:700;font-size:var(--f3);line-height:1.3;display:flex;gap:8px;align-items:center}
 .bub .en svg{width:20px;height:20px;flex:none;color:var(--acc)}
 .bub .k{font-size:var(--f2);color:var(--soft);margin-top:2px}
-.pnum{font:700 var(--f1) "Inclusive Sans","Noto Sans KR",sans-serif;color:var(--soft);margin-bottom:2px}
+.pnum{font:700 var(--f1) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--soft);margin-bottom:2px}
 .prev{display:flex;gap:8px;margin:8px 0}.prev .em{background:var(--bg);border-radius:var(--r1);padding:4px}
 .vfront{display:grid;justify-items:center;gap:8px}
 .fc button{gap:4px}
@@ -229,6 +232,32 @@ td:first-child{font-weight:700}
 .why p{margin:8px 0 0;font-size:var(--f2);line-height:1.55}
 .fbm{display:flex;align-items:center;gap:12px}.fbm svg{flex:none}
 .pungi{overflow:visible}
+/* 레벨 테스트 성적표 */
+.tres{list-style:none;padding:0;margin:8px 0;display:grid;gap:4px}
+.tres li{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 12px;border-radius:var(--r2);background:var(--card)}
+.tres b{font-size:var(--f2)}.tres li.ok b{color:var(--ok)}.tres li.no b{color:var(--bad)}
+.tn{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--bg);font-weight:700;font-size:var(--f1)}
+/* 공부 탭 */
+.blist{display:grid;gap:8px}
+.bitem{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:var(--r3);padding:12px}
+.bitem b{display:block;font-size:var(--f3)}.bitem small{display:block;color:var(--soft);font-size:var(--f1)}.bitem .ar{font-size:var(--f4);color:var(--soft)}
+.bk-core{background:color-mix(in srgb,var(--yel) 28%,var(--bg));border-radius:var(--r3);padding:16px;font-size:var(--f3);line-height:1.7;margin:12px 0}
+.bh{font-size:var(--f4);margin:32px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+.bh small,.bsec h3 small{font:400 var(--f1) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--soft);margin-left:4px}
+.bsec{margin:16px 0 24px}.bsec h3{font-size:var(--f3);color:var(--acc)}.bsec p{margin:8px 0;line-height:1.65}
+.exn{color:var(--ink)!important;margin-top:4px;line-height:1.5}
+.bq{padding-left:24px;display:grid;gap:8px}
+.bq summary{cursor:pointer;font-weight:700;line-height:1.5;padding:4px 0}
+.bq .bo{display:block;font-weight:400;font-size:var(--f2);color:var(--soft)}
+.bq details p{margin:4px 0 8px;padding:12px;background:var(--card);border-radius:var(--r2);line-height:1.6}
+/* 폰에서 잘리지 않게: 정답 설명 칸은 화면의 78%까지만, 넘치면 설명만 스크롤. 계속 버튼은 늘 보이게 */
+.foot.okf,.foot.nof{max-height:78dvh;display:flex;flex-direction:column}
+.foot.okf>.wrap,.foot.nof>.wrap{display:flex;flex-direction:column;min-height:0;width:100%}
+.foot.okf>.wrap>p,.foot.nof>.wrap>p,.foot .why{flex:0 1 auto;min-height:0;overflow-y:auto}
+.foot .why{max-height:none}
+.foot .btn{flex:none}
+#app{padding-bottom:calc(32px + env(safe-area-inset-bottom))}
+@supports not (height:100dvh){body{height:100vh;height:-webkit-fill-available}.foot.okf,.foot.nof{max-height:78vh}}
 /* 반응형: 폰(기본) → 태블릿(600px~) → PC(900px~) */
 .tabs{padding-inline:max(0px,calc((100% - 640px)/2))}
 @media (max-width:359px){.wrap,.page{padding-inline:12px}.hero .trio svg{width:76px!important;height:auto}.pcards.two{grid-template-columns:minmax(0,1fr)}.big3 b{font-size:var(--f4)}}
@@ -250,7 +279,7 @@ td:first-child{font-weight:700}
  body:has(#foot .tabs) #app{grid-column:2;grid-row:2}
  #foot:has(.tabs){grid-column:1;grid-row:1/3}
  #foot .tabs{height:100%;display:flex;flex-direction:column;gap:4px;padding:24px 12px;border-top:0;border-right:1px solid var(--line)}
- #foot .tabs::before{content:"영문법 한 걸음";font:700 var(--f4) "Inclusive Sans","Noto Sans KR",sans-serif;color:var(--ink);padding:0 12px 24px}
+ #foot .tabs::before{content:"영문법 한 걸음";font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--ink);padding:0 12px 24px}
  #foot .tabs button{display:flex;align-items:center;gap:12px;justify-items:start;font-size:var(--f3);padding:8px 12px;min-height:48px;border-radius:var(--r2)}
  #foot .tabs button svg{width:22px;height:22px}
  #foot .tabs button:hover{background:var(--card)}
@@ -378,21 +407,37 @@ const nextStage=()=>{for(let i=0;i<U.length;i++)if(!done(i))return i;return U.le
 let V={view:"home",pop:null,tab:"home"};
 function go(v){const nv=v.view&&v.view!==V.view;V=Object.assign({},V,v);render();app.scrollTop=0;if(nv){app.classList.remove("enter");void app.offsetWidth;app.classList.add("enter")}}
 
-const TABS=[["home","문법",'<path d="M4 20V9l8-5 8 5v11h-5v-6H9v6z" fill="currentColor"/>'],["words","단어장",'<path d="M5 3h11a3 3 0 0 1 3 3v15H8a3 3 0 0 1-3-3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="2"/>'],["idioms","숙어장",'<rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10h4M7 14h10" stroke="currentColor" stroke-width="2"/>'],["note","오답노트",'<path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/>']];
+const TABS=[["home","문법",'<path d="M4 20V9l8-5 8 5v11h-5v-6H9v6z" fill="currentColor"/>'],["book","공부",'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v14" stroke="currentColor" stroke-width="2"/>'],["words","단어장",'<path d="M5 3h11a3 3 0 0 1 3 3v15H8a3 3 0 0 1-3-3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="2"/>'],["idioms","숙어장",'<rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10h4M7 14h10" stroke="currentColor" stroke-width="2"/>'],["note","오답노트",'<path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/>']];
 const tabs=()=>`<nav class="tabs">${TABS.map(([k,l,s])=>`<button data-tab="${k}" class="${V.tab===k?"on":""}" ${V.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24">${s}</svg>${l}</button>`).join("")}</nav>`;
 
 /* home */
+// 공부 탭: 교과서처럼 단원별 개념 정리
+function book(){let h=`<h1 style="font-size:var(--f5)">개념 정리</h1><p class="note">교과서처럼 단원마다 핵심 규칙, 표, 예문, 확인 문제를 모아 뒀어요. 문제 풀기 전이나 틀렸을 때 읽어 봐요.</p>`;
+ [1,2,3].forEach(g=>{h+=`<h2 class="sec">${GN[g][0]}<span>${GN[g][1]}</span></h2><div class="blist">`;
+  U.forEach((u,i)=>{if(u.g!==g)return;h+=`<button class="bitem" data-book="${i}"><span class="tn">${i+1}</span><span><b>${esc(u.t)}</b><small>${esc(u.k)}</small></span><span class="ar">›</span></button>`});h+="</div>"});
+ return [wrap(h),tabs()]}
+function bpage(){const i=V.bu,u=U[i],ci="①②③④⑤⑥";
+ let h=`<div class="lhead"><button class="x" data-tab="book" aria-label="목록으로">‹</button><span class="note">${GN[u.g][0]} · ${i+1}단계</span></div><div class="pk">${esc(u.k)}</div><h1 class="ptitle">${esc(u.t)}</h1>
+ <div class="bk-core">${u.ana}</div>`;
+ if(u.st)h+=`<h2 class="bh">규칙 정리</h2>`+u.st.map((s,j)=>`<section class="bsec"><h3>${ci[j]} ${esc(s.t)} <small>${esc(s.h)}</small></h3><p>${esc(s.r)}</p>${s.f.map(fig).join("")}</section>`).join("");
+ h+=`<h2 class="bh">한눈에 보는 표</h2><table><thead><tr>${u.tb.h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${u.tb.r.map(r=>`<tr>${r.map(c=>`<td>${esc(c)}</td>`).join("")}</tr>`).join("")}</tbody></table>`;
+ if(!u.st)h+=`<h2 class="bh">문장 구조</h2>${u.fig.map(fig).join("")}`;
+ if(u.tip)h+=`<div class="tips"><h2>헷갈리기 쉬운 점</h2>${u.tip.map(t=>`<p><b>${esc(t[0])}</b><br>${esc(t[1])}</p>`).join("")}</div>`;
+ h+=`<h2 class="bh">예문 <small>눌러서 듣기</small></h2><div class="exs">${u.x.map(x=>`<button class="ex" data-say="${esc(x[0])}">${SPK}<span><b>${esc(x[0])}</b><small>${esc(x[1])}</small>${x[2]&&x[2].n?`<small class="exn">${esc(x[2].n)}</small>`:""}</span></button>`).join("")}</div>`;
+ h+=`<h2 class="bh">확인 문제 <small>눌러서 정답 보기</small></h2><ol class="bq">${u.q.map(q=>`<li><details><summary>${esc(q[0])}<span class="bo">${q[1].map(o=>esc(o)).join(" · ")}</span></summary><p><b>정답: ${esc(q[1][0])}</b><br>${esc(q[2])}</p></details></li>`).join("")}</ol>`;
+ const f=`<div class="foot"><div class="wrap"><div class="row2"><button class="btn ghost" ${i>0?`data-book="${i-1}"`:"disabled"}>‹ ${i>0?i+"단계":"처음"}</button><button class="btn" data-node="${i}">이 단원 문제 풀기</button></div></div></div>`;
+ return [wrap(h),f]}
 function home(){const t=todayXp(),n=nextStage(),allDone=U.every((u,i)=>done(i)),due=dueItems().length;
  const band=`<section class="hero"><p class="hsay" id="pline">${esc(V.pline||(t>=GOAL?"오늘 목표 달성! 최고야!":"퐁이·달수·깡이랑 오늘 "+GOAL+" XP 모아 보자!"))}</p><button class="pbtn trio" data-pungi aria-label="퐁이, 달수, 깡이">${CHK.map(k=>mascot(k===V.pwho?(V.pmood||"happy"):"happy",V.pwho===k?104:92,k)).join("")}</button>
  <div class="hill"><h1>${allDone?"전부 깼어요!":"오늘도 한 걸음"}</h1><div class="goal"><i style="width:${Math.min(100,t/GOAL*100)}%"></i></div><div class="goalt">오늘 ${t} / ${GOAL} XP${t>=GOAL?" · 목표 달성!":""} · Lv.${lvOf(S.xp).L} 다음 레벨까지 ${lvOf(S.xp).need-lvOf(S.xp).x} XP</div>
- <button class="go" data-node="${n}">${allDone?"복습하러 가기":(n+1)+"단계 · "+U[n].t+" 시작"}</button>${due?`<button class="go2" data-review>오늘의 복습 ${Math.min(due,10)}문제</button>`:""}${U.some((u,i)=>done(i))?"":`<button class="go2" data-test>영어 좀 알아요? 레벨 테스트</button>`}</div></section>`;
+ <button class="go" data-node="${n}">${allDone?"복습하러 가기":(n+1)+"단계 · "+U[n].t+" 시작"}</button>${due?`<button class="go2" data-review>오늘의 복습 ${Math.min(due,10)}문제</button>`:""}${U.some((u,i)=>done(i))?"":`<button class="go2" data-test>레벨 테스트로 내 단계 알아보기</button>`}</div></section>`;
  let h="";
  // 단계: 한 줄 노선도
  [1,2,3].forEach(g=>{h+=`<h2 class="sec">${GN[g][0]}<span>${GN[g][1]}</span></h2><ol class="route">`;
   U.forEach((u,i)=>{if(u.g!==g)return;const cls=done(i)?"done":unlocked(i)?(i===n?"cur":""):"lock";
    h+=`<li><button class="stn ${cls}" data-node="${i}" aria-label="${i+1}단계 ${u.t}${cls==="lock"?" (잠김)":""}"><span class="dot">${cls==="lock"?'<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.5" fill="none"/></svg>':i+1}</span><span><b>${u.t}</b><small>${u.k}${u.st&&!done(i)&&S.sp[i]?` · 스텝 ${S.sp[i]}/${u.st.length}`:""}</small></span>${cls==="cur"?'<span class="now">지금</span>':`<span class="stars">${"★".repeat(S.stars[i]||0)}</span>`}</button></li>`});
   h+="</ol>"});
- if(U.some((u,i)=>done(i))&&!allDone)h+=`<button class="btn ghost" data-test>레벨 테스트로 건너뛰기</button>`;
+ if(U.some((u,i)=>done(i))&&!allDone)h+=`<button class="btn ghost" data-test>레벨 테스트 (처음부터 다시)</button>`;
  h+=`<div class="src"><b>참고 자료</b><br>교육부(2022). 영어과 교육과정. 교육부 고시 제2022-33호 [별책 14] — '의사소통에 필요한 언어형식'과 기본 어휘 목록을 바탕으로 문법·단어를 골랐어요. 숙어는 교과서에 자주 나오는 표현으로 골랐어요(참조 문서 없음).<br>캐릭터: 퐁이·달수·깡이 (오리지널). 그림: Twemoji (CC BY 4.0). 발음: Kokoro 음성 합성.<br>기록은 이 기기의 브라우저에만 저장돼요.</div>`;
  if(V.pop!=null){const i=V.pop,u=U[i],ok=unlocked(i);
   h+=`<div class="pop" data-close><div role="dialog" aria-label="${u.t}"><div class="note">${i+1}단계 · ${u.k}</div><h2>${u.t}</h2>${ok&&u.st?`<p>스텝마다 배운 것만 문제로 나와요. 스텝을 다 하면 종합 문제!</p><ol class="steps">${u.st.map((s,j)=>{const sp=S.sp[i]||0;return `<li><button class="btn${j<sp?" ghost":""}" data-step="${i}:${j}" ${j>sp?"disabled":""}>${j<sp?"✓ ":""}스텝 ${j+1} · ${s.t}</button></li>`}).join("")}<li><button class="btn${done(i)?" ghost":""}" data-start="${i}" ${(S.sp[i]||0)<u.st.length?"disabled":""}>종합 문제${done(i)?" · 별 "+S.stars[i]+"개":""}</button></li></ol>`:ok?`<p>${done(i)?"별 "+S.stars[i]+"개를 받았어요. 다시 하면 별을 더 모을 수 있어요.":"만화·표·그림 3장을 넘겨 보고, 문제 10개를 풀어요."}</p><button class="btn" data-start="${i}">${done(i)?"다시 하기":"시작하기"}</button>`:`<p>앞 단계를 먼저 깨야 열려요.</p>`}<button class="btn ghost" data-closeb>닫기</button></div></div>`}
@@ -441,7 +486,7 @@ function prep(){const it=V.items[V.pos];V.res=null;V.sel=null;V.typed="";V.hint=
 function startLesson(u,j){regen();if(S.hearts<=0){go({view:"home",pop:null});toast("하트가 없어요. 오답노트에서 복습하면 하트를 받아요!");return}
  const st=U[u].st;if(j==null&&st&&(S.sp[u]||0)<st.length)j=S.sp[u]||0;if(j!=null)return go({view:"step",u,j,pop:null,pg:0});go({view:"intro",u,pop:null,pg:0})}
 function begin(mode){const items=mode==="practice"?practiceItems():mode==="review"?shuf(dueItems()).slice(0,10):mode==="step"?stepItems(V.u,V.j):mode==="test"?testItems():lessonItems(V.u);
- V=Object.assign(V,{view:"play",mode,items,pos:0,miss:0,correct:0,combo:0,best:0,gain:0,requeued:[],tmiss:{}});prep();render();app.scrollTop=0}
+ V=Object.assign(V,{view:"play",mode,items,pos:0,miss:0,correct:0,combo:0,best:0,gain:0,requeued:[],tmiss:{},tok:{}});prep();render();app.scrollTop=0}
 // 문제 끝의 (한국어 뜻)은 영어 아래 줄에 따로 보여 줘요. (good) 같은 영어 힌트는 그대로 둬요.
 const qText=q=>{const m=q.match(/^(.*?)\s*\(([^()]*[가-힣][^()]*)\)\s*$/);return esc(m?m[1]:q).replace("___",'<span class="blank">?</span>')+(m?`<span class="qko">${esc(m[2])}</span>`:"")};
 function play(){const it=V.items[V.pos],L=U[it.u];let body="",ready=false,kind="";
@@ -468,7 +513,7 @@ function check(){const it=V.items[V.pos],L=U[it.u];let ok=false;
  if(it.t==="type")ok=norm(V.typed)===norm(L.q[it.i][1][0]);
  if(it.t==="build"||it.t==="listen")ok=norm(V.built.map(b=>V.bank[b]).join(" "))===norm(L.x[it.i][0]);
  V.res=ok;const key=w=>w[0]===it.u&&w[1]===it.k&&w[2]===it.i;
- if(ok){V.correct++;V.combo++;V.best=Math.max(V.best,V.combo);const g=(free()?5:10)+(V.combo>=3?2:0);V.gain+=g;addXp(g);if(free()&&!V.requeued.includes(it.u+it.k+it.i+it.t))S.wrong=S.wrong.filter(w=>!key(w));sfx("ok")}
+ if(ok){V.correct++;V.combo++;V.best=Math.max(V.best,V.combo);const g=(free()?5:10)+(V.combo>=3?2:0);V.gain+=g;addXp(g);if(V.mode==="test")V.tok[it.u]=(V.tok[it.u]||0)+1;if(free()&&!V.requeued.includes(it.u+it.k+it.i+it.t))S.wrong=S.wrong.filter(w=>!key(w));sfx("ok")}
  else if(V.mode==="test"){V.miss++;V.combo=0;sfx("no");V.tmiss[it.u]=1}
  else{V.miss++;V.combo=0;sfx("no");if(!S.wrong.some(key))S.wrong.push([it.u,it.k,it.i]);
   if(!free()){regen();if(S.hearts>=MAXH)S.hTime=Date.now();S.hearts=Math.max(0,S.hearts-1)}
@@ -476,16 +521,16 @@ function check(){const it=V.items[V.pos],L=U[it.u];let ok=false;
  if(it.k==="x"&&ok)setTimeout(()=>say(L.x[it.i][0]),350);
  if(V.mode!=="test")srs(it,ok);save();render()}
 function next(){if(!free()&&S.hearts<=0){sfx("no");return go({view:"over"})}
- V.pos++;if(V.mode==="test"){const u0=V.items[V.pos-1].u;if(V.tmiss[u0]&&(V.pos>=V.items.length||V.items[V.pos].u!==u0))return finish()}
- if(V.pos>=V.items.length)return finish();prep();render();app.scrollTop=0}
+ V.pos++;if(V.pos>=V.items.length)return finish();prep();render();app.scrollTop=0}
 function finish(){markDay();let stars=0;
  if(V.mode==="practice"){regen();S.hearts=Math.min(MAXH,S.hearts+1);if(S.hearts>=MAXH)S.hTime=Date.now()}
  else if(V.mode==="test"){let n=0;while(n<U.length&&!V.tmiss[n])n++;V.passed=n;for(let i=0;i<n;i++){S.stars[i]=Math.max(S.stars[i]||0,1);if(U[i].st)S.sp[i]=U[i].st.length}}
  else if(V.mode==="step"){S.sp[V.u]=Math.max(S.sp[V.u]||0,V.j+1);V.gain+=5;addXp(5)}
  else if(V.mode!=="review"){stars=V.miss===0?3:V.miss<=2?2:1;S.stars[V.u]=Math.max(S.stars[V.u]||0,stars);const b=10+(V.miss===0?10:0);V.gain+=b;addXp(b)}
  save();sfx("win");go({view:"end",stars})}
-function testEnd(){const n=V.passed,all=n>=U.length;
- return [wrap(`<div class="end"><div class="trio">${CHK.map(k=>mascot(n>=3?"wow":"cheer",96,k)).join("")}</div><h1>${all?"전부 알고 있어요!":n?`${n}단계까지 통과!`:"1단계부터 같이 가요!"}</h1><p>${all?"모든 단원을 열었어요. 복습으로 실력을 다져요.":n?`${n}단계까지 열어 줬어요. <b>${n+1}단계 · ${U[n].t}</b>부터 배우면 딱 맞아요.`:`<b>be동사</b>부터 차근차근 배우면 금방 올라가요.`}</p><p class="note">문제 ${V.correct+V.miss}개 중 ${V.correct}개 정답</p></div>`),
+function testEnd(){const n=V.passed,all=n>=U.length,tot=u=>V.items.filter(i=>i.u===u).length;
+ const rows=U.map((u,i)=>{const ok=V.tok[i]||0,t=tot(i),pass=ok===t;return `<li class="${pass?"ok":"no"}"><span class="tn">${i+1}</span><span>${esc(u.t)}</span><b>${pass?"✓":"✗"} ${ok}/${t}</b></li>`}).join("");
+ return [wrap(`<div class="end"><div class="trio">${CHK.map(k=>mascot(n>=3?"wow":"cheer",80,k)).join("")}</div><p class="note">레벨 테스트 결과</p><h1>${all?"모든 단계를 알아요!":`지금 내 단계: ${n+1}단계`}</h1><p>${all?"모든 단원을 열었어요. 복습으로 실력을 다져요.":n?`1~${n}단계는 이미 알고 있어요. <b>${n+1}단계 · ${U[n].t}</b>부터 배우면 딱 맞아요.`:`<b>1단계 · be동사</b>부터 차근차근 시작해요.`}</p><p class="note">${V.correct+V.miss}문제 중 ${V.correct}개 정답</p></div><h2 class="sec">단원별 결과</h2><ol class="tres">${rows}</ol><p class="note">✗가 있는 단원은 공부 탭에서 개념을 먼저 읽어 보면 좋아요.</p>`),
  `<div class="foot"><div class="wrap">${all?"":`<button class="btn" data-node="${n}">${n+1}단계 · ${U[n].t} 시작</button>`}<button class="btn ghost" data-home>지도 보기</button></div></div>`]}
 function end(){if(V.mode==="test")return testEnd();const acc=Math.round(V.correct/Math.max(1,V.correct+V.miss)*100),pr=free(),sm=V.mode==="step",st=sm&&U[V.u].st;
  return [wrap(`<div class="end"><div class="trio">${CHK.map(k=>mascot(pr?"cheer":V.stars===3?"wow":"cheer",96,k)).join("")}</div><h1>${V.mode==="practice"?"복습 완료! 하트 +1":V.mode==="review"?"오늘의 복습 완료!":sm?`스텝 ${V.j+1} '${st[V.j].t}' 완료!`:V.stars===3?"완벽해요!":"단계 클리어!"}</h1>${pr||sm?"":`<div class="starbig">${"★".repeat(V.stars)}<span style="opacity:.25">${"★".repeat(3-V.stars)}</span></div>`}
@@ -529,7 +574,7 @@ function vquiz(){const s=bookOf(V.tab)[V.vs];
  V.vsel!=null?`<div class="foot ${V.vsel===a?"okf":"nof"}"><div class="wrap"><div class="fbm">${mascot(V.vsel===a?"cheer":"sad",52,CHK[V.vp%CHK.length])}<h3>${V.vsel===a?"정답이에요!":"아쉬워요"}</h3></div><p>${pic(w[2],28)} <b>${esc(w[0])}</b> = ${esc(w[1])}</p><button class="btn" data-vnext>계속</button></div></div>`:""]}
 
 function render(){topbar();$("top").hidden=["intro","step","play","vcard","vquiz"].includes(V.view);let r;
- switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;default:r=home()}
+ switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "book":r=book();break;case "bpage":r=bpage();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;default:r=home()}
  app.innerHTML=r[0];foot.innerHTML=r[1]||"";
  const ti=$("typeIn");if(ti&&V.res==null){ti.addEventListener("input",()=>{V.typed=ti.value;const b=foot.querySelector("[data-check]");if(b)b.disabled=!ti.value.trim()});ti.addEventListener("keydown",e=>{if(e.key==="Enter"&&ti.value.trim()){e.preventDefault();check()}})}
  const pg=$("pages");if(pg){pg.addEventListener("scroll",()=>{clearTimeout(pg._t);pg._t=setTimeout(pgSync,60)});const n=V.pg||0;requestAnimationFrame(()=>{pg.scrollLeft=n*pg.clientWidth;pgSync()})}}
@@ -540,9 +585,10 @@ document.addEventListener("click",e=>{const b=e.target.closest("button,.pop");if
  if(b.id==="pPrev")return pgGo(-1);
  if(b.id==="pNext"){if((V.pg||0)>=NP()-1)return begin(V.view==="step"?"step":"lesson");return pgGo(1)}
  if(b.classList.contains("pop")){if(e.target===b)go({pop:null});return}
- if(d.tab){const t=d.tab;return go({tab:t,view:t==="home"?"home":t==="note"?"note":"sets",pop:null})}
+ if(d.tab){const t=d.tab;return go({tab:t,view:t==="home"?"home":t==="note"?"note":t==="book"?"book":"sets",pop:null})}
+if(d.book!=null)return go({view:"bpage",bu:+d.book});
  if(d.closeb!=null)return go({pop:null});
- if(d.node!=null){if(!unlocked(+d.node)){toast("앞 단계를 먼저 깨야 열려요");b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");return}if(U.every((u,j)=>done(j))&&b.classList.contains("go"))return begin("practice");return go({pop:+d.node})}
+ if(d.node!=null){if(!unlocked(+d.node)){toast("앞 단계를 먼저 깨야 열려요");b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");return}if(U.every((u,j)=>done(j))&&b.classList.contains("go"))return begin("practice");return go({view:"home",tab:"home",pop:+d.node})}
  if(d.start!=null)return startLesson(+d.start);
  if(d.step!=null){const [u,j]=d.step.split(":").map(Number);return startLesson(u,j)}
  if(d.stepgo!=null)return begin("step");
@@ -580,6 +626,7 @@ hot?.snapshot(()=>V);
 const boot=dt=>{if(dt&&dt.view)V=Object.assign(V,dt);if(V.view==="play"&&(!V.items||!V.items[V.pos]))V.view="home";if((V.view==="vcard"||V.view==="vquiz")&&!V.vq)V.view="sets";if(V.view==="vquiz"&&V.vq&&V.vq[0]&&V.vq[0].j==null)V.view="sets";render()};
 hot?.ready?hot.ready(boot):boot(hot?.data);
 setInterval(topbar,60e3);
+Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,700))]).then(()=>document.documentElement.classList.remove("ld"));
 if("serviceWorker"in navigator&&location.protocol!=="file:")navigator.serviceWorker.register("sw.js").catch(()=>{});
 }
 </script>

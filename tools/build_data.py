@@ -50,6 +50,9 @@ for B in (W, I):
         for x in l:
             texts.add(x[0]); texts.add(x[3])
 aud = {t: "a/" + hashlib.md5(t.encode()).hexdigest()[:10] + ".mp3" for t in sorted(texts)}
+# 소리 파일이 없는 문장은 연결하지 않아요 → 앱이 바로 휴대폰 음성으로 읽어 줘요 (--audio로 만들 때는 모두 연결)
+if "--audio" not in sys.argv:
+    aud = {t: f for t, f in aud.items() if os.path.exists(f"{OUT}/audio_src/{f[2:]}")}
 print("texts", len(texts))
 D["AUD"] = aud
 js = "window.DATA=" + json.dumps(D, ensure_ascii=False).replace("<", "\\u003c") + ";\nwindow.PICS=" + json.dumps(pics, ensure_ascii=False) + ";\n"
