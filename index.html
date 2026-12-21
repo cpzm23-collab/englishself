@@ -94,6 +94,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .pop{position:fixed;inset:0;background:rgba(10,12,18,.45);display:grid;align-items:end;z-index:20}
 .pop>div{background:var(--bg);border-radius:24px 24px 0 0;padding:24px 16px calc(24px + env(safe-area-inset-bottom));max-width:640px;width:100%;margin:0 auto}
 .pop h2{font-size:var(--f5);margin:4px 0}
+.pop>div{position:relative}.popx{position:absolute;top:8px;right:8px;min-width:44px;min-height:44px}
 .btn{display:block;width:100%;background:var(--blue);color:#fff;font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;margin-top:12px}
 .btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line)}
 .btn:disabled{background:var(--line);color:var(--soft)}
@@ -447,7 +448,7 @@ function home(){const t=todayXp(),n=nextStage(),allDone=U.every((u,i)=>done(i)),
  if(U.some((u,i)=>done(i))&&!allDone)h+=`<button class="btn ghost" data-test>레벨 테스트 (처음부터 다시)</button>`;
  h+=`<div class="src"><b>참고 자료</b><br>교육부(2022). 영어과 교육과정. 교육부 고시 제2022-33호 [별책 14] — '의사소통에 필요한 언어형식'과 기본 어휘 목록을 바탕으로 문법·단어를 골랐어요. 숙어는 교과서에 자주 나오는 표현으로 골랐어요(참조 문서 없음).<br>캐릭터: 퐁이·달수·깡이 (오리지널). 그림: Twemoji (CC BY 4.0). 발음: Kokoro 음성 합성, 발음기호: Free Dictionary API (위키낱말사전, CC BY-SA). 추가 예문: Tatoeba (tatoeba.org, CC BY 2.0 FR).<br>기록은 이 기기의 브라우저에만 저장돼요.</div>`;
  if(V.pop!=null){const i=V.pop,u=U[i],ok=unlocked(i);
-  h+=`<div class="pop" data-close><div role="dialog" aria-label="${u.t}"><div class="note">${i+1}단계 · ${u.k}</div><h2>${u.t}</h2>${ok&&u.st?`<p>스텝마다 배운 것만 문제로 나와요. 스텝을 다 하면 종합 문제!</p><ol class="steps">${u.st.map((s,j)=>{const sp=S.sp[i]||0;return `<li><button class="btn${j<sp?" ghost":""}" data-step="${i}:${j}" ${j>sp?"disabled":""}>${j<sp?"✓ ":""}스텝 ${j+1} · ${s.t}</button></li>`}).join("")}<li><button class="btn${done(i)?" ghost":""}" data-start="${i}" ${(S.sp[i]||0)<u.st.length?"disabled":""}>종합 문제${done(i)?" · 별 "+S.stars[i]+"개":""}</button></li></ol>`:ok?`<p>${done(i)?"별 "+S.stars[i]+"개를 받았어요. 다시 하면 별을 더 모을 수 있어요.":"만화·표·그림 3장을 넘겨 보고, 문제 10개를 풀어요."}</p><button class="btn" data-start="${i}">${done(i)?"다시 하기":"시작하기"}</button>`:`<p>앞 단계를 먼저 깨야 열려요.</p>`}<button class="btn ghost" data-closeb>닫기</button></div></div>`}
+  h+=`<div class="pop" data-close><div role="dialog" aria-label="${u.t}"><button class="x popx" data-closeb aria-label="닫기">×</button><div class="note">${i+1}단계 · ${u.k}</div><h2>${u.t}</h2>${ok&&u.st?`<p>스텝마다 배운 것만 문제로 나와요. 스텝을 다 하면 종합 문제!</p><ol class="steps">${u.st.map((s,j)=>{const sp=S.sp[i]||0;return `<li><button class="btn${j<sp?" ghost":""}" data-step="${i}:${j}" ${j>sp?"disabled":""}>${j<sp?"✓ ":""}스텝 ${j+1} · ${s.t}</button></li>`}).join("")}<li><button class="btn${done(i)?" ghost":""}" data-start="${i}" ${(S.sp[i]||0)<u.st.length?"disabled":""}>종합 문제${done(i)?" · 별 "+S.stars[i]+"개":""}</button></li></ol>`:ok?`<p>${done(i)?"별 "+S.stars[i]+"개를 받았어요. 다시 하면 별을 더 모을 수 있어요.":"만화·표·그림 3장을 넘겨 보고, 문제 10개를 풀어요."}</p><button class="btn" data-start="${i}">${done(i)?"다시 하기":"시작하기"}</button>`:`<p>앞 단계를 먼저 깨야 열려요.</p>`}</div></div>`}
  return [band+wrap(h),tabs()]}
 
 /* intro: 3 sideways pages */
