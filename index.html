@@ -425,7 +425,7 @@ function bpage(){const i=V.bu,u=U[i],ci="①②③④⑤⑥";
  if(u.tip)h+=`<div class="tips"><h2>헷갈리기 쉬운 점</h2>${u.tip.map(t=>`<p><b>${esc(t[0])}</b><br>${esc(t[1])}</p>`).join("")}</div>`;
  h+=`<h2 class="bh">예문 <small>눌러서 듣기</small></h2><div class="exs">${u.x.map(x=>`<button class="ex" data-say="${esc(x[0])}">${SPK}<span><b>${esc(x[0])}</b><small>${esc(x[1])}</small>${x[2]&&x[2].n?`<small class="exn">${esc(x[2].n)}</small>`:""}</span></button>`).join("")}</div>`;
  h+=`<h2 class="bh">확인 문제 <small>눌러서 정답 보기</small></h2><ol class="bq">${u.q.map(q=>`<li><details><summary>${esc(q[0])}<span class="bo">${q[1].map(o=>esc(o)).join(" · ")}</span></summary><p><b>정답: ${esc(q[1][0])}</b><br>${esc(q[2])}</p></details></li>`).join("")}</ol>`;
- const f=`<div class="foot"><div class="wrap"><div class="row2"><button class="btn ghost" ${i>0?`data-book="${i-1}"`:"disabled"}>‹ ${i>0?i+"단계":"처음"}</button><button class="btn" data-node="${i}">이 단원 문제 풀기</button></div></div></div>`;
+ const f=`<div class="foot"><div class="wrap"><div class="row2"><button class="btn ghost" ${i>0?`data-book="${i-1}"`:`data-tab="book"`}>‹ ${i>0?i+"단계":"목록"}</button><button class="btn" data-node="${i}">이 단원 문제 풀기</button></div></div></div>`;
  return [wrap(h),f]}
 function home(){const t=todayXp(),n=nextStage(),allDone=U.every((u,i)=>done(i)),due=dueItems().length;
  const band=`<section class="hero"><p class="hsay" id="pline">${esc(V.pline||(t>=GOAL?"오늘 목표 달성! 최고야!":"퐁이·달수·깡이랑 오늘 "+GOAL+" XP 모아 보자!"))}</p><button class="pbtn trio" data-pungi aria-label="퐁이, 달수, 깡이">${CHK.map(k=>mascot(k===V.pwho?(V.pmood||"happy"):"happy",V.pwho===k?104:92,k)).join("")}</button>
