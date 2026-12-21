@@ -1,0 +1,10 @@
+# 아티팩트용 소리 묶음 (사이트는 audio_src/*.mp3를 씀)
+aud0.js
+aud1.js
+aud2.js
+aud3.js
+audio_src.zip
+# 그림 원본은 tools/twemoji-svg-15.0.0.tgz를 풀어서 tools/twemoji 로 (build_data.py가 씀)
+tools/twemoji/
+__pycache__/
+.claude/settings.local.json
