@@ -11,6 +11,16 @@ COMIC = [
  [["👦⚾🪟","Tom broke the window.","Tom이 주인공 (능동)"],["🪟💥","The window was broken.","창문이 주인공 → was broken"],["🎵❤️","The song is loved by many people.","사랑'받는' 쪽이면 be + p.p."]],
  [["🧑🇨🇦","I have a friend who lives in Canada.","사람이면 who 테이프"],["📱🛍️","This is the phone which I bought.","물건이면 which 테이프"],["😴💤","What I need is sleep.","what = ~하는 것"]],
  [["🐦💭","If I were a bird, I would fly.","상상이면 were + would"],["💸🚲","If I had money, I would buy a bike.","진짜로는 돈이 없다는 뜻!"],["🎸🙏","I wish I could play the guitar.","~라면 좋을 텐데"]],
+ [["😂🎬", "The movie made me laugh.", "make + 나 + 원형: 웃게 만들었어"], ["👩‍👦🎮", "Mom let me play games.", "let = 하게 해 줬어"], ["🙏🧑", "I want you to come.", "want는 to와 함께!"]],
+ [["👶💤", "Look at the sleeping baby.", "자는 = sleeping"], ["🪟💥", "I found a broken window.", "깨진 = broken"], ["🚶🏠", "Walking home, I met Mina.", "걸어가다가 = Walking"]],
+ [["🏠💤", "This is the house where I live.", "장소 + where"], ["📅🤝", "I remember the day when we met.", "때 + when"], ["⏰❓", "Tell me why you were late.", "이유 + why"]],
+ [["📚😢", "If I had studied, I would have passed.", "그때 했더라면…"], ["🙉💭", "I wish I had listened to you.", "들었더라면 좋았을 텐데"], ["🤓🗣️", "He talks as if he knew everything.", "아는 것처럼"]],
+ [["👦🪟", "It was Tom that broke the window.", "바로 톰이야!"], ["📝💪", "I did finish my homework!", "진짜로 끝냈어"], ["🐟😲", "Never have I seen such a big fish.", "Never + have I"]],
+ [["🤔✅", "We need a quick decision.", "a + 형용사 + 명사"], ["📄🔍", "Please read it carefully.", "동작 뒤엔 부사"], ["🏢🆗", "The room is available.", "be + 형용사"]],
+ [["📋🗂️", "The list of names is on the desk.", "list 하나 → is"], ["🧑‍💼🪪", "Every employee has an ID.", "Every → has"], ["👥⏳", "A number of people are waiting.", "많은 사람 → are"]],
+ [["❄️✈️", "The flight was delayed because of the snow.", "명사 앞 because of"], ["🌙💻", "Although it was late, she kept working.", "문장 앞 although"], ["📵🗓️", "Turn off your phone during the meeting.", "명사 앞 during"]],
+ [["📧🙏", "Could you send me the file?", "Could you = 정중하게"], ["🪟🌬️", "Would you mind closing the window?", "mind + -ing"], ["☕🛋️", "Why don't we take a break?", "제안: Why don't we"]],
+ [["✉️✍️", "I'm writing to confirm our meeting.", "목적부터 말하기"], ["📎📄", "Please find attached the report.", "첨부합니다"], ["🙂📬", "I look forward to hearing from you.", "to + -ing!"]],
 ]
 
 W = [

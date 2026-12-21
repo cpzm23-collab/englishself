@@ -1,0 +1,3849 @@
+{
+"school": {
+"tx": [
+[
+"He disliked school.",
+"그는 학교를 싫어했다.",
+886214
+],
+[
+"Go to school.",
+"학교를 가세요.",
+21504
+]
+],
+"ipa": "/skuːl/"
+},
+"student": {
+"tx": [
+[
+"Ziri is a student.",
+"지리는 학생입니다.",
+10209849
+],
+[
+"I'm a student.",
+"저는 학생입니다.",
+567368
+]
+],
+"ipa": "/ˈstu.dn̩t/"
+},
+"teacher": {
+"tx": [
+[
+"Hello, teacher.",
+"선생님, 안녕하세요.",
+13547310
+]
+],
+"ipa": "/ˈtit͡ʃɚ/"
+},
+"class": {
+"tx": [
+[
+"You can't chatter during class.",
+"수업시간에 떠들면 안 돼요.",
+13128369
+],
+[
+"I'm taking a French class.",
+"나는 프랑스어 수업을 듣고 있어.",
+8407331
+]
+],
+"ipa": "/kleəs/"
+},
+"homework": {
+"tx": [
+[
+"Do your homework.",
+"숙제 하세요",
+266698
+],
+[
+"She's done her homework.",
+"그녀는 숙제를 다 했다.",
+2030099
+]
+],
+"ipa": "/ˈhəʊmˌwɜːk/"
+},
+"subject": {
+"tx": [
+[
+"My favorite subject is science.",
+"내가 가장 좋아하는 과목은 과학이야.",
+6896522
+]
+],
+"ipa": "/ˈsʌb.dʒɛkt/"
+},
+"test": {
+"tx": [
+[
+"Is this a test?",
+"이거 테스트야?",
+2573686
+],
+[
+"Good luck on your test.",
+"시험 잘쳐.",
+3616228
+]
+],
+"ipa": "/test/"
+},
+"library": {
+"tx": [
+[
+"This is a library.",
+"이곳은 도서관입니다.",
+10998033
+],
+[
+"I study at the library.",
+"나는 도서관에서 공부한다.",
+881140
+]
+],
+"ipa": "/ˈlaɪbɹəɹi/"
+},
+"classroom": {
+"tx": [
+[
+"Where is Tom's classroom?",
+"톰의 교실은 어디예요?",
+37357
+]
+],
+"ipa": "/ˈklɑːsɹʊm/"
+},
+"friend": {
+"tx": [
+[
+"Tom's my friend.",
+"톰은 나의 친구다.",
+2549441
+],
+[
+"She is my friend.",
+"그분은 제 친구입니다.",
+2496166
+]
+],
+"ipa": "/fɹɛnd/"
+},
+"lunch": {
+"tx": [
+[
+"Is lunch ready?",
+"점심 식사는 준비됐나요?",
+2953005
+],
+[
+"It's lunch time!",
+"점심 시간이다.",
+9084660
+]
+],
+"ipa": "/lʌnt͡ʃ/"
+},
+"break": {
+"tx": [],
+"ipa": "/bɹeɪk/"
+},
+"uniform": {
+"tx": [],
+"ipa": "/ˈjunəfɚm/"
+},
+"grade": {
+"tx": [],
+"ipa": "/ɡɹeɪd/"
+},
+"answer": {
+"tx": [
+[
+"Answer me.",
+"대답해.",
+251060
+]
+],
+"ipa": "/ˈæn.sɚ/"
+},
+"question": {
+"tx": [
+[
+"He answered the question.",
+"그는 질문에 대답했다",
+11864175
+],
+[
+"What was the question?",
+"문제가 뭐야?",
+2546892
+]
+],
+"ipa": "/ˈkwɛstjən/"
+},
+"notebook": {
+"tx": [],
+"ipa": "/ˈnəʊtˌbʊk/"
+},
+"history": {
+"tx": [
+[
+"Do you like ancient history?",
+"너는 고대사를 좋아하니?",
+680196
+],
+[
+"I want to study history.",
+"나는 사학을 전공하고 싶다.",
+262266
+]
+],
+"ipa": "/ˈhɪst(ə)ɹi/"
+},
+"science": {
+"tx": [
+[
+"Science is very exciting.",
+"과학은 아주 흥미진진해.",
+1866459
+],
+[
+"I'm interested in science.",
+"난 과학에 관심 있어.",
+7740246
+]
+],
+"ipa": "/ˈsaɪəns/"
+},
+"math": {
+"tx": [
+[
+"I like math.",
+"나는 수학이 좋다.",
+435452
+],
+[
+"Math is its own language.",
+"수학은 독자적인 언어이다.",
+10141003
+]
+],
+"ipa": "/mæθ/"
+},
+"family": {
+"tx": [
+[
+"Family is important.",
+"가족은 소중하다.",
+4494922
+],
+[
+"How is your family?",
+"가족들은 모두 건강하고?",
+24081
+]
+],
+"ipa": "/ˈfæm(ə)li/"
+},
+"parent": {
+"tx": [],
+"ipa": "/ˈpeəɹənt/"
+},
+"brother": {
+"tx": [
+[
+"I wanted a brother.",
+"남동생을 원했어.",
+10819905
+],
+[
+"How is your brother?",
+"네 동생은 어떻게 지내?",
+5294559
+]
+],
+"ipa": "/ˈbɹʌðɚ/"
+},
+"sister": {
+"tx": [
+[
+"She is my sister.",
+"그녀는 내 자매다.",
+6200219
+],
+[
+"I have a sister.",
+"나에게는 여자 형제가 있다.",
+1447094
+]
+],
+"ipa": "/ˈsɪs.tɚ/"
+},
+"grandmother": {
+"tx": [
+[
+"My grandmother used to tell me pleasant fairy tales.",
+"할머니는 구수한 옛날 얘기를 들려주시곤 했다.",
+2833958
+]
+],
+"ipa": "/ˈɡɹæn(d)ˌmʌðɚ/"
+},
+"uncle": {
+"tx": [
+[
+"Her uncle is a famous doctor.",
+"그녀의 삼촌은 유명한 의사입니다.",
+308970
+]
+],
+"ipa": "/ˈʌŋ.kəl/"
+},
+"aunt": {
+"tx": [
+[
+"He's staying at his aunt's.",
+"그는 이모의 집에서 머물렀다.",
+432880
+]
+],
+"ipa": "/eɪnt/"
+},
+"cousin": {
+"tx": [
+[
+"My cousin is a journalist.",
+"제 사촌은 기자예요.",
+2852616
+],
+[
+"Mary is Tom's cousin.",
+"메리는 톰의 사촌이다.",
+1030070
+]
+],
+"ipa": "/ˈkʌz.n̩/"
+},
+"neighbor": {
+"tx": [
+[
+"Tom is our next-door neighbor.",
+"톰은 우리의 옆집 이웃이다.",
+3158721
+],
+[
+"Tom is swimming in the neighbor's pool.",
+"톰은 이웃의 수영장에서 수영하고 있다.",
+3410922
+]
+],
+"ipa": null
+},
+"child": {
+"tx": [
+[
+"A child needs love.",
+"아이는 사랑이 필요하다.",
+245818
+],
+[
+"That child started speaking early.",
+"그 아이는 말을 빨리 배우기 시작했다.",
+13902223
+]
+],
+"ipa": "/t͡ʃaɪld/"
+},
+"adult": {
+"tx": [],
+"ipa": "/əˈdʌlt/"
+},
+"baby": {
+"tx": [
+[
+"The baby is fine.",
+"아이는 잘 지낸다.",
+8622451
+],
+[
+"The baby's sleeping.",
+"아기가 자고 있다.",
+2252563
+]
+],
+"ipa": "/ˈbeɪbi/"
+},
+"people": {
+"tx": [
+[
+"People want peace.",
+"사람들은 평화를 원합니다.",
+9937579
+]
+],
+"ipa": "/ˈpipl̩/"
+},
+"kind": {
+"tx": [
+[
+"You're kind.",
+"너는 성격이 좋다.",
+2203052
+],
+[
+"He is kind.",
+"그는 좋은 사람이다.",
+324290
+]
+],
+"ipa": "/kaɪnd/"
+},
+"brave": {
+"tx": [
+[
+"They're brave.",
+"그녀들은 용감하다.",
+3826040
+],
+[
+"He was brave.",
+"그는 용감했다.",
+476456
+]
+],
+"ipa": "/bɹeɪv/"
+},
+"honest": {
+"tx": [
+[
+"Tom is honest.",
+"톰은 정직하다.",
+2202946
+],
+[
+"I like honest people.",
+"저는 솔직한 사람을 좋아합니다.",
+3821547
+]
+],
+"ipa": "/ˈɑnɪst/"
+},
+"shy": {
+"tx": [
+[
+"You're shy.",
+"너는 소심하구나.",
+2203344
+],
+[
+"We aren't shy.",
+"우린 낯가리는 편은 아니야.",
+9408331
+]
+],
+"ipa": "/ʃaɪ/"
+},
+"smart": {
+"tx": [
+[
+"Layla is smart.",
+"라일라는 똑똑해.",
+6094812
+],
+[
+"You look smart.",
+"너 똑똑해 보여.",
+2255050
+]
+],
+"ipa": "/smɑɹt/"
+},
+"funny": {
+"tx": [
+[
+"That was funny.",
+"재밌었다.",
+2250946
+]
+],
+"ipa": "/ˈfʌni/"
+},
+"lazy": {
+"tx": [
+[
+"The cat is lazy.",
+"고양이는 게을러.",
+2030110
+],
+[
+"I know Tom is a lazy kid.",
+"난 톰이 게으른 애라는 걸 알고 있어.",
+7521648
+]
+],
+"ipa": "/ˈleɪzi/"
+},
+"begin": {
+"tx": [
+[
+"Let's begin!",
+"시작하자!",
+5165081
+]
+],
+"ipa": "/biˈɡɪn/"
+},
+"finish": {
+"tx": [
+[
+"Finish this.",
+"이걸 끝내.",
+2111837
+],
+[
+"I need to finish it.",
+"나는 이걸 끝내야 해.",
+5754705
+]
+],
+"ipa": "/ˈfɪnɪʃ/"
+},
+"borrow": {
+"tx": [
+[
+"Can I borrow this?",
+"이거 좀 빌려 줄래?",
+3327411
+],
+[
+"Can I borrow your phone?",
+"전화기 좀 빌려도 돼?",
+3328143
+]
+],
+"ipa": "/ˈbɑɹoʊ/"
+},
+"lend": {
+"tx": [
+[
+"Lend me a hand.",
+"나 좀 도와줘.",
+265939
+],
+[
+"Please lend me your car.",
+"당신의 차를 빌려주세요.",
+17078
+]
+],
+"ipa": "/lɛnd/"
+},
+"decide": {
+"tx": [
+[
+"You decide.",
+"네가 정해.",
+1747551
+],
+[
+"Let Tom decide.",
+"톰이 결정하게 놔두세요.",
+2235851
+]
+],
+"ipa": "/dɪˈsaɪd/"
+},
+"explain": {
+"tx": [
+[
+"Please explain it more simply.",
+"더 간단하게 설명해 줘.",
+4651859
+],
+[
+"Please explain this sentence to me.",
+"이 문장을 설명해 주세요.",
+60278
+]
+],
+"ipa": "/ɛkˈspleɪn/"
+},
+"forget": {
+"tx": [],
+"ipa": "/fɚˈɡɛt/"
+},
+"remember": {
+"tx": [
+[
+"Remember me.",
+"날 기억해줘.",
+11412274
+]
+],
+"ipa": "/ɹɪˈmɛmbɚ/"
+},
+"practice": {
+"tx": [
+[
+"Practice your French.",
+"프랑스어 연습해.",
+8407381
+],
+[
+"You'll only improve if you practice.",
+"연습을 해야만 발전할 수 있어.",
+7241068
+]
+],
+"ipa": "/ˈpɹæktɪs/"
+},
+"prepare": {
+"tx": [
+[
+"My sister will prepare breakfast.",
+"내 자매가 아침을 준비할 것이다.",
+322296
+],
+[
+"I still need some time to prepare.",
+"좀더 준비할 시간이 필요해.",
+6403784
+]
+],
+"ipa": "/pɹəˈpɛəɹ/"
+},
+"protect": {
+"tx": [
+[
+"Sami tried to protect himself.",
+"새미는 자신을 보호하려고 했다.",
+6464929
+]
+],
+"ipa": "/pɹəˈtɛkt/"
+},
+"solve": {
+"tx": [
+[
+"How can we solve this problem?",
+"어떻게 하면 이 문제를 해결할 수 있을까.",
+8948751
+]
+],
+"ipa": "/sɒlv/"
+},
+"travel": {
+"tx": [
+[
+"I like travel!",
+"저는 여행을 좋아해요!",
+8850115
+]
+],
+"ipa": "/ˈtɹævəl/"
+},
+"invite": {
+"tx": [
+[
+"Would you like to invite a friend?",
+"친구를 초대해줄래?",
+6209981
+]
+],
+"ipa": "/ˈɪnvaɪt/"
+},
+"believe": {
+"tx": [
+[
+"Believe in yourselves.",
+"너 자신을 믿어.",
+7538463
+],
+[
+"Please believe me.",
+"제발 제 말 좀 믿어 주세요.",
+6069035
+]
+],
+"ipa": "/bi-/"
+},
+"choose": {
+"tx": [
+[
+"Choose carefully.",
+"신중하게 골라.",
+2047589
+],
+[
+"Choose one person.",
+"한 명 골라봐.",
+441998
+]
+],
+"ipa": "/t͡ʃuːz/"
+},
+"arrive": {
+"tx": [
+[
+"When did you arrive?",
+"언제 도착하셨나요?",
+66331
+],
+[
+"Will we arrive in time?",
+"우리가 제 시간에 도착할까?",
+3943844
+]
+],
+"ipa": "/əˈɹaɪv/"
+},
+"leave": {
+"tx": [
+[
+"Leave now!",
+"당장 떠나.",
+2447345
+]
+],
+"ipa": "/liv/"
+},
+"worry": {
+"tx": [
+[
+"Don't worry!",
+"걱정하지 마세요.",
+1871641
+]
+],
+"ipa": "/ˈwɝɹi/"
+},
+"share": {
+"tx": [
+[
+"Please share my umbrella.",
+"제 우산 같이 쓰세요.",
+38478
+],
+[
+"Let's share this money.",
+"이 돈은 나눕시다.",
+937061
+]
+],
+"ipa": "/ʃɛəɹ/"
+},
+"happy": {
+"tx": [
+[
+"Happy birthday.",
+"생일 축하합니다!",
+8324073
+]
+],
+"ipa": "/ˈhæpi/"
+},
+"sad": {
+"tx": [
+[
+"I feel sad.",
+"슬퍼.",
+5263414
+],
+[
+"We're sad.",
+"우리는 슬프다.",
+2203308
+]
+],
+"ipa": "/sæd/"
+},
+"angry": {
+"tx": [
+[
+"We're angry.",
+"우리는 화가 났다.",
+2240980
+],
+[
+"Tom started getting angry.",
+"톰은 화가 나기 시작했다.",
+9689525
+]
+],
+"ipa": "/ˈæŋ.ɡɹi/"
+},
+"nervous": {
+"tx": [
+[
+"I'm nervous.",
+"긴장돼요.",
+2111708
+],
+[
+"That made me nervous.",
+"저게 불안하게 만드네.",
+8510814
+]
+],
+"ipa": "/ˈnɝːvəs/"
+},
+"excited": {
+"tx": [
+[
+"Tom and Mary are pretty excited about that.",
+"톰이랑 메리는 그 일에 꽤 들떠 있어.",
+6510422
+]
+],
+"ipa": "/ɪkˈsaɪtɪd/"
+},
+"bored": {
+"tx": [
+[
+"I got bored.",
+"난 지루해.",
+2245784
+],
+[
+"I am bored.",
+"지루해요.",
+1871567
+]
+],
+"ipa": "/bɔːd/"
+},
+"tired": {
+"tx": [
+[
+"I got tired.",
+"피곤해요.",
+5278342
+],
+[
+"They're tired.",
+"그들은 피곤하다.",
+2111236
+]
+],
+"ipa": "/taɪɚd/"
+},
+"hungry": {
+"tx": [
+[
+"I am hungry!",
+"배고프다",
+2743304
+],
+[
+"Everyone was hungry.",
+"모두들 배고팠다.",
+2647706
+]
+],
+"ipa": "/ˈhʌŋ.ɡɹi/"
+},
+"afraid": {
+"tx": [
+[
+"She was afraid.",
+"그녀는 불안해했다.",
+10071210
+],
+[
+"I'm afraid.",
+"두렵습니다.",
+2111762
+]
+],
+"ipa": "/əˈfɹeɪd/"
+},
+"proud": {
+"tx": [
+[
+"I am proud of you.",
+"나는 네가 자랑스럽다.",
+2506876
+]
+],
+"ipa": "/pɹaʊd/"
+},
+"surprised": {
+"tx": [
+[
+"Everyone was surprised.",
+"모두가 놀랐다.",
+2245465
+],
+[
+"I know Tom was surprised.",
+"난 톰이 놀랐다는 걸 알아.",
+6231872
+]
+],
+"ipa": "/səˈpɹaɪzd/"
+},
+"worried": {
+"tx": [
+[
+"Layla was worried.",
+"라일라는 걱정했어.",
+6072121
+]
+],
+"ipa": "/ˈwʌɹid/"
+},
+"lonely": {
+"tx": [
+[
+"I felt lonely.",
+"나는 혼자라는 느낌이 들었다.",
+257310
+],
+[
+"You'll get lonely.",
+"넌 외로워질거야.",
+2255365
+]
+],
+"ipa": "/ˈloʊnli/"
+},
+"important": {
+"tx": [
+[
+"Family is important.",
+"가족은 소중하다.",
+4494922
+],
+[
+"Tom is important.",
+"톰은 중요하다.",
+2236730
+]
+],
+"ipa": "/ɪmˈpɔɹtənt/"
+},
+"different": {
+"tx": [
+[
+"Layla is different.",
+"라일라는 달라.",
+6094811
+]
+],
+"ipa": "/ˈdɪf.(ə)ɹ.ənt/"
+},
+"difficult": {
+"tx": [
+[
+"That is difficult.",
+"이건 어려워요.",
+10342617
+]
+],
+"ipa": "/ˈdɪfɪkəlt/"
+},
+"easy": {
+"tx": [
+[
+"Korean is easy.",
+"한국어는 쉬워요.",
+9665952
+],
+[
+"Is French easy?",
+"프랑스어는 쉬워요?",
+6358451
+]
+],
+"ipa": "/ˈizi/"
+},
+"popular": {
+"tx": [
+[
+"Mary is popular with boys.",
+"메리는 남자애들한테 인기 많아.",
+7563120
+]
+],
+"ipa": "/ˈpɑpjələɹ/"
+},
+"famous": {
+"tx": [
+[
+"She became famous.",
+"그녀는 유명해졌다.",
+2662012
+],
+[
+"Tom is famous.",
+"톰은 유명하다.",
+2202841
+]
+],
+"ipa": "/ˈfeɪməs/"
+},
+"special": {
+"tx": [
+[
+"Nothing special.",
+"별로 특별할 것도 없다.",
+531607
+]
+],
+"ipa": "/ˈspɛ.ʃəl/"
+},
+"weather": {
+"tx": [
+[
+"The weather is nice.",
+"날씨가 좋다.",
+11073213
+],
+[
+"The weather is foggy.",
+"안개가 꼈다.",
+1766696
+]
+],
+"ipa": "/ˈwɛðɚ/"
+},
+"season": {
+"tx": [
+[
+"It's strawberry season.",
+"딸기 시즌이에요.",
+5107359
+]
+],
+"ipa": "/ˈsizən/"
+},
+"island": {
+"tx": [
+[
+"The small island came into sight.",
+"이 작은 섬이 시야에 들어왔다.",
+46544
+]
+],
+"ipa": "/ˈaɪ̯lənd/"
+},
+"river": {
+"tx": [
+[
+"The river has risen.",
+"강물이 불어났어.",
+4571040
+],
+[
+"The river flows calmly.",
+"강물이 잔잔히 흐릅니다.",
+1256091
+]
+],
+"ipa": "/ˈɹɪvɚ/"
+},
+"mountain": {
+"tx": [
+[
+"Tom climbed the mountain.",
+"톰은 그 산을 올라갔다.",
+7865745
+],
+[
+"The mountain is green.",
+"산이 파랗습니다.",
+963699
+]
+],
+"ipa": "/ˈmaʊntn̩/"
+},
+"forest": {
+"tx": [],
+"ipa": "/ˈfɒɹɪst/"
+},
+"ocean": {
+"tx": [],
+"ipa": "/ˈoʊ.ʃən/"
+},
+"environment": {
+"tx": [],
+"ipa": "/-mɪnt/"
+},
+"earth": {
+"tx": [
+[
+"Earth is a planet.",
+"지구는 하나의 행성입니다.",
+681736
+]
+],
+"ipa": "/ɜːθ/"
+},
+"museum": {
+"tx": [
+[
+"She took a taxi to the museum.",
+"그녀는 택시를 타고 박물관에 갔다.",
+703102
+]
+],
+"ipa": "/mjuˈzi.əm/"
+},
+"hospital": {
+"tx": [
+[
+"Where's the hospital?",
+"그 병원은 어디에 있지?",
+2254663
+]
+],
+"ipa": "/ˈhɑs.pɪ.tl̩/"
+},
+"market": {
+"tx": [
+[
+"I enter the market.",
+"시장에 들어갑니다.",
+8850234
+]
+],
+"ipa": "/ˈmɑɹkɪt/"
+},
+"village": {
+"tx": [
+[
+"They live in this village.",
+"그들은 이 마을에 산다.",
+11165306
+],
+[
+"I returned from the village yesterday.",
+"어제 마을에서 돌아왔어.",
+12570426
+]
+],
+"ipa": "/ˈvɪlɪd͡ʒ/"
+},
+"city": {
+"tx": [
+[
+"I like your city.",
+"난 네 도시가 좋아.",
+2131114
+]
+],
+"ipa": "/ˈsɪɾi/"
+},
+"country": {
+"tx": [],
+"ipa": "/ˈkʌntɹi/"
+},
+"bridge": {
+"tx": [
+[
+"The bridge is being repaired.",
+"다리는 수리중입니다.",
+18979
+],
+[
+"The water flows under the bridge.",
+"물은 다리 밑으로 흐르고 있어.",
+1224092
+]
+],
+"ipa": "/bɹɪd͡ʒ/"
+},
+"festival": {
+"tx": [],
+"ipa": "/ˈfɛstəvəl/"
+},
+"culture": {
+"tx": [
+[
+"Korean entertainment culture is popular worldwide.",
+"한국의 엔터테인먼트 문화는 세계적으로 인기를 끌고 있어요.",
+13803751
+]
+],
+"ipa": "/ˈkʌlt͡ʃɚ/"
+},
+"energy": {
+"tx": [
+[
+"He is full of energy.",
+"그 남자는 에너지가 넘친다.",
+294885
+]
+],
+"ipa": "/ˈɛnɚd͡ʒi/"
+},
+"plant": {
+"tx": [
+[
+"Would you help me plant these?",
+"이걸 심는 걸 도와줄래?",
+6680098
+],
+[
+"We observed this plant closely for a few weeks.",
+"우리는 그 식물을 몇 주 동안 자세하게 연구했다.",
+262780
+]
+],
+"ipa": "/plænt/"
+},
+"food": {
+"tx": [
+[
+"Enjoy your food.",
+"맛있게 드십시오.",
+4430565
+]
+],
+"ipa": "/fuːd/"
+},
+"breakfast": {
+"tx": [
+[
+"Where do we have breakfast?",
+"우리는 어디에서 아침을 먹어요?",
+13558999
+],
+[
+"Shall we have breakfast together?",
+"우리 같이 아침 먹을까?",
+11952895
+]
+],
+"ipa": "/ˈbɹɛkfəst/"
+},
+"dinner": {
+"tx": [
+[
+"We're having dinner.",
+"우리는 저녁을 먹고 있어요.",
+2240764
+],
+[
+"Taro, dinner is ready.",
+"다로 밥 먹어!",
+901320
+]
+],
+"ipa": "/ˈdɪnəɹ/"
+},
+"bread": {
+"tx": [
+[
+"We eat bread.",
+"우리 빵을 먹어요.",
+6144423
+]
+],
+"ipa": "/bɹɛd/"
+},
+"rice": {
+"tx": [],
+"ipa": "/ɹaɪs/"
+},
+"egg": {
+"tx": [
+[
+"I love egg yolks.",
+"나는 계란노른자를 사랑해.",
+4546785
+],
+[
+"The shell of an egg is easily broken.",
+"달걀 껍데기는 부서지기 쉽다.",
+325215
+]
+],
+"ipa": "/eɪɡ/"
+},
+"meat": {
+"tx": [
+[
+"Meat, please.",
+"고기로 할게요.",
+281018
+]
+],
+"ipa": "/mit/"
+},
+"vegetable": {
+"tx": [],
+"ipa": "/ˈvɛd͡ʒtəbəl/"
+},
+"fruit": {
+"tx": [
+[
+"Eat more fruit.",
+"과일 더 많이 먹어라.",
+3736622
+],
+[
+"I eat fruit.",
+"나는 과일을 먹는다.",
+1120822
+]
+],
+"ipa": "/fɹut/"
+},
+"milk": {
+"tx": [
+[
+"I drank milk.",
+"나 우유 마셨어.",
+806340
+],
+[
+"Add a little milk.",
+"우유를 조금 넣어.",
+19454
+]
+],
+"ipa": "/mɪlk/"
+},
+"water": {
+"tx": [
+[
+"Water, please.",
+"물 주세요.",
+2132096
+],
+[
+"Tom needs water.",
+"톰은 물이 필요하다.",
+2237432
+]
+],
+"ipa": "/ˈwɔtəɹ/"
+},
+"juice": {
+"tx": [
+[
+"Where's my apple juice?",
+"내 사과 주스 어디 있어?",
+3737753
+],
+[
+"Two glasses of apple juice, please.",
+"사과 주스 두 잔 주세요.",
+2833972
+]
+],
+"ipa": "/d͡ʒus/"
+},
+"sugar": {
+"tx": [
+[
+"Sugar is soluble in water.",
+"설탕은 물에 잘 녹아.",
+2225415
+],
+[
+"He likes coffee without sugar.",
+"그는 설탕없이 커피를 좋아한다.",
+296685
+]
+],
+"ipa": "/ˈʃʊɡɚ/"
+},
+"salt": {
+"tx": [
+[
+"I am adding salt to my food.",
+"음식에 소금 좀 넣고있어요.",
+1788202
+],
+[
+"Would you pass me the salt, please?",
+"소금 좀 건네줄래?",
+25737
+]
+],
+"ipa": "/sɑlt/"
+},
+"cook": {
+"tx": [
+[
+"Cook for me.",
+"날 위해 요리해 줘.",
+1116995
+],
+[
+"Susan is a good cook.",
+"수잔의 음식 솜씨가 훌륭하다.",
+52389
+]
+],
+"ipa": "/kuːk/"
+},
+"delicious": {
+"tx": [
+[
+"Very delicious!",
+"아주 맛있어요!",
+13051271
+],
+[
+"It is delicious.",
+"맛있어요!",
+2192205
+]
+],
+"ipa": "/diˈlɪʃəs/"
+},
+"sweet": {
+"tx": [
+[
+"Sweet dreams!",
+"좋은꿈꿔.",
+30054
+],
+[
+"This is very sweet.",
+"이것은 정말 달다.",
+7789182
+]
+],
+"ipa": "/swit/"
+},
+"spicy": {
+"tx": [
+[
+"This is not spicy. Try it.",
+"이거 안 매워. 한 번 먹어봐.",
+13007885
+]
+],
+"ipa": null
+},
+"restaurant": {
+"tx": [
+[
+"Where is the buffet restaurant?",
+"뷔페 식당이 어디예요?",
+13587132
+],
+[
+"I ate at a restaurant.",
+"나는 레스토랑에서 식사했다.",
+6356859
+]
+],
+"ipa": "/ˈɹɛs.t(ə).ɹ(ə)nt/"
+},
+"menu": {
+"tx": [
+[
+"Do you have a menu in English?",
+"영어 메뉴 있습니까?",
+3550079
+]
+],
+"ipa": "/ˈmɛnju/"
+},
+"house": {
+"tx": [
+[
+"It's his house.",
+"이것은 그분의 집입니다.",
+8170474
+],
+[
+"Our house is clean.",
+"우리집은 깨끗해요.",
+7148574
+]
+],
+"ipa": "/hʌʊs/"
+},
+"room": {
+"tx": [
+[
+"Clean your room.",
+"네 방을 치워라.",
+435774
+],
+[
+"Is this your room?",
+"이거 네 방이야?",
+3672960
+]
+],
+"ipa": "/ɹuːm/"
+},
+"kitchen": {
+"tx": [
+[
+"We're going to the kitchen.",
+"우리는 부엌에 간다.",
+1572988
+],
+[
+"We have breakfast in the kitchen.",
+"우리는 부엌에서 아침을 먹는다.",
+65607
+]
+],
+"ipa": "/ˈkɪt͡ʃən/"
+},
+"bathroom": {
+"tx": [
+[
+"Where's the bathroom?",
+"화장실이 어디예요?",
+634087
+],
+[
+"She is in the bathroom.",
+"그녀는 화장실에 있어요.",
+456721
+]
+],
+"ipa": "/ˈbæθ.ɹuːm/"
+},
+"bed": {
+"tx": [],
+"ipa": "/bɛd/"
+},
+"door": {
+"tx": [
+[
+"Close that door!",
+"문을 닫아!",
+4695243
+]
+],
+"ipa": "/dɔɹ/"
+},
+"window": {
+"tx": [
+[
+"Close the window!",
+"창문을 닫아라!",
+9819200
+],
+[
+"The window opened.",
+"창이 열렸다.",
+2481909
+]
+],
+"ipa": "/ˈwɪndoʊ/"
+},
+"table": {
+"tx": [
+[
+"The table is long.",
+"그 탁자는 길다.",
+8767099
+],
+[
+"This is a table.",
+"이것은 테이블입니다.",
+2504151
+]
+],
+"ipa": "/ˈteɪbəl/"
+},
+"chair": {
+"tx": [
+[
+"The coat is on the chair.",
+"코트는 의자에 있어.",
+8533227
+],
+[
+"The chair is far from the door.",
+"의자는 문에서 멀리 떨어져있다.",
+462642
+]
+],
+"ipa": "/t͡ʃɛəɹ/"
+},
+"sofa": {
+"tx": [
+[
+"Tom fell asleep on the sofa.",
+"톰은 소파에서 잠들었어.",
+1025811
+],
+[
+"The boy tried to move the heavy sofa.",
+"그 소년은 무거운 소파를 움직이려고 했다.",
+11104729
+]
+],
+"ipa": "/ˈsoʊfə/"
+},
+"key": {
+"tx": [
+[
+"Is this your key?",
+"이것은 당신의 열쇠입니까?",
+11915828
+],
+[
+"I lost the key.",
+"열쇠를 잃어버렸다.",
+11214971
+]
+],
+"ipa": "/ki/"
+},
+"clock": {
+"tx": [
+[
+"The clock stopped.",
+"이 시계는 멈췄다.",
+448956
+],
+[
+"Look at the clock.",
+"시계를 보세요.",
+3734177
+]
+],
+"ipa": "/klɑk/"
+},
+"phone": {
+"tx": [],
+"ipa": "/foʊ̯n/"
+},
+"computer": {
+"tx": [
+[
+"The computer crashed.",
+"컴퓨터가 다운되었다.",
+13426625
+]
+],
+"ipa": "/kəmˈpjutɚ/"
+},
+"bag": {
+"tx": [
+[
+"The bag is full.",
+"가방이 가득합니다.",
+2478232
+],
+[
+"My bag is empty.",
+"내 가방은 비어 있다.",
+689919
+]
+],
+"ipa": "/ˈbeɪɡ/"
+},
+"box": {
+"tx": [
+[
+"Please open this box.",
+"이 상자를 열어주세요.",
+57490
+],
+[
+"May I open this box?",
+"이 상자를 열어도 될까요?",
+7999616
+]
+],
+"ipa": "/bɑks/"
+},
+"cup": {
+"tx": [
+[
+"Can I have this cup?",
+"이 컵 가져도 돼요?",
+7999602
+],
+[
+"How nice this cup is!",
+"이 컵, 너무 좋네!",
+57889
+]
+],
+"ipa": "/kʌp/"
+},
+"umbrella": {
+"tx": [
+[
+"I lost my umbrella.",
+"나는 우산을 잃어버렸다.",
+257873
+],
+[
+"Whose umbrella is this?",
+"이 우산은 누구 것이지?",
+55519
+]
+],
+"ipa": "/ʌmˈbɹɛlə/"
+},
+"mirror": {
+"tx": [
+[
+"Just look in the mirror.",
+"거울 속을 들여다보아라.",
+40022
+],
+[
+"She got in front of the mirror.",
+"그녀는 거울 앞에 섰다.",
+12850676
+]
+],
+"ipa": "/ˈmiɹ.ɚ/"
+},
+"garden": {
+"tx": [
+[
+"What a beautiful garden!",
+"정말 아름다운 정원이네요!",
+36003
+],
+[
+"Do you see that garden?",
+"그 정원이 보여?",
+8854203
+]
+],
+"ipa": "/-n̩/"
+},
+"body": {
+"tx": [
+[
+"My whole body hurts.",
+"온 몸이 쑤신다.",
+7923942
+]
+],
+"ipa": "/ˈbɑdi/"
+},
+"head": {
+"tx": [
+[
+"My head aches.",
+"나 머리 아파.",
+280125
+],
+[
+"He shook his head.",
+"그는 머리를 좌우로 흔들었다.",
+299268
+]
+],
+"ipa": "/hɛd/"
+},
+"face": {
+"tx": [],
+"ipa": "/feɪs/"
+},
+"eye": {
+"tx": [],
+"ipa": "/aɪ/"
+},
+"ear": {
+"tx": [],
+"ipa": "/iɹ/"
+},
+"nose": {
+"tx": [
+[
+"Your nose is running!",
+"너 콧물 나와.",
+5477142
+]
+],
+"ipa": "/noʊz/"
+},
+"mouth": {
+"tx": [],
+"ipa": "/maʊθ/"
+},
+"hand": {
+"tx": [],
+"ipa": "/hænd/"
+},
+"arm": {
+"tx": [
+[
+"You broke your arm.",
+"너는 팔이 부러졌다.",
+3331109
+]
+],
+"ipa": "/ɑɹm/"
+},
+"leg": {
+"tx": [],
+"ipa": "/lɛɡ/"
+},
+"foot": {
+"tx": [
+[
+"I came on foot.",
+"걸어서 왔어요.",
+1937753
+]
+],
+"ipa": "[fʊt̚]"
+},
+"tooth": {
+"tx": [],
+"ipa": "/tuːθ/"
+},
+"hair": {
+"tx": [
+[
+"My hair has grown.",
+"머리카락이 자랐어요.",
+8861387
+],
+[
+"She has abundant hair.",
+"그녀는 머리가 풍성하다.",
+316980
+]
+],
+"ipa": "/hɛ(ə)ɹ/"
+},
+"heart": {
+"tx": [],
+"ipa": "/hɑːt/"
+},
+"sick": {
+"tx": [
+[
+"Everybody got sick.",
+"모두 병에 걸렸다.",
+5194996
+]
+],
+"ipa": "/sɪk/"
+},
+"cold": {
+"tx": [
+[
+"It is cold.",
+"추워요.",
+945295
+]
+],
+"ipa": "/koʊld/"
+},
+"fever": {
+"tx": [
+[
+"The fever has dropped.",
+"열이 내렸다.",
+11839000
+]
+],
+"ipa": "/ˈfivɚ/"
+},
+"medicine": {
+"tx": [
+[
+"That medicine worked.",
+"그 약은 효과가 있었다.",
+3563419
+],
+[
+"Take the medicine.",
+"그 약을 먹으세요.",
+1071787
+]
+],
+"ipa": "/ˈmɛ.dɪ.sɪn/"
+},
+"healthy": {
+"tx": [
+[
+"The patient looked healthy.",
+"환자 분은 건강해 보였습니다.",
+8826685
+],
+[
+"Healthy food prolongs your life.",
+"건강한 식품이 수명을 늘린다.",
+11489708
+]
+],
+"ipa": "/ˈhɛl.θi/"
+},
+"exercise": {
+"tx": [
+[
+"Exercise outdoors.",
+"밖에서 운동해.",
+1293081
+],
+[
+"You should exercise more.",
+"너 운동 좀 더 해야겠어.",
+1729490
+]
+],
+"ipa": "/ˈɛk.sɚ.saɪz/"
+},
+"time": {
+"tx": [
+[
+"Time flies.",
+"시간이 참 빨라요.",
+263886
+],
+[
+"Any time.",
+"언제든지.",
+32695
+]
+],
+"ipa": "/taɪm/"
+},
+"day": {
+"tx": [],
+"ipa": "/deɪ/"
+},
+"week": {
+"tx": [
+[
+"I saw him last week.",
+"나는 지난주에 그를 봤다.",
+259064
+]
+],
+"ipa": "/wik/"
+},
+"month": {
+"tx": [],
+"ipa": "/mʌnθ/"
+},
+"year": {
+"tx": [
+[
+"Sammy moved here last year.",
+"새미는 작년에 이사 왔어요.",
+13535330
+]
+],
+"ipa": "/jɪɹ/"
+},
+"morning": {
+"tx": [
+[
+"Good morning.",
+"안녕하세요.",
+2258234
+],
+[
+"Come tomorrow morning.",
+"내일 아침에 오세요.",
+323209
+]
+],
+"ipa": "/ˈmɔɹnɪŋ/"
+},
+"afternoon": {
+"tx": [
+[
+"Good afternoon!",
+"안녕하세요.",
+3552554
+]
+],
+"ipa": "/ˌæf.tɚ.ˈnun/"
+},
+"evening": {
+"tx": [
+[
+"Good evening!",
+"안녕하세요?",
+2265983
+]
+],
+"ipa": "/ˈivnɪŋ/"
+},
+"night": {
+"tx": [
+[
+"Good night.",
+"잘자.",
+2362724
+],
+[
+"I arrived last night.",
+"나는 지난 밤에 도착했다.",
+3631372
+]
+],
+"ipa": "/naɪt/"
+},
+"today": {
+"tx": [
+[
+"Today's Monday.",
+"오늘은 월요일입니다.",
+10024412
+],
+[
+"Today is Tuesday.",
+"오늘은 화요일입니다.",
+3256311
+]
+],
+"ipa": "/təˈdeɪ/"
+},
+"tomorrow": {
+"tx": [
+[
+"Come tomorrow.",
+"내일 와.",
+2111928
+],
+[
+"Call me tomorrow.",
+"내일 전화하세요",
+1493515
+]
+],
+"ipa": "/təˈmɑɹoʊ/"
+},
+"yesterday": {
+"tx": [
+[
+"Sorry for yesterday.",
+"어제 일은 미안해.",
+8836802
+]
+],
+"ipa": "/ˈjɛstɚdeɪ/"
+},
+"weekend": {
+"tx": [
+[
+"Have an excellent weekend.",
+"좋은 주말 보내십시오!",
+3419030
+],
+[
+"Have a good weekend.",
+"좋은 주말 보내세요!",
+1877605
+]
+],
+"ipa": "/ˈwiˌkɛnd/"
+},
+"holiday": {
+"tx": [
+[
+"I went on holiday abroad.",
+"나는 외국에서 휴가를 보냈다.",
+1419988
+],
+[
+"Today is a national holiday.",
+"오늘은 공휴일이야.",
+384553
+]
+],
+"ipa": "/ˈhɑləˌdeɪ/"
+},
+"birthday": {
+"tx": [
+[
+"Happy birthday.",
+"생일 축하합니다!",
+8324073
+]
+],
+"ipa": "/ˈbɝθˌdeɪ/"
+},
+"early": {
+"tx": [
+[
+"Is it too early?",
+"너무 이른가?",
+12096585
+],
+[
+"I came very early.",
+"제가 많이 일찍 왔어요.",
+7148575
+]
+],
+"ipa": "/ˈɝli/"
+},
+"late": {
+"tx": [
+[
+"Too late.",
+"너무 늦어.",
+1875
+]
+],
+"ipa": "/leɪt/"
+},
+"always": {
+"tx": [
+[
+"She's always happy.",
+"항상 행복하다.",
+7627628
+]
+],
+"ipa": "/ˈɔl.weɪz/"
+},
+"often": {
+"tx": [],
+"ipa": "/ˈɔf(t)ən/"
+},
+"sometimes": {
+"tx": [
+[
+"Sometimes I laugh.",
+"웃음이 나오기도 해요.",
+7999686
+],
+[
+"Please come home sometimes.",
+"이따금씩은 집에 돌아오세요.",
+888657
+]
+],
+"ipa": "/ˈsʌmtaɪmz/"
+},
+"hobby": {
+"tx": [
+[
+"What is your hobby?",
+"취미가 뭡니까?",
+6616325
+]
+],
+"ipa": "/ˈhɒ.bi/"
+},
+"sport": {
+"tx": [
+[
+"I like sport.",
+"스포츠를 좋아해요.",
+51618
+],
+[
+"Swimming is my favorite sport.",
+"수영이 가장 좋아하는 스포츠야.",
+9733079
+]
+],
+"ipa": "/spɔɹt/"
+},
+"game": {
+"tx": [
+[
+"I love this game.",
+"이 게임 마음에 들어.",
+1476570
+]
+],
+"ipa": "/ɡeɪm/"
+},
+"team": {
+"tx": [
+[
+"Tom joined the team.",
+"톰이 팀에 합류했다.",
+6849030
+],
+[
+"Which team will win?",
+"어떤 팀이 이길까.",
+37587
+]
+],
+"ipa": "/tiːm/"
+},
+"player": {
+"tx": [
+[
+"Sami was a football player.",
+"새미는 축구 선수였습니다.",
+7287900
+],
+[
+"He's a baseball player.",
+"그는 야구선수이다.",
+1396197
+]
+],
+"ipa": "/ˈpleɪə(ɹ)/"
+},
+"music": {
+"tx": [
+[
+"I like music.",
+"음악을 좋아해요.",
+2318277
+],
+[
+"I love music.",
+"나는 음악을 사랑한다.",
+2245965
+]
+],
+"ipa": "/ˈmjuzɪk/"
+},
+"song": {
+"tx": [
+[
+"This song is nice.",
+"이 노래는 좋다.",
+8743231
+],
+[
+"Stop singing this song.",
+"노래 그만 불러.",
+6027770
+]
+],
+"ipa": "/sɑŋ/"
+},
+"movie": {
+"tx": [
+[
+"I watched a movie.",
+"나는 영화를 봤어.",
+3822215
+],
+[
+"Tom is making a movie.",
+"톰은 영화를 만들고 있어.",
+6532140
+]
+],
+"ipa": "/ˈmuːvi/"
+},
+"novel": {
+"tx": [
+[
+"This novel bores me.",
+"이 소설 재미 없어.",
+58476
+]
+],
+"ipa": "/ˈnɑvəl/"
+},
+"guitar": {
+"tx": [
+[
+"Whose guitar is this?",
+"이 기타는 누구 것이지?",
+516630
+],
+[
+"I want to learn guitar.",
+"기타 치는 법을 배우고 싶어.",
+4574678
+]
+],
+"ipa": "/ɡɪˈtɑɹ/"
+},
+"piano": {
+"tx": [
+[
+"I play the piano.",
+"나는 피아노를 친다.",
+382917
+],
+[
+"Tom practices piano every day.",
+"톰은 매일 피아노를 연습해.",
+6266393
+]
+],
+"ipa": "/piˈænəʊ/"
+},
+"dance": {
+"tx": [
+[
+"We'll dance.",
+"우리는 춤출 것이다.",
+2107676
+],
+[
+"I love to dance.",
+"나는 춤 추는 게 너무 좋다.",
+332338
+]
+],
+"ipa": "/dæns/"
+},
+"sing": {
+"tx": [
+[
+"Sing along.",
+"따라 불러.",
+2111554
+],
+[
+"Please sing.",
+"노래 부탁해.",
+1937071
+]
+],
+"ipa": "/sɪŋ/"
+},
+"draw": {
+"tx": [
+[
+"Did you draw this yourself?",
+"이거 네가 직접 그렸어?",
+3093820
+]
+],
+"ipa": "/dɹɔː/"
+},
+"swim": {
+"tx": [
+[
+"Can rabbits swim?",
+"토끼는 수영할 수 있을까?",
+2263367
+],
+[
+"Can you swim?",
+"너 수영할 수 있니?",
+16300
+]
+],
+"ipa": "/swɪm/"
+},
+"ski": {
+"tx": [
+[
+"Can you ski?",
+"스키를 탈 수 있어요?",
+2748477
+],
+[
+"I can ski.",
+"나는 스키 탈 줄 안다.",
+52315
+]
+],
+"ipa": "/ʃiː/"
+},
+"camping": {
+"tx": [],
+"ipa": "/ˈkæmpɪŋ/"
+},
+"concert": {
+"tx": [
+[
+"What time is the concert?",
+"그 연주회는 몇 시에 시작하니?",
+54822
+]
+],
+"ipa": "/ˈkɒnsət/"
+},
+"win": {
+"tx": [
+[
+"Who will win?",
+"누가 이기게 될까?",
+847119
+]
+],
+"ipa": "/wɪn/"
+},
+"lose": {
+"tx": [
+[
+"Did you lose it?",
+"그거 잃어버리셨나요?",
+12506753
+]
+],
+"ipa": "/luːz/"
+},
+"car": {
+"tx": [
+[
+"A car arrived.",
+"자동차 한 대가 도착했다.",
+11259568
+]
+],
+"ipa": "/kɑɹ/"
+},
+"bus": {
+"tx": [
+[
+"The bus stopped.",
+"버스가 멈췄다.",
+7132534
+]
+],
+"ipa": "/bʌs/"
+},
+"train": {
+"tx": [
+[
+"The train's coming!",
+"기차 온다!",
+9951681
+],
+[
+"I came by train.",
+"기차를 타고 왔어요.",
+5998313
+]
+],
+"ipa": "/tɹeɪn/"
+},
+"subway": {
+"tx": [
+[
+"They went by subway.",
+"그들은 지하철을 타고 갔다.",
+613111
+],
+[
+"I'll go by subway.",
+"지하철로 갈게.",
+6532380
+]
+],
+"ipa": null
+},
+"airplane": {
+"tx": [
+[
+"My father can fly an airplane.",
+"우리 아버지는 비행기를 몰 줄 안다.",
+251726
+]
+],
+"ipa": "/ˈɛəɹˌpleɪ̯n/"
+},
+"ship": {
+"tx": [],
+"ipa": "/ʃɪp/"
+},
+"bike": {
+"tx": [
+[
+"That's my bike.",
+"이건 내 자전거다.",
+2251091
+],
+[
+"Whose bike is this?",
+"이 자전거는 누구 것이지?",
+386698
+]
+],
+"ipa": "[bɐɪk]"
+},
+"road": {
+"tx": [
+[
+"The road turns left there.",
+"그 길은 그곳에서 좌회전한다.",
+44684
+],
+[
+"Keep your eyes on the road.",
+"한눈팔며 운전하지 마.",
+1977777
+]
+],
+"ipa": "/ɹoʊd/"
+},
+"street": {
+"tx": [
+[
+"I like this street.",
+"이 거리가 좋아.",
+13735679
+],
+[
+"He crossed the street.",
+"그는 길을 건너갔습니다.",
+302067
+]
+],
+"ipa": "/ʃtɹiːt/"
+},
+"station": {
+"tx": [
+[
+"Where's the station?",
+"기차역이 어디 있습니까?",
+2254667
+]
+],
+"ipa": "/ˈsteɪʃən/"
+},
+"airport": {
+"tx": [
+[
+"Where's the airport?",
+"공항은 어디에 있습니까?",
+403053
+],
+[
+"She works at the airport.",
+"그녀는 공항에서 일해요.",
+13237577
+]
+],
+"ipa": "/ˈɛɹ.pɔɹt/"
+},
+"map": {
+"tx": [],
+"ipa": "/mæp/"
+},
+"left": {
+"tx": [
+[
+"Turn left!",
+"왼쪽으로 돌아.",
+2158930
+]
+],
+"ipa": "/lɛft/"
+},
+"right": {
+"tx": [
+[
+"Turn right.",
+"오른쪽으로 돌아.",
+464290
+]
+],
+"ipa": "/ˈɹaɪt/"
+},
+"straight": {
+"tx": [
+[
+"Go straight.",
+"직진하세요.",
+6619660
+],
+[
+"Stand straight!",
+"똑바로 서!",
+2368553
+]
+],
+"ipa": "/stɹeɪt/"
+},
+"corner": {
+"tx": [
+[
+"He was standing at the street corner.",
+"그는 길 모퉁이에 서있었다.",
+301685
+]
+],
+"ipa": "/ˈkɔɹnɚ/"
+},
+"far": {
+"tx": [
+[
+"How far is it?",
+"얼마나 멀어요?",
+436123
+]
+],
+"ipa": "/fɑɹ/"
+},
+"near": {
+"tx": [
+[
+"Is it near here?",
+"가까운가요?",
+3768330
+],
+[
+"Do you live near here?",
+"여기 근처에 사니?",
+2484513
+]
+],
+"ipa": "/nɪɹ/"
+},
+"ticket": {
+"tx": [
+[
+"Ticket, please.",
+"티켓 부탁해.",
+272486
+],
+[
+"This ticket is valid for three months.",
+"이 티켓은 3개월 동안 사용 가능 합니다.",
+56473
+]
+],
+"ipa": "/ˈtɪkɪt/"
+},
+"traffic": {
+"tx": [],
+"ipa": "/ˈtɹæfɪk/"
+},
+"animal": {
+"tx": [
+[
+"Foxes are my favorite animal.",
+"여우는 내가 가장 좋아하는 동물이야.",
+8234829
+]
+],
+"ipa": "/ˈænɪməl/"
+},
+"dog": {
+"tx": [
+[
+"Here's my dog.",
+"이것은 내 개입니다.",
+8837930
+]
+],
+"ipa": "/dɔɡ/"
+},
+"cat": {
+"tx": [
+[
+"The cat meowed.",
+"고양이가 야옹하고 울었어.",
+2549627
+]
+],
+"ipa": "/kæt/"
+},
+"bird": {
+"tx": [
+[
+"Is that a bird?",
+"저것은 새입니까?",
+4747435
+],
+[
+"A bird can fly.",
+"새는 날 수 있다.",
+812362
+]
+],
+"ipa": "/bɝd/"
+},
+"rabbit": {
+"tx": [
+[
+"The rabbit has long ears and a short tail.",
+"토끼는 긴 귀와 짧은 꼬리를 가지고 있다.",
+13591440
+]
+],
+"ipa": "/ˈɹæbɪt/"
+},
+"horse": {
+"tx": [
+[
+"I bought a horse.",
+"난 말 한 마리를 샀어.",
+5858488
+]
+],
+"ipa": "/hɔɹs/"
+},
+"cow": {
+"tx": [
+[
+"I have a cow.",
+"나는 암소를 키우고 있어요.",
+2777841
+]
+],
+"ipa": "/kaʊ/"
+},
+"pig": {
+"tx": [],
+"ipa": "/ˈpɪɡ/"
+},
+"sheep": {
+"tx": [
+[
+"Tom fed the sheep.",
+"톰이 양에게 먹이를 주었어요.",
+2549008
+],
+[
+"It's time to feed the sheep.",
+"양에게 먹이를 줄 시간이에요.",
+13540965
+]
+],
+"ipa": "/ʃip/"
+},
+"chicken": {
+"tx": [
+[
+"Chicken, please.",
+"치킨 주세요.",
+40235
+]
+],
+"ipa": "/ˈt͡ʃɪkɪn/"
+},
+"lion": {
+"tx": [
+[
+"Horse, lion, dog, sheep: these are animals.",
+"말, 사자, 개, 양: 이것들은 동물이에요.",
+13540958
+],
+[
+"Tom saw a lion at the zoo.",
+"톰은 동물원에서 사자를 봤다.",
+6982716
+]
+],
+"ipa": "/ˈlaɪən/"
+},
+"tiger": {
+"tx": [],
+"ipa": "/ˈtaɪɡɚ/"
+},
+"elephant": {
+"tx": [
+[
+"An elephant has a long nose.",
+"코끼리는 코가 길다.",
+268258
+]
+],
+"ipa": "/ˈɛləfənt/"
+},
+"monkey": {
+"tx": [
+[
+"The monkey got away.",
+"원숭이가 도망갔다.",
+1117893
+]
+],
+"ipa": "/ˈmʌŋki/"
+},
+"bear": {
+"tx": [
+[
+"This grizzly bear weighs half a ton.",
+"이 회색곰은 무게가 0.5톤이나 돼.",
+6331132
+]
+],
+"ipa": "/bɑɹ/"
+},
+"snake": {
+"tx": [],
+"ipa": "/ˈsneɪk/"
+},
+"whale": {
+"tx": [
+[
+"Have you ever seen a whale?",
+"고래를 본 적이 있나요?",
+69421
+]
+],
+"ipa": "/weɪl/"
+},
+"dolphin": {
+"tx": [
+[
+"She can swim like a dolphin.",
+"돌고래처럼 수영을 잘해요.",
+13187809
+]
+],
+"ipa": "/ˈdɑlfɪn/"
+},
+"insect": {
+"tx": [],
+"ipa": "/ˈɪnsɛkt/"
+},
+"zoo": {
+"tx": [
+[
+"I work at a zoo.",
+"나는 동물원에서 일해.",
+3953921
+]
+],
+"ipa": "/zuː/"
+},
+"job": {
+"tx": [
+[
+"Good job.",
+"잘 했어!",
+12549597
+]
+],
+"ipa": "/d͡ʒɑb/"
+},
+"dream": {
+"tx": [
+[
+"Why do we dream?",
+"왜 우리는 꿈을 꿔?",
+1276142
+],
+[
+"His dream came true.",
+"그 사람의 꿈은 실현되었어.",
+287574
+]
+],
+"ipa": "/dɹim/"
+},
+"doctor": {
+"tx": [
+[
+"He's a doctor.",
+"그는 의사예요.",
+5226593
+]
+],
+"ipa": "/ˈdɑktɚ/"
+},
+"nurse": {
+"tx": [
+[
+"She's a nurse.",
+"그녀는 간호사다.",
+6589074
+],
+[
+"She became a nurse.",
+"그녀는 간호사가 됐어요.",
+531585
+]
+],
+"ipa": "/nɝs/"
+},
+"chef": {
+"tx": [],
+"ipa": "/ʃɛf/"
+},
+"farmer": {
+"tx": [],
+"ipa": "/fɑɹmɚ/"
+},
+"pilot": {
+"tx": [
+[
+"Tom wants to be a pilot.",
+"톰은 비행기 조종사가 되고 싶어 한다.",
+37225
+]
+],
+"ipa": "/ˈpaɪlət/"
+},
+"police officer": {
+"tx": [
+[
+"I'm a police officer.",
+"난 경찰관이야.",
+1934826
+]
+],
+"ipa": null
+},
+"firefighter": {
+"tx": [],
+"ipa": "/ˈfaɪə(ɹ)ˌfaɪt.ə(ɹ)/"
+},
+"scientist": {
+"tx": [
+[
+"He's a great scientist.",
+"그는 위대한 과학자다.",
+2476310
+]
+],
+"ipa": "/ˈsaɪ.ən.tɪst/"
+},
+"artist": {
+"tx": [
+[
+"Every person is an artist.",
+"모든 사람은 예술가이다.",
+3521177
+],
+[
+"He's a famous artist.",
+"그는 유명한 아티스트다.",
+453182
+]
+],
+"ipa": "/ˈɑɹ.tɪst/"
+},
+"singer": {
+"tx": [
+[
+"She became a singer.",
+"그녀는 가수가 됐다.",
+312898
+],
+[
+"Who is your favourite singer?",
+"좋아하는 가수가 누구야?",
+5241605
+]
+],
+"ipa": "/ˈsɪŋɚ/"
+},
+"writer": {
+"tx": [],
+"ipa": "/ˈɹaɪ.təɹ/"
+},
+"engineer": {
+"tx": [
+[
+"Tom is an electrical engineer.",
+"톰은 전기기사다.",
+37055
+],
+[
+"Tom is now a software engineer.",
+"톰은 이제 소프트웨어 기술자야.",
+5834714
+]
+],
+"ipa": "/ˌɛnd͡ʒɪˈnɪɹ/"
+},
+"designer": {
+"tx": [],
+"ipa": "/dɪˈzaɪnɚ/"
+},
+"vet": {
+"tx": [
+[
+"He wanted to be a vet.",
+"그는 수의사가 되고 싶어 했어.",
+8321353
+]
+],
+"ipa": "/vɛt/"
+},
+"reporter": {
+"tx": [],
+"ipa": "/ɹɪˈpɔɹtɚ/"
+},
+"office": {
+"tx": [
+[
+"I'm an office worker.",
+"회사원입니다.",
+6873236
+]
+],
+"ipa": "/ˈɔfɪs/"
+},
+"company": {
+"tx": [
+[
+"Samsung is a big company.",
+"삼성은 큰 회사입니다.",
+4002437
+],
+[
+"Tom works for a tech company.",
+"톰은 기술 회사에 일하고 있어.",
+7524994
+]
+],
+"ipa": "/ˈkʌmpəni/"
+},
+"work": {
+"tx": [
+[
+"I work.",
+"나 일해.",
+1581080
+]
+],
+"ipa": "/wɜːk/"
+},
+"get up": {
+"tx": [
+[
+"Get up.",
+"일어나.",
+896158
+]
+]
+},
+"wake up": {
+"tx": [
+[
+"Wake up.",
+"일어나!",
+1850243
+]
+]
+},
+"go to bed": {
+"tx": []
+},
+"look for": {
+"tx": [
+[
+"We are looking for supporters.",
+"우리는 지지자를 찾고 있어.",
+13535425
+],
+[
+"He is looking for work.",
+"그는 일자리를 찾고 있다.",
+12229476
+]
+]
+},
+"look at": {
+"tx": [
+[
+"Look at us.",
+"우리를 보세요.",
+2249552
+],
+[
+"Look at that.",
+"저기 봐.",
+2249549
+]
+]
+},
+"look after": {
+"tx": [
+[
+"Who is looking after your dogs?",
+"누가 당신의 개를 돌봅니까?",
+8836786
+]
+]
+},
+"take care of": {
+"tx": [
+[
+"Please take care of me.",
+"잘 부탁합니다.",
+13117663
+]
+]
+},
+"put on": {
+"tx": [
+[
+"Tom put on his shirt inside out.",
+"톰이 셔츠를 뒤집어 입었어.",
+3066208
+],
+[
+"That boy put on his sneakers and ran outside.",
+"그 소년은 운동화를 신고 밖으로 달려갔다.",
+13571412
+]
+]
+},
+"take off": {
+"tx": [
+[
+"Take off your coat.",
+"너 외투 벗어.",
+62289
+]
+]
+},
+"turn on": {
+"tx": [
+[
+"Turn on the radio.",
+"라디오를 켜세요.",
+29763
+],
+[
+"I turned on the lights.",
+"나는 불을 켰다.",
+255906
+]
+]
+},
+"be good at": {
+"tx": []
+},
+"be interested in": {
+"tx": []
+},
+"be proud of": {
+"tx": []
+},
+"be afraid of": {
+"tx": []
+},
+"be late for": {
+"tx": [
+[
+"We might be late for school.",
+"우리는 학교에 늦을 수도 있어.",
+13537658
+]
+]
+},
+"be full of": {
+"tx": []
+},
+"be famous for": {
+"tx": []
+},
+"be ready to": {
+"tx": []
+},
+"be different from": {
+"tx": []
+},
+"be able to": {
+"tx": [
+[
+"You won't be able to find Tom.",
+"톰을 찾을 수 없어.",
+8563094
+],
+[
+"Will he be able to catch the train?",
+"그는 열차에 제때 탈 수 있을까요?",
+304800
+]
+]
+},
+"a lot of": {
+"tx": [
+[
+"There was a lot of snow.",
+"눈이 많이 왔어.",
+5022698
+],
+[
+"I have a lot of friends.",
+"나는 친구가 많다.",
+1970163
+]
+]
+},
+"at first": {
+"tx": [
+[
+"At first, it is difficult.",
+"처음은 어려운 거야.",
+267027
+],
+[
+"It was love at first sight.",
+"우린 서로 첫눈에 반했어요.",
+456157
+]
+]
+},
+"at last": {
+"tx": [
+[
+"At last!",
+"드디어!",
+6884378
+],
+[
+"He appeared at last.",
+"그는 드디어 나타났다.",
+291777
+]
+]
+},
+"for a while": {
+"tx": [
+[
+"He stayed here for a while.",
+"그는 여기 잠시 동안 머물러 있었다.",
+290110
+],
+[
+"Now we need to wait for a while.",
+"우린 이제 좀 기다려야 해.",
+10748479
+]
+]
+},
+"these days": {
+"tx": [
+[
+"What are you into these days?",
+"최근에는 어떤 것에 열중하고 있어?",
+243812
+],
+[
+"How is your father doing these days?",
+"당신의 아버님은 요즘 어떠십니까?",
+8861380
+]
+]
+},
+"right now": {
+"tx": [
+[
+"Stop that right now.",
+"당장 그만해.",
+5170762
+]
+]
+},
+"in the future": {
+"tx": []
+},
+"from now on": {
+"tx": [
+[
+"Please call me Tom from now on.",
+"앞으로는 저를 톰이라고 불러 주세요.",
+11924249
+]
+]
+},
+"after school": {
+"tx": [
+[
+"What does everyone do after school?",
+"다들 방과 후에는 뭘 하니?",
+954522
+],
+[
+"I often play tennis after school.",
+"저는 방과 후에 자주 테니스를 쳐요.",
+255894
+]
+]
+},
+"all day": {
+"tx": [
+[
+"I felt great all day.",
+"기분이 하루종일 좋았다.",
+3932226
+]
+]
+},
+"give up": {
+"tx": [
+[
+"I give up!",
+"포기하겠습니다.",
+3677720
+]
+]
+},
+"find out": {
+"tx": []
+},
+"try on": {
+"tx": []
+},
+"come back": {
+"tx": [
+[
+"Come back.",
+"돌아와요!",
+1972611
+],
+[
+"Please come back.",
+"돌아오세요.",
+2249770
+]
+]
+},
+"hurry up": {
+"tx": [
+[
+"Hurry up!",
+"서둘러.",
+4755158
+]
+]
+},
+"get along with": {
+"tx": []
+},
+"depend on": {
+"tx": [
+[
+"That depends on the context.",
+"문맥에 따라 달렸다.",
+1535863
+],
+[
+"Whether you succeed depends on your own efforts.",
+"성공 여부는 너 자신의 노력에 달려있다.",
+11489766
+]
+]
+},
+"pay attention to": {
+"tx": [
+[
+"Drivers must always pay attention to pedestrians.",
+"운전자들은 항상 보행인을 살펴야 한다.",
+11855791
+]
+]
+},
+"thanks to": {
+"tx": []
+},
+"instead of": {
+"tx": [
+[
+"Instead of eating here, let's go home.",
+"우리 여기서 먹지 말고 집으로 가요.",
+2267282
+]
+]
+},
+"think about": {
+"tx": [
+[
+"Think about this.",
+"생각 좀 해봐.",
+2253706
+]
+]
+},
+"worry about": {
+"tx": [
+[
+"Stop worrying about me.",
+"내 걱정 하지 마.",
+3098985
+],
+[
+"Don't worry about that.",
+"거기에 신경 쓰지마.",
+41461
+]
+]
+},
+"care about": {
+"tx": []
+},
+"agree with": {
+"tx": [
+[
+"I agree with that.",
+"동의해.",
+4530158
+],
+[
+"I now agree with Tom.",
+"나는 이제 톰의 의견에 동의한다.",
+4530128
+]
+]
+},
+"dream of": {
+"tx": [
+[
+"Have you ever dreamed of me?",
+"내 꿈 꿔본 적 있어?",
+3737811
+]
+]
+},
+"change one's mind": {
+"tx": []
+},
+"make sense": {
+"tx": [
+[
+"Your answer doesn't make sense.",
+"네 대답은 말이 안돼.",
+70437
+]
+]
+},
+"feel like -ing": {
+"tx": []
+},
+"can't wait to": {
+"tx": [
+[
+"I can't wait to shower.",
+"빨리 샤워하고 싶다.",
+1996877
+]
+]
+},
+"be sure": {
+"tx": [
+[
+"I'll be sure to do that.",
+"그건 꼭 할 거야.",
+2546096
+]
+]
+},
+"take a test": {
+"tx": []
+},
+"do one's homework": {
+"tx": [
+[
+"Yesterday I stayed up all night doing homework.",
+"어제 과제하느라 밤 샜어.",
+7965236
+]
+]
+},
+"hand in": {
+"tx": []
+},
+"look up": {
+"tx": [
+[
+"Look up the trains to London in the timetable.",
+"런던행 열차를 시간표 확인하세요.",
+29255
+]
+]
+},
+"write down": {
+"tx": [
+[
+"Write down your address and home phone number.",
+"주소하고 집 전화 번호를 쓰세요.",
+1467687
+],
+[
+"I'll write down my address and phone number.",
+"내 주소와 전화번호를 적어 드리겠어요.",
+13149000
+]
+]
+},
+"raise one's hand": {
+"tx": []
+},
+"make a mistake": {
+"tx": [
+[
+"I rarely make a mistake.",
+"나는 거의 실수를 하지 않아.",
+5916499
+],
+[
+"Tom is likely to make a mistake.",
+"톰이 실수를 할 것 같아.",
+4014360
+]
+]
+},
+"learn by heart": {
+"tx": []
+},
+"take notes": {
+"tx": []
+},
+"sign up for": {
+"tx": []
+},
+"make friends": {
+"tx": [
+[
+"I tried to make friends.",
+"난 친구를 만드려고 했어.",
+5242045
+]
+]
+},
+"talk to": {
+"tx": [
+[
+"Talk to me!",
+"나한테 얘기해줘!",
+320369
+],
+[
+"Were you talking to yourself?",
+"너 혼잣말하고 있었어?",
+12078734
+]
+]
+},
+"listen to": {
+"tx": [
+[
+"Please, listen to me.",
+"제발 내 말 좀 들어주세요.",
+11998499
+],
+[
+"Listen to your father.",
+"아버지 말 좀 들어.",
+3001281
+]
+]
+},
+"say hello to": {
+"tx": [
+[
+"Say hello to Tom for me.",
+"톰한테 안부 전해 주세요.",
+2822147
+]
+]
+},
+"ask for": {
+"tx": [
+[
+"He asked for money.",
+"그는 돈을 요구했다.",
+289449
+],
+[
+"Tom asked for a discount.",
+"톰은 할인을 요청했습니다.",
+1095898
+]
+]
+},
+"cheer up": {
+"tx": [
+[
+"Cheer up.",
+"힘내.",
+2946394
+]
+]
+},
+"calm down": {
+"tx": [
+[
+"Calm down!",
+"진정해.",
+1123494
+]
+]
+},
+"keep in touch": {
+"tx": [
+[
+"Keep in touch!",
+"앞으로도 서로 연락하고 지내요.",
+326314
+]
+]
+},
+"laugh at": {
+"tx": [
+[
+"Don't you laugh at me.",
+"날 비웃지마.",
+2275394
+]
+]
+},
+"help out": {
+"tx": []
+},
+"get on": {
+"tx": []
+},
+"get off": {
+"tx": []
+},
+"go out": {
+"tx": [
+[
+"I have to go out.",
+"저 가야겠어요.",
+2360515
+],
+[
+"You can't go out.",
+"나가면 안 돼요.",
+21990
+]
+]
+},
+"come in": {
+"tx": [
+[
+"Come in!",
+"들어와.",
+1037169
+]
+]
+},
+"arrive at": {
+"tx": [
+[
+"He arrived at the station.",
+"그는 역에 도착했다.",
+294092
+],
+[
+"How did you arrive at this conclusion?",
+"어떻게 이런 결론에 도달하셨나요?",
+37563
+]
+]
+},
+"get to": {
+"tx": []
+},
+"on foot": {
+"tx": [
+[
+"I came on foot.",
+"걸어서 왔어요.",
+1937753
+]
+]
+},
+"on the way": {
+"tx": [
+[
+"We're on the way home.",
+"우리는 집에 가는 중입니다.",
+6874255
+]
+]
+},
+"in front of": {
+"tx": [
+[
+"Tom stood in front of Mary.",
+"톰은 메리 앞에 섰다.",
+1877552
+],
+[
+"She got in front of the mirror.",
+"그녀는 거울 앞에 섰다.",
+12850676
+]
+]
+},
+"next to": {
+"tx": [
+[
+"She sat next to him.",
+"그녀는 그 옆에 앉았다.",
+887365
+],
+[
+"The post office is next to the library.",
+"우체국은 도서관 옆에 있어요.",
+13575966
+]
+]
+},
+"have fun": {
+"tx": [
+[
+"Have fun.",
+"즐거운 시간 보내라!",
+21267
+]
+]
+},
+"have a good time": {
+"tx": []
+},
+"take a picture": {
+"tx": []
+},
+"take a walk": {
+"tx": [
+[
+"He's out taking a walk.",
+"그는 산책하러 나갔습니다.",
+387450
+]
+]
+},
+"take a rest": {
+"tx": [
+[
+"Take a rest.",
+"쉬어.",
+19766
+],
+[
+"Tom is taking a rest.",
+"톰은 쉬고 있다.",
+1663074
+]
+]
+},
+"make noise": {
+"tx": []
+},
+"go shopping": {
+"tx": [
+[
+"I go shopping every morning.",
+"매일 아침, 쇼핑에 가.",
+3075828
+]
+]
+},
+"do the dishes": {
+"tx": [
+[
+"Tom didn't do the dishes.",
+"톰은 설거지를 하지 않았다.",
+4084378
+],
+[
+"It seems Mom is doing the dishes.",
+"엄마 설겆이 하시나 봐.",
+3659306
+]
+]
+},
+"clean up": {
+"tx": []
+},
+"set the table": {
+"tx": [
+[
+"My mother asked me to set the table.",
+"어머니가 내게 식탁의 준비를 하라고 부탁했다.",
+320750
+]
+]
+},
+"each other": {
+"tx": [
+[
+"They liked each other.",
+"그들은 서로 좋아 합니다",
+3895086
+]
+]
+},
+"one day": {
+"tx": [
+[
+"Space travel will one day become commonplace.",
+"우주 여행은 언젠가 일상적인 일이 될 거예요.",
+13561160
+],
+[
+"Children all leave the nest one day.",
+"언젠가 아이들은 다 둥지를 떠난다.",
+406978
+]
+]
+},
+"of course": {
+"tx": [
+[
+"Of course!",
+"물론이지!",
+433730
+]
+]
+},
+"for example": {
+"tx": [
+[
+"For example, this is a pen.",
+"예를 들면, 이것은 펜이다.",
+326004
+]
+]
+},
+"at once": {
+"tx": [
+[
+"Stop this at once.",
+"당장 그만해.",
+6620251
+],
+[
+"We must start at once.",
+"지금 당장 떠나야돼.",
+262745
+]
+]
+},
+"at the same time": {
+"tx": []
+},
+"as soon as": {
+"tx": [
+[
+"They will do it as soon as possible.",
+"그들은 가능한 한 빨리 할 거야.",
+13538336
+],
+[
+"Let's leave as soon as we finish breakfast.",
+"아침을 먹고 나서 출발합시다.",
+13559002
+]
+]
+},
+"a few": {
+"tx": [
+[
+"I have a few apples.",
+"나는 사과가 몇 개 있어요.",
+13536229
+]
+]
+},
+"a little": {
+"tx": [
+[
+"Speak a little louder.",
+"좀더 크게 말해라.",
+1256153
+],
+[
+"Stay a little longer.",
+"좀 더 있다 머물지 그래.",
+707191
+]
+]
+},
+"more and more": {
+"tx": [
+[
+"Tom is spending more and more time in Boston.",
+"톰은 점점 많은 시간을 보스턴에서 보내고 있어.",
+8426911
+]
+]
+}
+}

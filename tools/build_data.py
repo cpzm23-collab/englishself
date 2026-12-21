@@ -10,6 +10,12 @@ for u, c in zip(U, COMIC):
     u["c"] = c
 book = lambda B: [{"id": i, "t": t, "l": [list(x) for x in l]} for i, t, l in B]
 D = {"U": U, "W": book(W), "I": book(I)}
+# 단어장 보강 (tools/fetch_extra.py가 만든 것): 발음 기호 + Tatoeba 예문
+_ex = ROOT / "tools" / "extra.json"
+if _ex.exists():
+    D["EX"] = {k: {kk: (v[kk] if kk == "ipa" else [t[:2] for t in v[kk]]) for kk in ("ipa", "tx") if v.get(kk)}
+               for k, v in json.load(open(_ex, encoding="utf-8")).items()}
+    D["EX"] = {k: v for k, v in D["EX"].items() if v}
 
 # pictures
 TW = os.environ.get("TWEMOJI_DIR", str(ROOT / "tools" / "twemoji"))  # npm pack @twemoji/svg@15.0.0 후 package 폴더
