@@ -600,12 +600,25 @@ function vquiz(){const s=bookOf(V.tab)[V.vs];
  return [wrap(`<div class="lhead"><button class="x" data-vback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.vp/V.vq.length*100}%"></i></div><span class="note">${V.vp+1}/${V.vq.length}</span></div><div class="kind">${kind}</div>${top}${opts}`),
  V.vsel!=null?`<div class="foot ${V.vsel===a?"okf":"nof"}"><div class="wrap"><div class="fbm">${mascot(V.vsel===a?"cheer":"sad",52,CHK[V.vp%CHK.length])}<h3>${V.vsel===a?"정답이에요!":"아쉬워요"}</h3></div><p>${pic(w[2],28)} <b>${esc(w[0])}</b> = ${esc(w[1])}</p><button class="btn" data-vnext>계속</button></div></div>`:""]}
 
+function morph(el,html){const t=document.createElement("div");t.innerHTML=html;patch(el,t)}
+function patch(a,b){const bn=[...b.childNodes];
+ bn.forEach((y,i)=>{const x=a.childNodes[i];
+  if(!x)return a.appendChild(y);
+  if(x.nodeType!==y.nodeType||x.nodeName!==y.nodeName||x.nodeName==="INPUT"&&x.type!==y.type)return a.replaceChild(y,x);
+  if(x.nodeType!==1){if(x.nodeValue!==y.nodeValue)x.nodeValue=y.nodeValue;return}
+  for(const at of [...x.attributes])if(!y.hasAttribute(at.name))x.removeAttribute(at.name);
+  for(const at of y.attributes)if(x.getAttribute(at.name)!==at.value)x.setAttribute(at.name,at.value);
+  if(x.nodeName==="INPUT"){x.disabled=y.disabled;return}
+  patch(x,y)});
+ while(a.childNodes.length>bn.length)a.removeChild(a.lastChild)}
 function render(){setTimeout(()=>{try{warm()}catch(e){}},0);topbar();$("top").hidden=["intro","step","play","vcard","vquiz"].includes(V.view);let r;
  switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "book":r=book();break;case "bpage":r=bpage();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;default:r=home()}
  // 화면(view)이 바뀔 때만 들어오는 효과. 같은 화면에서 답을 누를 땐 효과 없이 바꿔서 깜빡이지 않게.
- const nv=V.view!==render.v;render.v=V.view;app.classList.remove("enter");app.innerHTML=r[0];foot.innerHTML=r[1]||"";if(nv){void app.offsetWidth;app.classList.add("enter")}
- const ti=$("typeIn");if(ti&&V.res==null){ti.addEventListener("input",()=>{V.typed=ti.value;const b=foot.querySelector("[data-check]");if(b)b.disabled=!ti.value.trim()});ti.addEventListener("keydown",e=>{if(e.key==="Enter"&&ti.value.trim()){e.preventDefault();check()}})}
- const pg=$("pages");if(pg){pg.addEventListener("scroll",()=>{clearTimeout(pg._t);pg._t=setTimeout(pgSync,60)});const n=V.pg||0;requestAnimationFrame(()=>{pg.scrollLeft=n*pg.clientWidth;pgSync()})}}
+ // 같은 화면에서는 바뀐 부분만 고쳐요(morph). 통째로 다시 그리면 휴대폰에서 깜빡여요.
+ const nv=V.view!==render.v;render.v=V.view;
+ if(nv){app.classList.remove("enter");app.innerHTML=r[0];foot.innerHTML=r[1]||"";void app.offsetWidth;app.classList.add("enter")}else{morph(app,r[0]);morph(foot,r[1]||"")}
+ const ti=$("typeIn");if(ti&&V.res==null&&!ti._on){ti._on=1;ti.addEventListener("input",()=>{V.typed=ti.value;const b=foot.querySelector("[data-check]");if(b)b.disabled=!ti.value.trim()});ti.addEventListener("keydown",e=>{if(e.key==="Enter"&&ti.value.trim()){e.preventDefault();check()}})}
+ const pg=$("pages");if(pg){if(!pg._on){pg._on=1;pg.addEventListener("scroll",()=>{clearTimeout(pg._t);pg._t=setTimeout(pgSync,60)})}const n=V.pg||0;requestAnimationFrame(()=>{pg.scrollLeft=n*pg.clientWidth;pgSync()})}}
 
 document.addEventListener("keydown",e=>{if((V.view==="intro"||V.view==="step")&&(e.key==="ArrowRight"||e.key==="ArrowLeft"))pgGo(e.key==="ArrowRight"?1:-1)});
 document.addEventListener("click",e=>{const b=e.target.closest("button,.pop");if(!b)return;const d=b.dataset;
