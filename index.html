@@ -229,6 +229,7 @@ td:first-child{font-weight:700}
 .wdc span{display:grid;justify-items:center;background:var(--bg);border-radius:var(--r1);padding:4px 12px}
 .wdc b{font-size:var(--f3)}.wdc small{font-size:var(--f1);color:var(--soft)}
 .why p{margin:8px 0 0;font-size:var(--f2);line-height:1.55}
+.rep{display:flex;gap:8px;margin:8px 0 0}.rep button{display:flex;align-items:center;gap:8px;text-align:left;background:var(--bg);border:2px solid var(--line);font-size:var(--f3);padding:8px 16px}.rep button:first-child{flex:1}.rep svg{width:20px;height:20px;flex:none;color:var(--acc)}.rep .slow{flex:none;font-size:var(--f2);color:var(--acc);font-weight:700}
 .fbm{display:flex;align-items:center;gap:12px}.fbm svg{flex:none}
 .pungi{overflow:visible}
 /* 단계 팝업: 화면보다 길면 팝업 안에서 스크롤 */
@@ -526,12 +527,18 @@ function play(){const it=V.items[V.pos],L=U[it.u];let body="",ready=false,kind="
  let f="";
  if(it.t==="match")f=V.mdone.length===4?`<div class="foot okf"><div class="wrap"><div class="fbm">${mascot("wow",52)}<h3>짝 맞추기 완료!</h3></div><button class="btn" data-next>계속</button></div></div>`:"";
  else if(V.res==null)f=`<div class="foot"><div class="wrap"><button class="btn" data-check ${ready?"":"disabled"}>확인</button></div></div>`;
- else{const ok=V.res;const ans=it.k==="q"?L.q[it.i][1][0]:L.x[it.i][0];const ex=it.k==="q"?L.q[it.i][2]:L.x[it.i][1];const dt=it.k==="q"?L.q[it.i][3]:L.x[it.i][2];
+ else{const ok=V.res,en=ansEn(it);const ans=it.k==="q"?L.q[it.i][1][0]:L.x[it.i][0];const ex=it.k==="q"?L.q[it.i][2]:L.x[it.i][1];const dt=it.k==="q"?L.q[it.i][3]:L.x[it.i][2];
   const why=dt?`<div class="why">${dt.w?`<div class="wdc">${dt.w.map(([e,k])=>`<span><b>${esc(e)}</b><small>${esc(k)}</small></span>`).join("")}</div>`:""}${dt.n?`<p>${esc(dt.n)}</p>`:""}</div>`:"";
-  f=`<div class="foot ${ok?"okf":"nof"}"><div class="wrap"><div class="fbm">${mascot(ok?"cheer":"sad",52,CHK[V.pos%CHK.length])}<h3>${ok?(V.combo>=3?V.combo+"연속 정답!":"정답이에요!"):"아쉬워요"}</h3></div><p>${ok?"":"정답: <b>"+esc(ans)+"</b><br>"}${esc(ex)}</p>${why}<button class="btn" data-next>계속</button></div></div>`}
+  f=`<div class="foot ${ok?"okf":"nof"}"><div class="wrap"><div class="fbm">${mascot(ok?"cheer":"sad",52,CHK[V.pos%CHK.length])}<h3>${ok?(V.combo>=3?V.combo+"연속 정답!":"정답이에요!"):"아쉬워요"}</h3></div>${en?`<div class="rep"><button data-rep>${SPK}<b>${esc(en)}</b></button><button class="slow" data-repslow>천천히</button></div>`:""}<p>${ok?"":"정답: <b>"+esc(ans)+"</b><br>"}${esc(ex)}</p>${why}<button class="btn" data-next>계속</button></div></div>`}
  const pct=V.pos/V.items.length*100;
  return [wrap(`<div class="lhead"><button class="x" data-quit aria-label="그만하기">×</button><div class="lbar"><i style="width:${pct}%"></i></div>${V.mode==="test"?'<span class="note">레벨 테스트</span>':V.mode==="practice"?'<span class="note">복습</span>':`<span class="st"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></svg>${S.hearts}</span>`}</div>
  <div class="combo">${V.combo>=3?V.combo+" 콤보":""}</div><div class="kind">${kind}</div>${body}`),f]}
+// 답한 문제의 영어 문장: 예문이면 그대로, 빈칸 문제면 정답을 채운 문장, 아니면 영어로 된 정답 보기. 영어가 없으면 null.
+// 틀린·어색한 문장을 고르는 문제는 정답이 틀린 영어라 읽지 않아요.
+function ansEn(it){const L=U[it.u];if(it.k==="x")return L.x[it.i][0];const q=L.q[it.i],a=q[1][0];
+ if(/틀린|어색|아닌|없는|않은/.test(q[0])||a.includes("___"))return null;
+ const stem=q[0].replace(/\s*\([^()]*[가-힣][^()]*\)\s*$/,"").replace(/\s*\([a-z ]+\)/g,"");let t=stem.includes("___")?stem.replace("___",a):/[가-힣]/.test(stem)?a:null;
+ return t&&/[A-Za-z]/.test(t)&&!/[가-힣]/.test(t)?t.replace(/\s+/g," ").replace(/\s+([.,!?])/g,"$1").trim():null}
 function check(){const it=V.items[V.pos],L=U[it.u];let ok=false;
  if(it.t==="choose")ok=V.sel===L.q[it.i][1][0];
  if(it.t==="type")ok=norm(V.typed)===norm(L.q[it.i][1][0]);
@@ -542,7 +549,7 @@ function check(){const it=V.items[V.pos],L=U[it.u];let ok=false;
  else{V.miss++;V.combo=0;sfx("no");if(!S.wrong.some(key))S.wrong.push([it.u,it.k,it.i]);
   if(!free()){regen();if(S.hearts>=MAXH)S.hTime=Date.now();S.hearts=Math.max(0,S.hearts-1)}
   const tag=it.u+it.k+it.i+it.t;if(!V.requeued.includes(tag)){V.requeued.push(tag);V.items.push(Object.assign({},it))}}
- if(it.k==="x"&&ok)setTimeout(()=>say(L.x[it.i][0]),350);
+ {const en=ansEn(it);if(en)setTimeout(()=>say(en),ok?350:450)}
  if(V.mode!=="test")srs(it,ok);save();render()}
 function next(){if(!free()&&S.hearts<=0){sfx("no");return go({view:"over"})}
  V.pos++;if(V.pos>=V.items.length)return finish();prep();render();app.scrollTop=0}
@@ -649,6 +656,8 @@ if(d.test!=null)return begin("test");
  const it=V.items&&V.items[V.pos];
  if(d.sayx!=null)return say(U[it.u].x[it.i][0]);
  if(d.sayslow!=null)return say(U[it.u].x[it.i][0],true);
+ if(d.rep!=null)return say(ansEn(it));
+ if(d.repslow!=null)return say(ansEn(it),true);
  if(d.pick!=null&&V.res==null){V.sel=V.opts[+d.pick];return render()}
  if(d.hint!=null){V.hint=true;return render()}
  if(d.b!=null&&V.res==null){const j=+d.b;if(!V.built.includes(j))V.built.push(j);return render()}
