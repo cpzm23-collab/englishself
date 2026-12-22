@@ -42,7 +42,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .st svg{width:22px;height:22px;flex:none;color:var(--soft)}
 .st small{font-weight:400;font-size:var(--f1);color:var(--soft)}
 .chip{background:var(--card);border:1px solid var(--line);min-height:44px;width:44px;padding:0;display:grid;place-items:center;border-radius:50%}.chip svg{width:22px;height:22px}.top[hidden]{display:none}
-#app{flex:1;overflow-y:auto;overflow-x:hidden;padding:12px 0 16px}
+#app{flex:1;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable both-edges;padding:12px 0 16px}
 .page .pk{margin-bottom:0}.intro-head{margin-bottom:8px!important}
 #foot{flex:none}
 #foot:empty{display:none}
@@ -85,9 +85,9 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .now{font:700 var(--f1) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;background:var(--blue);color:#fff;border-radius:var(--r1);padding:4px 12px}
 .go2{display:block;width:100%;margin-top:12px;background:var(--card);color:var(--ink);border:1px solid var(--line);font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif}
 .steps{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}.steps .btn{width:100%}
-.exs{display:grid;gap:8px;margin:16px 0}
-.ex{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:2px solid var(--line)}
-.ex svg{width:22px;height:22px;flex:none;color:var(--acc);order:1;align-self:flex-start;margin-top:2px}.ex>span{flex:1;min-width:0}.ex b{display:block;font-size:var(--f3)}.ex small{display:block;font-size:var(--f2);color:var(--soft)}
+.exs{display:grid;gap:12px;margin:16px 0}
+.ex{display:flex;gap:16px;align-items:center;width:100%;text-align:left;background:var(--card);border:2px solid var(--line);padding:16px 20px;line-height:1.45}
+.ex svg{width:22px;height:22px;flex:none;color:var(--acc);order:1;align-self:flex-start;margin-top:2px}.ex>span{flex:1;min-width:0}.ex b{display:block;font-size:var(--f3)}.ex small{display:block;font-size:var(--f2);color:var(--soft);margin-top:4px}
 .goal{height:10px;background:var(--line);border-radius:var(--r1);overflow:hidden}.goal i{display:block;height:100%;background:var(--blue);border-radius:var(--r1);transition:width .5s}
 
 .src{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:var(--f1);color:var(--soft)}
@@ -146,8 +146,6 @@ td:first-child{font-weight:700}
 .bars b{font-size:var(--f2)}
 .bname{display:flex;gap:16px;padding:8px 8px 0}.bname span{flex:1;text-align:center;font-size:var(--f1);color:var(--soft)}
 .tl svg{width:100%;height:auto;display:block}
-.ex{display:flex;gap:12px;align-items:center;padding:12px 0;border-top:1px dashed var(--line)}.ex:first-of-type{border-top:0}
-.ex div{flex:1}.ex .en{font-weight:700;font-size:var(--f3)}.ex .k{color:var(--soft);font-size:var(--f2)}
 .say{background:var(--blue);color:#fff;font-size:var(--f2);padding:8px 12px;min-height:44px;flex:none}
 </style>
 
@@ -251,7 +249,7 @@ td:first-child{font-weight:700}
 .bh{font-size:var(--f4);margin:32px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
 .bh small,.bsec h3 small{font:400 var(--f1) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;color:var(--soft);margin-left:4px}
 .bsec{margin:16px 0 24px}.bsec h3{font-size:var(--f3);color:var(--acc)}.bsec p{margin:8px 0;line-height:1.65}
-.exn{color:var(--ink)!important;margin-top:4px;line-height:1.5}
+.exn{color:var(--ink)!important;margin-top:12px!important;padding-top:12px;border-top:1px dashed var(--line);line-height:1.6}
 .bq{padding-left:24px;display:grid;gap:8px}
 .bq summary{cursor:pointer;font-weight:700;line-height:1.5;padding:4px 0}
 .bq .bo{display:block;font-weight:400;font-size:var(--f2);color:var(--soft)}
