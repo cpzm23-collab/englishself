@@ -42,7 +42,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .st svg{width:22px;height:22px;flex:none;color:var(--soft)}
 .st small{font-weight:400;font-size:var(--f1);color:var(--soft)}
 .chip{background:var(--card);border:1px solid var(--line);min-height:44px;width:44px;padding:0;display:grid;place-items:center;border-radius:50%}.chip svg{width:22px;height:22px}.top[hidden]{display:none}
-#app{flex:1;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;padding:12px 0 16px}
+#app{flex:1;overflow-y:auto;overflow-x:hidden;padding:12px 0 16px}
 .page .pk{margin-bottom:0}.intro-head{margin-bottom:8px!important}
 #foot{flex:none}
 #foot:empty{display:none}
@@ -292,8 +292,8 @@ td:first-child{font-weight:700}
  #foot .tabs button.on{background:color-mix(in srgb,var(--blue) 12%,var(--bg))}
 }
 /* 움직임: 짧고 부드럽게 */
-button{transition:transform .12s ease,background-color .2s,border-color .2s,color .2s}
-button:active:not(:disabled){transform:scale(.97)}
+button{transition:opacity .12s ease,background-color .2s,border-color .2s,color .2s}
+button:active:not(:disabled){opacity:.75}
 #app.enter>*{animation:enter .32s cubic-bezier(.2,.7,.2,1)}
 @keyframes enter{from{opacity:0;transform:translateY(8px)}}
 .foot.okf,.foot.nof,.pop>div,.toast{animation:up .28s cubic-bezier(.2,.7,.2,1)}
