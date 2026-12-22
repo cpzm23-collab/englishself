@@ -340,9 +340,27 @@ function webSay(text,slow){try{const ss=window.speechSynthesis;const u=new Speec
 const AB=()=>window.AUDB||{};
 // 소리는 누를 때 audio_src/*.mp3를 받아요. AUDB(aud0~3.js)가 있으면 그걸 먼저 써요(아티팩트용).
 const AF=k=>AB()[k]||(DATA.AUD[k]?"audio_src/"+DATA.AUD[k].slice(2):/^(ok|no|win)$/.test(k)?`audio_src/${k}.mp3`:null);
+// 빠른 소리: 화면이 바뀔 때 나올 소리를 미리 받아 풀어 두고(BUF), 누르면 바로 틀어요.
+// 아직 준비 안 됐거나 느리게 듣기면 예전처럼 <audio>로. 옛 아이폰(무음 스위치에 Web Audio가 꺼짐)은 예전 방식만.
+const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
+if(navigator.audioSession)try{navigator.audioSession.type="playback"}catch(e){}
+const CTX=window.AudioContext||window.webkitAudioContext,FAST=!!CTX&&(!IOS||!!navigator.audioSession);
+let AC=null;const BUF=new Map(),PLAYING={};
+function ac(){if(!FAST)return null;if(!AC)AC=new CTX();if(AC.state==="suspended")AC.resume();return AC}
+addEventListener("pointerdown",()=>ac(),{capture:true,passive:true});
+function warmFile(f){if(!f||BUF.has(f)||!ac())return;
+ BUF.set(f,fetch(f).then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(b=>new Promise((y,n)=>AC.decodeAudioData(b,y,n))).then(b=>BUF.set(f,b)).catch(()=>BUF.delete(f)))}
+function playBuf(f,ch,vol){const b=BUF.get(f);if(!(b instanceof AudioBuffer)||!AC||AC.state!=="running")return false;
+ try{PLAYING[ch]&&PLAYING[ch].stop()}catch(e){}const src=AC.createBufferSource(),g=AC.createGain();src.buffer=b;g.gain.value=vol;src.connect(g).connect(AC.destination);src.start();PLAYING[ch]=src;return true}
+function stopVoice(){try{voice.pause()}catch(e){}try{PLAYING.v&&PLAYING.v.stop()}catch(e){}}
+function warm(){if(!FAST)return;["ok","no","win"].forEach(k=>warmFile(AF(k)));const t=new Set();document.querySelectorAll("[data-say],[data-sayw]").forEach(e=>t.add(e.dataset.say||e.dataset.sayw));
+ if(V.items)for(const it of V.items.slice(V.pos,V.pos+2))if(it&&it.k==="x"&&U[it.u])t.add(U[it.u].x[it.i][0]);
+ if(V.vq){const s=bookOf(V.tab)[V.vs];if(s)for(const q of V.vq.slice(V.vp,V.vp+2)){const j=typeof q==="number"?q:q&&q.j;if(s.l[j])t.add(s.l[j][0])}}
+ [...t].slice(0,16).forEach(x=>warmFile(AF(x)))}
 function say(text,slow){const f=AF(text);if(!f)return webSay(text,slow);
- try{voice.pause();voice.src=f;voice.playbackRate=slow?.75:1;try{voice.preservesPitch=true}catch(e){}const p=voice.play();if(p)p.catch(()=>webSay(text,slow))}catch(e){webSay(text,slow)}}
-function sfx(kind){if(!S.sfx)return;try{fx.pause();const f=AF(kind);if(!f)return;fx.src=f;fx.volume=.6;const p=fx.play();if(p)p.catch(()=>{})}catch(e){}}
+ if(!slow){stopVoice();if(playBuf(f,"v",1))return;warmFile(f)}
+ try{stopVoice();voice.src=f;voice.playbackRate=slow?.75:1;try{voice.preservesPitch=true}catch(e){}const p=voice.play();if(p)p.catch(()=>webSay(text,slow))}catch(e){webSay(text,slow)}}
+function sfx(kind){if(!S.sfx)return;try{const f=AF(kind);if(!f)return;if(playBuf(f,"fx",.6))return;warmFile(f);fx.pause();fx.src=f;fx.volume=.6;const p=fx.play();if(p)p.catch(()=>{})}catch(e){}}
 const SPK='<svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18 6a8.5 8.5 0 0 1 0 12" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 
 const CH={pong:{n:"퐁이",d:"겁 많은 아기 오리"},dal:{n:"달수",d:"장난꾸러기 수달"},kang:{n:"깡이",d:"겁 없는 돌격 토끼"},do:{n:"도치",d:"똑똑한 고슴도치"}};
@@ -582,7 +600,7 @@ function vquiz(){const s=bookOf(V.tab)[V.vs];
  return [wrap(`<div class="lhead"><button class="x" data-vback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.vp/V.vq.length*100}%"></i></div><span class="note">${V.vp+1}/${V.vq.length}</span></div><div class="kind">${kind}</div>${top}${opts}`),
  V.vsel!=null?`<div class="foot ${V.vsel===a?"okf":"nof"}"><div class="wrap"><div class="fbm">${mascot(V.vsel===a?"cheer":"sad",52,CHK[V.vp%CHK.length])}<h3>${V.vsel===a?"정답이에요!":"아쉬워요"}</h3></div><p>${pic(w[2],28)} <b>${esc(w[0])}</b> = ${esc(w[1])}</p><button class="btn" data-vnext>계속</button></div></div>`:""]}
 
-function render(){topbar();$("top").hidden=["intro","step","play","vcard","vquiz"].includes(V.view);let r;
+function render(){setTimeout(()=>{try{warm()}catch(e){}},0);topbar();$("top").hidden=["intro","step","play","vcard","vquiz"].includes(V.view);let r;
  switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "book":r=book();break;case "bpage":r=bpage();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;default:r=home()}
  app.innerHTML=r[0];foot.innerHTML=r[1]||"";
  const ti=$("typeIn");if(ti&&V.res==null){ti.addEventListener("input",()=>{V.typed=ti.value;const b=foot.querySelector("[data-check]");if(b)b.disabled=!ti.value.trim()});ti.addEventListener("keydown",e=>{if(e.key==="Enter"&&ti.value.trim()){e.preventDefault();check()}})}
