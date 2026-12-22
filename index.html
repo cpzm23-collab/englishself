@@ -328,7 +328,7 @@ const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math
 const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/[.?!,]+$/,"").replace(/\s+/g," ").trim();
 const wrap=h=>`<div class="wrap">${h}</div>`;
 const seg=s=>{try{return [...new Intl.Segmenter().segment(s)].map(x=>x.segment)}catch(e){return [...s]}};
-const pic=(e,sz)=>`<span class="em" style="width:${sz}px;height:${sz}px">${PICS[e]||""}</span>`;
+const pic=(e,sz)=>!PICS[e]?"":`<span class="em" style="width:${sz}px;height:${sz}px">${PICS[e]||""}</span>`;
 const scene=(s,sz)=>seg(s).map(e=>pic(e,sz)).join("");
 
 /* sound: real audio files, so the phone's mute switch and the speaker button don't block them */
@@ -463,7 +463,7 @@ function home(){const t=todayXp(),n=nextStage(),allDone=U.every((u,i)=>done(i)),
    h+=`<li><button class="stn ${cls}" data-node="${i}" aria-label="${i+1}단계 ${u.t}${cls==="lock"?" (잠김)":""}"><span class="dot">${cls==="lock"?'<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2" fill="currentColor"/><path d="M8 11V8a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.5" fill="none"/></svg>':i+1}</span><span><b>${u.t}</b><small>${u.k}${u.st&&!done(i)&&S.sp[i]?` · 스텝 ${S.sp[i]}/${u.st.length}`:""}</small></span>${cls==="cur"?'<span class="now">지금</span>':`<span class="stars">${"★".repeat(S.stars[i]||0)}</span>`}</button></li>`});
   h+="</ol>"});
  if(U.some((u,i)=>done(i))&&!allDone)h+=`<button class="btn ghost" data-test>레벨 테스트 (처음부터 다시)</button>`;
- h+=`<div class="src"><b>참고 자료</b><br>교육부(2022). 영어과 교육과정. 교육부 고시 제2022-33호 [별책 14] — '의사소통에 필요한 언어형식'과 기본 어휘 목록을 바탕으로 문법·단어를 골랐어요. 숙어는 교과서에 자주 나오는 표현으로 골랐어요(참조 문서 없음).<br>캐릭터: 퐁이·달수·깡이 (오리지널). 그림: Twemoji (CC BY 4.0). 발음: Kokoro 음성 합성, 발음기호: Free Dictionary API (위키낱말사전, CC BY-SA). 추가 예문: Tatoeba (tatoeba.org, CC BY 2.0 FR).<br>기록은 이 기기의 브라우저에만 저장돼요.</div>`;
+ h+=`<div class="src"><b>참고 자료</b><br>교육부(2022). 영어과 교육과정. 교육부 고시 제2022-33호 [별책 14] — '의사소통에 필요한 언어형식'과 기본 어휘 목록을 바탕으로 문법·단어를 골랐어요. 숙어는 교과서에 자주 나오는 표현으로 골랐어요(참조 문서 없음).<br>캐릭터: 퐁이·달수·깡이 (오리지널). 그림: Twemoji (CC BY 4.0). 발음: Kokoro 음성 합성, 발음기호: Free Dictionary API (위키낱말사전, CC BY-SA). 추가 예문: Tatoeba (tatoeba.org, CC BY 2.0 FR). 자주 쓰는 단어 목록: NGSL 1.2 (Browne, Culligan & Phillips, newgeneralservicelist.com, CC BY-SA 4.0) — 뜻·예문은 직접 썼어요.<br>기록은 이 기기의 브라우저에만 저장돼요.</div>`;
  if(V.pop!=null){const i=V.pop,u=U[i],ok=unlocked(i);
   h+=`<div class="pop" data-close><div role="dialog" aria-label="${u.t}"><button class="x popx" data-closeb aria-label="닫기">×</button><div class="note">${i+1}단계 · ${u.k}</div><h2>${u.t}</h2>${ok&&u.st?`<p>스텝마다 배운 것만 문제로 나와요. 스텝을 다 하면 종합 문제!</p><ol class="steps">${u.st.map((s,j)=>{const sp=S.sp[i]||0;return `<li><button class="btn${j<sp?" ghost":""}" data-step="${i}:${j}" ${j>sp?"disabled":""}>${j<sp?"✓ ":""}스텝 ${j+1} · ${s.t}</button></li>`}).join("")}<li><button class="btn${done(i)?" ghost":""}" data-start="${i}" ${(S.sp[i]||0)<u.st.length?"disabled":""}>종합 문제${done(i)?" · 별 "+S.stars[i]+"개":""}</button></li></ol>`:ok?`<p>${done(i)?"별 "+S.stars[i]+"개를 받았어요. 다시 하면 별을 더 모을 수 있어요.":"만화·표·그림 3장을 넘겨 보고, 문제 10개를 풀어요."}</p><button class="btn" data-start="${i}">${done(i)?"다시 하기":"시작하기"}</button>`:`<p>앞 단계를 먼저 깨야 열려요.</p>`}</div></div>`}
  return [band+wrap(h),tabs()]}
@@ -577,7 +577,7 @@ function note(){let h=`<h1 style="font-size:var(--f5)">오답노트</h1><p class
 const bookOf=k=>k==="words"?W:I;
 function setList(){const B=bookOf(V.tab),isW=V.tab==="words";
  let h=`<h1 style="font-size:var(--f5)">${isW?"그림 단어장":"그림 숙어장"}</h1><p class="note">그림을 먼저 보고 뜻을 떠올려요. 카드로 외우고, 그림 퀴즈로 확인해요.</p><div class="sets">`;
- h+=B.map((s,si)=>{const kn=s.l.filter(w=>S.known[s.id+":"+w[0]]).length;return `<div class="set"><h3>${esc(s.t)}</h3><div class="prev">${s.l.slice(0,6).map(w=>pic(w[2],36)).join("")}</div><div class="pb"><i style="width:${kn/s.l.length*100}%"></i></div><div class="note">외운 것 ${kn} / ${s.l.length}</div><div class="row2" style="margin-top:10px"><button class="btn ghost" data-vquiz="${si}">그림 퀴즈</button><button class="btn" data-vcard="${si}">카드로 외우기</button></div></div>`}).join("");
+ h+=B.map((s,si)=>{const kn=s.l.filter(w=>S.known[s.id+":"+w[0]]).length;return `<div class="set"><h3>${esc(s.t)}</h3><div class="prev">${s.l.slice(0,6).map(w=>pic(w[2],36)).join("")}</div><div class="pb"><i style="width:${kn/s.l.length*100}%"></i></div><div class="note">외운 것 ${kn} / ${s.l.length}</div><div class="row2" style="margin-top:10px"><button class="btn ghost" data-vquiz="${si}">${s.l.every(w=>w[2])?"그림 퀴즈":"퀴즈"}</button><button class="btn" data-vcard="${si}">카드로 외우기</button></div></div>`}).join("");
  return [wrap(h+"</div>"),tabs()]}
 function vcardStart(si){const s=bookOf(V.tab)[si];const unk=s.l.map((w,j)=>j).filter(j=>!S.known[s.id+":"+s.l[j][0]]);
  go({view:"vcard",vs:si,vq:shuf(unk.length?unk:s.l.map((w,j)=>j)),vp:0,flip:false});const w=s.l[V.vq[0]];if(w)say(w[0])}
@@ -585,12 +585,12 @@ const EXI=k=>(DATA.EX&&DATA.EX[k])||{};
 function vcard(){const s=bookOf(V.tab)[V.vs];if(V.vp>=V.vq.length){return [wrap(`<div class="end">${mascot("cheer",130,"pong")}<h1>한 바퀴 끝!</h1><p>${esc(s.t)}: 외운 것 ${s.l.filter(w=>S.known[s.id+":"+w[0]]).length} / ${s.l.length}</p></div>`),`<div class="foot"><div class="wrap"><button class="btn" data-vcard="${V.vs}">한 번 더</button><button class="btn ghost" data-vback>목록으로</button></div></div>`]}
  const w=s.l[V.vq[V.vp]];
  return [wrap(`<div class="lhead"><button class="x" data-vback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.vp/V.vq.length*100}%"></i></div><span class="note">${V.vp+1}/${V.vq.length}</span></div>
- <div class="fc"><button data-flip class="${V.flip?"back":""}" aria-label="카드 뒤집기">${V.flip?`${pic(w[2],70)}<span class="wd">${esc(w[1])}</span><span>${esc(w[0])}</span><span class="exs">${esc(w[3])}</span><span class="exk">${esc(w[4])}</span>`:`${pic(w[2],120)}<span class="wd">${esc(w[0])}</span>${EXI(w[0]).ipa?`<span class="ipa">${esc(EXI(w[0]).ipa)}</span>`:""}<span class="tap">그림을 보고 뜻을 떠올린 뒤 눌러요</span>`}</button></div>
+ <div class="fc"><button data-flip class="${V.flip?"back":""}" aria-label="카드 뒤집기">${V.flip?`${pic(w[2],70)}<span class="wd">${esc(w[1])}</span><span>${esc(w[0])}</span><span class="exs">${esc(w[3])}</span><span class="exk">${esc(w[4])}</span>`:`${pic(w[2],120)}<span class="wd">${esc(w[0])}</span>${EXI(w[0]).ipa?`<span class="ipa">${esc(EXI(w[0]).ipa)}</span>`:""}<span class="tap">${w[2]?"그림을 보고 ":""}뜻을 떠올린 뒤 눌러요</span>`}</button></div>
  <div class="spk"><button data-sayw="${esc(w[0])}">${SPK}단어</button><button class="slow" data-sayw="${esc(w[3])}">예문 듣기</button></div>${V.flip&&EXI(w[0]).tx?`<div class="txs"><p class="flab">예문 더 보기 <small>Tatoeba</small></p>${EXI(w[0]).tx.map(([e,k])=>`<button class="ex" data-sayw="${esc(e)}">${SPK}<span><b>${esc(e)}</b><small>${esc(k)}</small></span></button>`).join("")}</div>`:""}`),
  `<div class="foot"><div class="wrap"><div class="row2"><button class="btn ghost" data-vknow="0">또 볼래요</button><button class="btn" data-vknow="1">알아요</button></div></div></div>`]}
 // 듣고 그림 고르기: 그림만 보고 헷갈리지 않는 명사만 (묶음에 4개 이상일 때)
 const LP=new Set("school lunch notebook uniform science family baby grandmother child island river mountain forest ocean earth museum hospital market city bridge plant village festival".split(" "));
-function vquizStart(si){const s=bookOf(V.tab)[si];const cl=s.l.filter(w=>LP.has(w[0])).length>=4;const q=shuf(s.l.map((w,j)=>j)).slice(0,10).map(j=>{const ts=cl&&LP.has(s.l[j][0])?["pic","listen","mean"]:["pic","mean"];return {j,t:ts[Math.floor(Math.random()*ts.length)]}});
+function vquizStart(si){const s=bookOf(V.tab)[si];const cl=s.l.filter(w=>LP.has(w[0])).length>=4;const q=shuf(s.l.map((w,j)=>j)).slice(0,10).map(j=>{const ts=!s.l[j][2]?["mean"]:cl&&LP.has(s.l[j][0])?["pic","listen","mean"]:["pic","mean"];return {j,t:ts[Math.floor(Math.random()*ts.length)]}});
  go({view:"vquiz",vs:si,vq:q,vp:0,vsel:null,vok:0,vopts:null});vqAuto()}
 function vqAuto(){const s=bookOf(V.tab)[V.vs],q=V.vq&&V.vq[V.vp];if(q&&q.t==="listen")say(s.l[q.j][0])}
 function vquiz(){const s=bookOf(V.tab)[V.vs];

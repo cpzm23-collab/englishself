@@ -1,0 +1,502 @@
+# NGSL 1.2 빈도 상위 500개 (Browne, Culligan & Phillips, CC BY-SA 4.0, newgeneralservicelist.com)
+# 단어|뜻|그림(없으면 비움)|예문|예문 해석   ← 뜻·예문은 직접 썼어요. 순서는 ngsl_rank.txt(빈도순)를 따라요.
+the|그 (정해진 것 앞에)||Close the door, please.|그 문 좀 닫아 줘.
+be|~이다, 있다||I want to be a doctor.|나는 의사가 되고 싶어.
+and|그리고, ~와||I like cats and dogs.|나는 고양이와 개를 좋아해.
+of|~의||She is the captain of our team.|그녀는 우리 팀의 주장이야.
+to|~에게, ~로||I walk to school.|나는 학교로 걸어가.
+a|하나의 (셀 수 있는 것 앞에)||I have a sister.|나는 언니가 한 명 있어.
+in|~ 안에||The cat is in the box.|고양이가 상자 안에 있어.
+have|가지다, 먹다||I have two pencils.|나는 연필이 두 자루 있어.
+it|그것||It is raining.|비가 오고 있어.
+you|너, 당신||You are my best friend.|너는 내 가장 친한 친구야.
+he|그 (남자)||He plays soccer every day.|그는 매일 축구를 해.
+for|~을 위해, ~ 동안||This gift is for you.|이 선물은 너를 위한 거야.
+they|그들||They live in Busan.|그들은 부산에 살아.
+not|~ 아니다||I am not hungry.|나는 배고프지 않아.
+that|저것, 그것||Look at that bird!|저 새 좀 봐!
+we|우리||We are in the same class.|우리는 같은 반이야.
+on|~ 위에||The book is on the desk.|책이 책상 위에 있어.
+with|~와 함께||I went there with my mom.|나는 엄마와 함께 거기에 갔어.
+this|이것||This is my bag.|이건 내 가방이야.
+I|나||I am fourteen years old.|나는 열네 살이야.
+do|하다||I do my homework after dinner.|나는 저녁 먹고 숙제를 해.
+as|~처럼, ~로서||He works as a cook.|그는 요리사로 일해.
+at|~에 (장소·시간)||See you at three.|세 시에 보자.
+she|그녀||She sings very well.|그녀는 노래를 아주 잘해.
+but|하지만||It is small but strong.|그건 작지만 튼튼해.
+from|~로부터, ~ 출신||I am from Korea.|나는 한국에서 왔어.
+by|~ 옆에, ~로 (수단)||I go to school by bus.|나는 버스로 학교에 가.
+will|~할 것이다||I will call you later.|나중에 전화할게.
+or|또는||Tea or coffee?|차 아니면 커피?
+say|말하다|💬|What did you say?|뭐라고 했어?
+go|가다|🚶|Let's go home.|집에 가자.
+so|그래서, 아주||I was tired, so I slept early.|피곤해서 일찍 잤어.
+all|모든||All the students are here.|학생들이 모두 여기 있어.
+if|만약 ~라면||If it rains, we will stay home.|비가 오면 우리는 집에 있을 거야.
+one|하나|1️⃣|I have one brother.|나는 남동생이 한 명 있어.
+would|~할 것이다 (공손·가정)||Would you like some water?|물 좀 드릴까요?
+about|~에 대해, 약||This book is about animals.|이 책은 동물에 관한 거야.
+can|~할 수 있다||I can swim.|나는 수영할 수 있어.
+which|어느 것||Which color do you like?|어느 색을 좋아해?
+there|거기에||Put it over there.|그거 저기에 놔.
+know|알다||I know his name.|나는 그의 이름을 알아.
+more|더 많은||I need more time.|나는 시간이 더 필요해.
+get|얻다, 받다||I got a letter today.|오늘 편지를 받았어.
+who|누구||Who is that boy?|저 남자아이는 누구야?
+like|좋아하다, ~처럼|👍|I like pizza.|나는 피자를 좋아해.
+when|언제, ~할 때||Call me when you arrive.|도착하면 전화해.
+think|생각하다|🤔|I think you are right.|네 말이 맞는 것 같아.
+make|만들다||Let's make a cake.|케이크를 만들자.
+time|시간|⏰|What time is it?|몇 시야?
+see|보다|👀|I can see the sea.|바다가 보여.
+what|무엇||What is your name?|네 이름이 뭐야?
+up|위로|⬆️|Stand up, please.|일어나 주세요.
+some|약간의, 몇몇||I want some milk.|우유를 조금 마시고 싶어.
+other|다른||Do you have other colors?|다른 색도 있어요?
+out|밖으로||Let's go out and play.|밖에 나가서 놀자.
+good|좋은|😊|This is a good idea.|이거 좋은 생각이다.
+people|사람들|👥|Many people came to the party.|많은 사람들이 파티에 왔어.
+year|해, 년|📅|I started piano last year.|나는 작년에 피아노를 시작했어.
+take|가져가다, 타다||Take an umbrella with you.|우산 가져가.
+no|아니, 없는|🙅|No, thank you.|아니요, 괜찮아요.
+well|잘||She speaks English well.|그녀는 영어를 잘해.
+because|~ 때문에||I stayed home because I was sick.|아파서 집에 있었어.
+very|아주||It is very cold today.|오늘 아주 추워.
+just|단지, 방금||I just finished lunch.|방금 점심을 다 먹었어.
+come|오다||Come here, please.|이리 와 줘.
+could|~할 수 있었다, ~해 주시겠어요||Could you help me?|저 좀 도와주시겠어요?
+work|일하다, 일|💼|My dad works at a bank.|우리 아빠는 은행에서 일해.
+use|사용하다||Can I use your phone?|네 휴대폰 써도 돼?
+than|~보다||He is taller than me.|그는 나보다 키가 커.
+now|지금||I am busy now.|나는 지금 바빠.
+then|그때, 그다음에||Wash your hands, then eat.|손 씻고 나서 먹어.
+also|또한||I also like music.|나도 음악을 좋아해.
+into|~ 안으로||The dog ran into the house.|개가 집 안으로 뛰어 들어갔어.
+only|오직, 유일한||I have only one dollar.|나는 1달러밖에 없어.
+look|보다||Look at the sky!|하늘을 봐!
+want|원하다||I want a new bike.|나는 새 자전거를 갖고 싶어.
+give|주다|🎁|Give me the ball.|공 좀 줘.
+first|첫 번째의|🥇|This is my first time here.|여기 처음 와 봐.
+new|새로운|🆕|I got new shoes.|새 신발을 샀어.
+way|길, 방법||This is the way to the park.|이게 공원 가는 길이야.
+find|찾다|🔍|I can't find my key.|열쇠를 못 찾겠어.
+over|~ 위에, 끝난||The game is over.|경기가 끝났어.
+any|어떤 ~도||Do you have any questions?|질문 있어요?
+after|~ 후에||Let's play after school.|방과 후에 놀자.
+day|날, 하루|☀️|Have a nice day!|좋은 하루 보내!
+where|어디||Where do you live?|어디 살아?
+thing|것, 물건||I have many things to do.|할 일이 많아.
+most|가장, 대부분||Most students like the teacher.|대부분의 학생이 그 선생님을 좋아해.
+should|~해야 한다||You should go to bed now.|이제 자야 해.
+need|필요하다||I need your help.|네 도움이 필요해.
+much|많은 (셀 수 없는 것)||How much is this?|이거 얼마예요?
+right|오른쪽, 맞는|👉|Turn right at the corner.|모퉁이에서 오른쪽으로 돌아.
+how|어떻게||How are you?|어떻게 지내?
+back|뒤로, 돌아와서||I will be back soon.|곧 돌아올게.
+mean|의미하다||What does this word mean?|이 단어는 무슨 뜻이야?
+even|~조차||Even my dad laughed.|우리 아빠조차 웃었어.
+may|~해도 된다, ~일지도||May I come in?|들어가도 될까요?
+here|여기||Come over here.|이쪽으로 와.
+many|많은 (셀 수 있는 것)||I have many friends.|나는 친구가 많아.
+such|그런, 아주||It was such a nice day.|정말 좋은 날이었어.
+last|마지막의, 지난||I saw him last week.|지난주에 그를 봤어.
+child|아이|🧒|The child is playing with a ball.|그 아이는 공을 가지고 놀고 있어.
+tell|말해 주다||Tell me your secret.|네 비밀을 말해 줘.
+really|정말||I really like this song.|나는 이 노래가 정말 좋아.
+call|전화하다, 부르다|📞|I will call you tonight.|오늘 밤에 전화할게.
+before|~ 전에||Wash your hands before dinner.|저녁 먹기 전에 손 씻어.
+company|회사|🏢|My mom works for a big company.|우리 엄마는 큰 회사에서 일해.
+through|~을 통해, 관통해||We walked through the forest.|우리는 숲을 지나 걸었어.
+down|아래로|⬇️|Please sit down.|앉으세요.
+show|보여 주다||Show me your picture.|네 그림 보여 줘.
+life|삶, 생명||Life is beautiful.|삶은 아름다워.
+man|남자|👨|The man is my uncle.|그 남자는 우리 삼촌이야.
+change|바꾸다, 변화|🔄|I want to change my hair.|머리 모양을 바꾸고 싶어.
+place|장소|📍|This is my favorite place.|여기가 내가 가장 좋아하는 곳이야.
+long|긴||She has long hair.|그녀는 머리가 길어.
+between|~ 사이에||The bank is between the school and the park.|은행은 학교와 공원 사이에 있어.
+feel|느끼다||I feel happy today.|오늘 기분이 좋아.
+too|너무, ~도||This bag is too heavy.|이 가방은 너무 무거워.
+still|아직도||I am still hungry.|나는 아직도 배고파.
+problem|문제||We have a problem.|우리 문제가 생겼어.
+write|쓰다|✍️|Write your name here.|여기에 이름을 써.
+same|같은||We are the same age.|우리는 나이가 같아.
+lot|많음 (a lot)||I learned a lot today.|오늘 많이 배웠어.
+great|훌륭한|🌟|You did a great job!|정말 잘했어!
+try|시도하다||Try this cake.|이 케이크 먹어 봐.
+leave|떠나다, 두고 오다||I left my bag on the bus.|버스에 가방을 두고 내렸어.
+number|숫자, 번호|🔢|What is your phone number?|전화번호가 뭐야?
+both|둘 다||Both of them are my friends.|그 둘 다 내 친구야.
+own|자신의||I have my own room.|나는 내 방이 따로 있어.
+part|부분||This is the best part of the movie.|여기가 영화에서 제일 좋은 부분이야.
+point|요점, 가리키다|☝️|That's a good point.|좋은 지적이야.
+little|작은, 조금||I have a little money.|돈이 조금 있어.
+help|돕다|🤝|Can you help me?|나 좀 도와줄래?
+ask|묻다|🙋|Can I ask a question?|질문 하나 해도 돼요?
+meet|만나다||Nice to meet you.|만나서 반가워.
+start|시작하다|🏁|The class starts at nine.|수업은 9시에 시작해.
+talk|이야기하다|🗣️|Let's talk about it later.|그건 나중에 이야기하자.
+something|무언가||I want something to drink.|마실 게 필요해.
+put|놓다||Put your phone on the table.|휴대폰을 탁자 위에 놔.
+another|또 하나의||Can I have another cookie?|쿠키 하나 더 먹어도 돼?
+become|~이 되다||She became a teacher.|그녀는 선생님이 되었어.
+interest|관심, 흥미||I have an interest in art.|나는 미술에 관심이 있어.
+country|나라|🗺️|Which country are you from?|어느 나라에서 왔어?
+old|나이 든, 오래된|👴|This house is very old.|이 집은 아주 오래됐어.
+each|각각의||Each student has a book.|학생마다 책이 한 권씩 있어.
+school|학교|🏫|I go to school at eight.|나는 8시에 학교에 가.
+late|늦은|⌛|Sorry, I'm late.|늦어서 미안해.
+high|높은||The mountain is very high.|그 산은 아주 높아.
+different|다른||We have different ideas.|우리는 생각이 달라.
+off|떨어져, 꺼진||Turn off the light.|불 꺼.
+next|다음의|⏭️|See you next week.|다음 주에 봐.
+end|끝|🔚|This is the end of the story.|이게 이야기의 끝이야.
+live|살다|🏠|I live in Seoul.|나는 서울에 살아.
+why|왜|❓|Why are you sad?|왜 슬퍼?
+while|~하는 동안||I listen to music while I study.|나는 공부하는 동안 음악을 들어.
+world|세계|🌍|I want to travel around the world.|나는 세계 여행을 하고 싶어.
+week|주|🗓️|I have a test next week.|다음 주에 시험이 있어.
+play|놀다, 경기하다|⚽|Let's play soccer.|축구하자.
+might|~일지도 모른다||It might rain tomorrow.|내일 비가 올지도 몰라.
+must|~해야 한다||You must wear a seat belt.|안전벨트를 꼭 매야 해.
+home|집|🏡|I am at home now.|나 지금 집이야.
+never|결코 ~ 않다||I never eat breakfast.|나는 아침을 절대 안 먹어.
+include|포함하다||The price includes lunch.|가격에 점심이 포함돼 있어.
+course|강좌, 과정||I am taking a cooking course.|나는 요리 강좌를 듣고 있어.
+house|집|🏠|Their house has a big garden.|그들의 집에는 큰 정원이 있어.
+report|보고서, 보도하다|📄|I wrote a report on dinosaurs.|나는 공룡에 대한 보고서를 썼어.
+group|무리, 모둠|👥|We worked in groups.|우리는 모둠으로 활동했어.
+case|경우, 상자|💼|In that case, I will wait.|그런 경우라면 기다릴게.
+woman|여자|👩|The woman is a pilot.|그 여자는 조종사야.
+around|~ 주위에||We sat around the fire.|우리는 불 주위에 둘러앉았어.
+book|책|📖|I read a book every night.|나는 매일 밤 책을 읽어.
+family|가족|👨‍👩‍👧|I love my family.|나는 우리 가족을 사랑해.
+seem|~처럼 보이다||You seem tired.|너 피곤해 보여.
+let|~하게 하다||Let me help you.|내가 도와줄게.
+again|다시|🔁|Say it again, please.|다시 말해 줘.
+kind|친절한, 종류||She is kind to everyone.|그녀는 모두에게 친절해.
+keep|계속 ~하다, 지키다||Keep going!|계속 가!
+hear|듣다|👂|Can you hear me?|내 말 들려?
+system|체계, 시스템|⚙️|The school has a new system.|학교에 새 시스템이 생겼어.
+every|모든, ~마다||I run every morning.|나는 매일 아침 달려.
+question|질문|❓|I have a question.|질문이 있어요.
+during|~ 동안||Don't talk during the test.|시험 보는 동안 떠들지 마.
+always|항상||She is always happy.|그녀는 항상 행복해.
+big|큰|🐘|That is a big dog.|저건 큰 개야.
+set|놓다, 세트||I set the table for dinner.|나는 저녁 식탁을 차렸어.
+small|작은|🐭|My room is small.|내 방은 작아.
+study|공부하다|📚|I study English every day.|나는 매일 영어를 공부해.
+follow|따라가다||Follow me.|나를 따라와.
+begin|시작하다||Let's begin the lesson.|수업을 시작하자.
+important|중요한|❗|Sleep is important for health.|잠은 건강에 중요해.
+since|~ 이후로||I have lived here since 2020.|나는 2020년부터 여기 살았어.
+run|달리다|🏃|I run in the park.|나는 공원에서 달려.
+under|~ 아래에||The cat is under the table.|고양이가 탁자 아래에 있어.
+turn|돌다, 차례|↩️|It's your turn.|네 차례야.
+few|거의 없는, 몇몇 (a few)||I have a few friends here.|여기에 친구가 몇 명 있어.
+bring|가져오다||Bring your lunch tomorrow.|내일 점심 가져와.
+early|일찍|🌅|I got up early today.|오늘 일찍 일어났어.
+hand|손|✋|Raise your hand.|손을 들어.
+state|상태, 주(州)||The car is in good state.|그 차는 상태가 좋아.
+move|움직이다, 이사하다|📦|We moved to a new town.|우리는 새 동네로 이사했어.
+money|돈|💰|I saved my money.|나는 돈을 모았어.
+fact|사실||Is that a fact?|그게 사실이야?
+however|하지만||It was cold. However, we went out.|추웠어. 하지만 우리는 나갔어.
+area|지역||This area is very quiet.|이 지역은 아주 조용해.
+provide|제공하다||The school provides free lunch.|학교는 무료 점심을 제공해.
+name|이름|📛|My name is Mina.|내 이름은 미나야.
+read|읽다|📖|I like to read comics.|나는 만화책 읽는 걸 좋아해.
+friend|친구|🧑‍🤝‍🧑|He is my best friend.|그는 내 가장 친한 친구야.
+month|달, 월|📅|My birthday is next month.|내 생일은 다음 달이야.
+large|큰||I want a large pizza.|라지 피자로 주세요.
+business|사업, 일|💼|My uncle runs a small business.|우리 삼촌은 작은 가게를 운영해.
+without|~ 없이||I can't live without music.|나는 음악 없이는 못 살아.
+information|정보|ℹ️|I need more information.|정보가 더 필요해.
+open|열다, 열린|🔓|Open your book to page ten.|책 10쪽을 펴.
+order|주문하다, 순서|🧾|Can I order now?|지금 주문해도 돼요?
+government|정부|🏛️|The government built a new road.|정부가 새 도로를 만들었어.
+word|단어|🔤|I learned ten new words.|새 단어 열 개를 배웠어.
+issue|문제, 쟁점||Pollution is a big issue.|오염은 큰 문제야.
+market|시장|🏪|We bought fruit at the market.|우리는 시장에서 과일을 샀어.
+pay|지불하다|💳|I will pay for dinner.|저녁은 내가 낼게.
+build|짓다|🏗️|They are building a new school.|그들은 새 학교를 짓고 있어.
+hold|잡다, 들고 있다||Hold my hand.|내 손 잡아.
+service|서비스, 봉사||The service here is great.|여기 서비스가 아주 좋아.
+against|~에 반대하여, ~에 기대어||Our team played against Japan.|우리 팀은 일본과 경기했어.
+believe|믿다||I believe you.|나는 너를 믿어.
+second|두 번째의, 초|🥈|He came in second.|그는 2등으로 들어왔어.
+though|~이지만||Though it was late, he kept working.|늦었지만 그는 계속 일했어.
+yes|네, 응|🙆|Yes, I can.|응, 할 수 있어.
+love|사랑하다|❤️|I love my dog.|나는 우리 개를 사랑해.
+increase|늘다, 증가|📈|The price increased a lot.|가격이 많이 올랐어.
+job|직업, 일||She has a new job.|그녀는 새 직장을 구했어.
+plan|계획|📝|What is your plan for today?|오늘 계획이 뭐야?
+result|결과||I am happy with the result.|나는 결과에 만족해.
+away|떨어져, 멀리||Go away!|저리 가!
+example|예, 보기||Can you give me an example?|예를 하나 들어 줄래?
+happen|일어나다, 생기다||What happened?|무슨 일이야?
+offer|제안하다, 권하다||He offered me a drink.|그가 나에게 마실 것을 권했어.
+young|어린, 젊은|👶|My brother is too young to drive.|내 동생은 운전하기엔 너무 어려.
+close|닫다, 가까운|🚪|Close the window, please.|창문 좀 닫아 줘.
+program|프로그램|💻|This TV program is fun.|이 TV 프로그램 재밌어.
+lead|이끌다||She leads our team.|그녀가 우리 팀을 이끌어.
+buy|사다|🛒|I want to buy a new phone.|새 휴대폰을 사고 싶어.
+understand|이해하다|💡|I don't understand this question.|이 문제를 이해 못 하겠어.
+thank|감사하다|🙏|Thank you for your help.|도와줘서 고마워.
+far|멀리||Is the station far from here?|역이 여기서 멀어?
+today|오늘|📆|It is sunny today.|오늘은 맑아.
+hour|시간 (60분)|⏳|I studied for an hour.|나는 한 시간 동안 공부했어.
+student|학생|🧑‍🎓|She is a good student.|그녀는 좋은 학생이야.
+face|얼굴|🙂|Wash your face.|세수해.
+hope|바라다, 희망|🤞|I hope you feel better.|네가 나아지길 바라.
+idea|생각, 아이디어|💡|I have a good idea.|좋은 생각이 있어.
+cost|비용, (값이) 들다|🏷️|How much does it cost?|그거 얼마야?
+less|더 적은||Eat less sugar.|설탕을 덜 먹어.
+room|방|🛏️|My room is on the second floor.|내 방은 2층에 있어.
+until|~까지||Wait until I come back.|내가 돌아올 때까지 기다려.
+reason|이유||Tell me the reason.|이유를 말해 줘.
+form|형태, 서류||Please fill out this form.|이 서류를 작성해 주세요.
+spend|(돈·시간을) 쓰다||I spent all my money.|돈을 다 써 버렸어.
+head|머리|🗣️|My head hurts.|머리가 아파.
+car|자동차|🚗|My dad washed the car.|아빠가 세차를 했어.
+learn|배우다|🎓|I want to learn Chinese.|중국어를 배우고 싶어.
+level|수준, 단계|📶|What level are you on?|너 몇 단계야?
+person|사람|🧍|She is a nice person.|그녀는 좋은 사람이야.
+experience|경험|🧗|It was a great experience.|정말 좋은 경험이었어.
+once|한 번||I have been there once.|나는 거기 한 번 가 봤어.
+member|회원, 구성원||I am a member of the music club.|나는 음악 동아리 회원이야.
+enough|충분한||We have enough food.|음식은 충분해.
+bad|나쁜|👎|I had a bad dream.|나쁜 꿈을 꿨어.
+city|도시|🏙️|Seoul is a big city.|서울은 큰 도시야.
+night|밤|🌙|Good night!|잘 자!
+able|~할 수 있는 (be able to)||I was able to finish it.|나는 그걸 끝낼 수 있었어.
+support|지지하다, 돕다||My parents support my dream.|부모님은 내 꿈을 응원해 주셔.
+whether|~인지 아닌지||I don't know whether he will come.|그가 올지 안 올지 모르겠어.
+line|줄, 선|📏|Please wait in line.|줄을 서서 기다려 주세요.
+present|선물, 현재의|🎁|I got a birthday present.|생일 선물을 받았어.
+side|쪽, 옆||Walk on the right side.|오른쪽으로 걸어.
+quite|꽤||The test was quite easy.|시험이 꽤 쉬웠어.
+although|비록 ~이지만||Although he was tired, he helped me.|그는 피곤했지만 나를 도와줬어.
+sure|확실한, 물론||Are you sure?|확실해?
+term|용어, 학기||The new term starts in March.|새 학기는 3월에 시작해.
+least|가장 적은 (at least)||Sleep at least seven hours.|적어도 일곱 시간은 자.
+age|나이|🎂|What is your age?|나이가 몇이야?
+low|낮은||The price is very low.|가격이 아주 낮아.
+speak|말하다|🗣️|Can you speak English?|영어 할 줄 알아?
+within|~ 이내에||I will finish it within an hour.|한 시간 안에 끝낼게.
+process|과정||Learning is a slow process.|배움은 느린 과정이야.
+public|공공의||This is a public library.|여기는 공공 도서관이야.
+often|자주||I often go to the library.|나는 도서관에 자주 가.
+train|기차, 훈련하다|🚆|We took the train to Busan.|우리는 기차를 타고 부산에 갔어.
+possible|가능한||Is it possible to come early?|일찍 오는 게 가능해?
+actually|사실은||Actually, I don't like milk.|사실 나는 우유를 안 좋아해.
+rather|오히려, 차라리||I would rather stay home.|차라리 집에 있을래.
+view|경치, 견해|🏞️|The view from here is amazing.|여기서 보는 경치가 굉장해.
+together|함께||Let's eat lunch together.|점심 같이 먹자.
+consider|고려하다||Please consider my idea.|내 의견을 생각해 봐 줘.
+price|가격|🏷️|The price is too high.|가격이 너무 비싸.
+parent|부모|👪|My parents are teachers.|우리 부모님은 선생님이야.
+hard|어려운, 열심히||This math problem is hard.|이 수학 문제는 어려워.
+party|파티|🎉|We had a birthday party.|우리는 생일 파티를 했어.
+local|지역의, 동네의||I go to a local school.|나는 동네 학교에 다녀.
+control|조절하다, 통제|🎮|Control your anger.|화를 참아.
+already|이미||I already ate dinner.|나는 이미 저녁을 먹었어.
+concern|걱정, 관심사||Thank you for your concern.|걱정해 줘서 고마워.
+product|제품|📦|This product is made in Korea.|이 제품은 한국에서 만들었어.
+lose|잃다, 지다||I lost my wallet.|지갑을 잃어버렸어.
+story|이야기|📚|Tell me a story.|이야기 하나 해 줘.
+almost|거의||I am almost done.|거의 다 했어.
+continue|계속하다||Please continue.|계속하세요.
+stand|서다|🧍|Stand in a line.|한 줄로 서.
+whole|전체의||I ate the whole pizza.|피자 한 판을 다 먹었어.
+yet|아직||I haven't finished yet.|아직 다 못 했어.
+rate|비율, 속도||The success rate is high.|성공률이 높아.
+care|돌봄, 신경 쓰다||Take care!|잘 지내!
+expect|기대하다, 예상하다||I expect good news.|좋은 소식을 기대해.
+effect|효과, 영향||The medicine had a good effect.|그 약은 효과가 좋았어.
+sort|종류, 분류하다||Sort the cards by color.|카드를 색깔별로 나눠.
+ever|한 번이라도||Have you ever seen snow?|눈 본 적 있어?
+anything|무엇이든||Do you need anything?|뭐 필요한 거 있어?
+cause|원인, 일으키다||What caused the fire?|무엇 때문에 불이 났어?
+fall|떨어지다, 가을|🍂|Leaves fall in autumn.|가을에는 잎이 떨어져.
+deal|거래, 다루다|🤝|It's a deal!|그렇게 하자!
+water|물|💧|Drink a lot of water.|물을 많이 마셔.
+send|보내다|📨|Send me a message.|메시지 보내 줘.
+allow|허락하다||Phones are not allowed in class.|수업 중에는 휴대폰이 안 돼.
+soon|곧||See you soon.|곧 봐.
+watch|보다, 손목시계|⌚|I watch TV after dinner.|나는 저녁 먹고 TV를 봐.
+base|기초, 기지||The base of the tower is wide.|탑의 밑부분은 넓어.
+probably|아마||He will probably be late.|그는 아마 늦을 거야.
+suggest|제안하다||I suggest we take a break.|잠깐 쉬는 게 어때.
+past|과거, 지나서||It's half past two.|2시 반이야.
+power|힘, 전기|⚡|The power went out.|전기가 나갔어.
+test|시험|💯|I have a math test tomorrow.|내일 수학 시험이 있어.
+visit|방문하다||I visited my grandma.|할머니 댁에 다녀왔어.
+center|중심, 센터|🎯|Our school is in the center of town.|우리 학교는 시내 한가운데에 있어.
+grow|자라다, 기르다|🌱|Plants need sun to grow.|식물은 자라려면 햇빛이 필요해.
+nothing|아무것도 ~ 않다||There is nothing in the box.|상자 안에 아무것도 없어.
+return|돌아오다, 돌려주다||Please return the book by Friday.|금요일까지 책을 돌려줘.
+mother|어머니|👩|My mother is a nurse.|우리 어머니는 간호사야.
+walk|걷다|🚶|I walk my dog every day.|나는 매일 개를 산책시켜.
+matter|문제, 중요하다||What's the matter?|무슨 일이야?
+mind|마음, 꺼리다||Do you mind if I sit here?|여기 앉아도 될까요?
+value|가치||This ring has great value.|이 반지는 가치가 커.
+office|사무실|🏢|My dad is in his office.|아빠는 사무실에 계셔.
+record|기록하다, 기록|📼|She broke the world record.|그녀는 세계 기록을 깼어.
+stay|머무르다||Stay here, please.|여기 있어 줘.
+force|힘, 강요하다||Don't force me.|나한테 억지로 시키지 마.
+stop|멈추다|🛑|Stop the car!|차 세워!
+several|몇몇의||I have several questions.|질문이 몇 개 있어.
+light|빛, 가벼운|💡|Turn on the light.|불 켜.
+develop|발달시키다, 개발하다||Reading develops your mind.|독서는 생각을 키워 줘.
+remember|기억하다|🧠|I remember your name.|네 이름 기억해.
+bit|조금 (a bit)||I am a bit tired.|조금 피곤해.
+share|나누다|🤲|Let's share this cake.|이 케이크 나눠 먹자.
+real|진짜의||Is this a real diamond?|이거 진짜 다이아몬드야?
+answer|대답, 답|✅|I know the answer.|나 답 알아.
+sit|앉다|🪑|Sit next to me.|내 옆에 앉아.
+figure|숫자, 인물, 알아내다||I can't figure it out.|도무지 모르겠어.
+letter|편지, 글자|✉️|I wrote a letter to my friend.|친구에게 편지를 썼어.
+decide|결정하다||I decided to join the club.|나는 그 동아리에 들기로 했어.
+language|언어|🈯|How many languages can you speak?|몇 개 언어를 할 수 있어?
+subject|과목, 주제|📚|Science is my favorite subject.|과학은 내가 가장 좋아하는 과목이야.
+class|수업, 반|🙋|We have art class today.|오늘 미술 수업이 있어.
+development|발달, 개발||The development of the city was fast.|그 도시는 빠르게 발전했어.
+town|마을, 소도시|🏘️|I grew up in a small town.|나는 작은 마을에서 자랐어.
+half|절반|🌓|Cut the apple in half.|사과를 반으로 잘라.
+minute|분|⏱️|Wait a minute.|잠깐만 기다려.
+food|음식|🍱|Korean food is delicious.|한국 음식은 맛있어.
+break|깨다, 휴식||Let's take a break.|잠깐 쉬자.
+clear|맑은, 분명한||The sky is clear today.|오늘 하늘이 맑아.
+future|미래|🔮|What do you want to be in the future?|너는 나중에 뭐가 되고 싶어?
+either|둘 중 하나, ~도 (부정)||I don't like it either.|나도 그거 안 좋아해.
+ago|~ 전에||I met him two years ago.|나는 2년 전에 그를 만났어.
+per|~마다, ~당||It costs ten dollars per person.|한 사람당 10달러야.
+remain|남다, 계속 ~이다||Please remain seated.|자리에 앉아 계세요.
+top|꼭대기|🔝|We reached the top of the mountain.|우리는 산꼭대기에 올랐어.
+among|~ 사이에서 (셋 이상)||She is popular among students.|그녀는 학생들 사이에서 인기가 많아.
+win|이기다|🏆|Our team won the game.|우리 팀이 경기에서 이겼어.
+color|색|🎨|What color is your bag?|네 가방은 무슨 색이야?
+involve|포함하다, 관련시키다||The job involves a lot of travel.|그 일은 출장이 많아.
+reach|도착하다, 닿다||I can't reach the top shelf.|맨 위 선반에 손이 안 닿아.
+social|사회의||Social media is popular.|소셜 미디어는 인기가 많아.
+period|기간, 시대||The class period is fifty minutes.|수업 시간은 50분이야.
+across|~을 가로질러||Walk across the street.|길을 건너가.
+note|메모, 주목하다|🗒️|I left a note on the desk.|책상에 메모를 남겼어.
+history|역사|🏺|I like Korean history.|나는 한국사를 좋아해.
+create|만들어 내다||Let's create a new game.|새 게임을 만들어 보자.
+drive|운전하다|🚙|My mom drives to work.|엄마는 차로 출근해.
+along|~을 따라||We walked along the river.|우리는 강을 따라 걸었어.
+type|유형, 타자 치다|⌨️|What type of music do you like?|어떤 종류의 음악을 좋아해?
+sound|소리, ~하게 들리다|🔊|That sounds great!|그거 좋은데!
+eye|눈|👁️|She has brown eyes.|그녀는 눈이 갈색이야.
+music|음악|🎵|I listen to music every day.|나는 매일 음악을 들어.
+game|게임, 경기|🎲|Let's play a game.|게임하자.
+political|정치의||They talked about political problems.|그들은 정치 문제에 대해 이야기했어.
+free|무료의, 자유로운|🆓|The concert is free.|그 공연은 무료야.
+receive|받다|📬|I received your email.|네 이메일 받았어.
+moment|순간||Wait a moment, please.|잠시만 기다려 주세요.
+sale|판매, 할인|🏷️|These shoes are on sale.|이 신발은 할인 중이야.
+policy|정책, 방침||The school has a new phone policy.|학교에 새 휴대폰 규칙이 생겼어.
+further|더 나아가, 더||Do you have any further questions?|더 궁금한 거 있어요?
+body|몸|💪|Exercise is good for your body.|운동은 몸에 좋아.
+require|필요로 하다||This game requires two players.|이 게임은 두 명이 필요해.
+wait|기다리다|⏳|Please wait here.|여기서 기다려 주세요.
+general|일반적인||This is a general rule.|이건 일반적인 규칙이야.
+appear|나타나다||A rainbow appeared in the sky.|하늘에 무지개가 나타났어.
+toward|~ 쪽으로||The dog ran toward me.|개가 나를 향해 달려왔어.
+team|팀|👥|Our team is strong.|우리 팀은 강해.
+easy|쉬운||This game is easy.|이 게임은 쉬워.
+individual|개인, 개인의||Each individual has a different dream.|사람마다 꿈이 달라.
+full|가득 찬|🈵|I'm full. I can't eat more.|배불러. 더 못 먹겠어.
+black|검은|⚫|I have a black cat.|나는 검은 고양이가 있어.
+sense|감각, 의미||That makes sense.|그거 말 되네.
+perhaps|아마도||Perhaps he is right.|아마 그의 말이 맞을 거야.
+add|더하다|➕|Add some salt.|소금을 조금 넣어.
+rule|규칙|📏|Follow the rules.|규칙을 지켜.
+pass|지나가다, 통과하다||I passed the test!|시험에 통과했어!
+produce|생산하다||This farm produces rice.|이 농장은 쌀을 생산해.
+sell|팔다||They sell bread here.|여기서 빵을 팔아.
+short|짧은, 키가 작은||I have short hair.|나는 머리가 짧아.
+agree|동의하다||I agree with you.|나도 네 생각에 동의해.
+law|법|⚖️|Everyone must follow the law.|모두가 법을 지켜야 해.
+everything|모든 것||Thank you for everything.|모든 게 다 고마워.
+research|연구, 조사|🔬|She does research on whales.|그녀는 고래를 연구해.
+cover|덮다, 표지||Cover the pot with a lid.|냄비를 뚜껑으로 덮어.
+paper|종이|📄|I need a piece of paper.|종이 한 장이 필요해.
+position|위치, 자리||What position do you play?|너는 무슨 포지션이야?
+near|가까이||Is there a bank near here?|이 근처에 은행 있어요?
+human|인간|🧑|Humans need water to live.|인간은 살려면 물이 필요해.
+computer|컴퓨터|💻|I use the computer for homework.|나는 숙제할 때 컴퓨터를 써.
+situation|상황||This is a difficult situation.|이건 어려운 상황이야.
+staff|직원||The hotel staff were kind.|호텔 직원들이 친절했어.
+activity|활동|🤸|Swimming is a fun activity.|수영은 재미있는 활동이야.
+film|영화|🎬|We watched a film last night.|우리는 어젯밤에 영화를 봤어.
+morning|아침|🌄|I drink milk every morning.|나는 매일 아침 우유를 마셔.
+war|전쟁||Nobody wants a war.|아무도 전쟁을 원하지 않아.
+account|계좌, 계정||I made a new email account.|새 이메일 계정을 만들었어.
+shop|가게|🛍️|The shop opens at ten.|그 가게는 10시에 문을 열어.
+major|주요한, 전공||Seoul is a major city.|서울은 주요 도시야.
+someone|누군가||Someone is at the door.|누가 문 앞에 왔어.
+above|~ 위에||The plane flew above the clouds.|비행기가 구름 위로 날아갔어.
+design|디자인, 설계하다|✏️|I like the design of this bag.|이 가방 디자인이 마음에 들어.
+event|행사, 사건|🎪|The school event is on Friday.|학교 행사는 금요일이야.
+special|특별한|✨|Today is a special day.|오늘은 특별한 날이야.
+sometimes|가끔||I sometimes eat ramen.|나는 가끔 라면을 먹어.
+condition|상태, 조건||The road is in bad condition.|길 상태가 안 좋아.
+carry|나르다, 들고 다니다|🎒|I carry a water bottle.|나는 물병을 들고 다녀.
+choose|고르다||Choose one color.|색 하나를 골라.
+father|아버지|👨|My father likes fishing.|우리 아버지는 낚시를 좋아하셔.
+decision|결정||It was a hard decision.|어려운 결정이었어.
+table|탁자|🍽️|Dinner is on the table.|저녁이 식탁에 차려져 있어.
+certain|확실한, 어떤||I am certain he will come.|그가 올 거라고 확신해.
+forward|앞으로|⏩|Please step forward.|앞으로 한 걸음 나오세요.
+main|주요한||What is the main idea?|중심 생각이 뭐야?
+die|죽다||My fish died yesterday.|어제 내 물고기가 죽었어.
+bear|곰, 견디다|🐻|I saw a bear at the zoo.|동물원에서 곰을 봤어.
+cut|자르다|✂️|Cut the paper in half.|종이를 반으로 잘라.
+describe|묘사하다||Describe your best friend.|가장 친한 친구를 묘사해 봐.
+himself|그 자신||He made it himself.|그가 직접 만들었어.
+available|이용할 수 있는||Is this seat available?|이 자리 비어 있어요?
+especially|특히||I love fruit, especially apples.|나는 과일을 좋아하는데, 특히 사과를 좋아해.
+strong|강한|💪|He is very strong.|그는 아주 힘이 세.
+rise|오르다, 뜨다|🌅|The sun rises in the east.|해는 동쪽에서 떠.
+girl|소녀, 여자아이|👧|That girl is my sister.|저 여자아이는 내 여동생이야.
+maybe|아마||Maybe next time.|다음에 하자.
+community|공동체, 지역 사회||Our community is very friendly.|우리 동네 사람들은 아주 친절해.
+else|그 밖의||What else do you need?|그 밖에 뭐가 필요해?
+particular|특정한||Is there a particular reason?|특별한 이유가 있어?
+role|역할||She played the main role.|그녀가 주인공 역할을 맡았어.
+join|가입하다, 함께하다||Can I join you?|나도 같이 해도 돼?
+difficult|어려운||English grammar is difficult.|영어 문법은 어려워.
+please|제발, ~해 주세요|🙏|Please be quiet.|조용히 해 주세요.
+detail|세부 사항||Tell me the details.|자세히 말해 줘.
+difference|차이||What's the difference?|뭐가 달라?
+action|행동|🎬|Actions speak louder than words.|행동이 말보다 중요해.
+health|건강|🩺|Health is more important than money.|건강이 돈보다 중요해.
+eat|먹다|🍽️|Let's eat dinner.|저녁 먹자.
+step|걸음, 단계|👣|Take one step at a time.|한 번에 한 단계씩 해.
+true|사실인, 진짜의||Is it true?|그거 사실이야?
+phone|전화기|📱|Where is my phone?|내 휴대폰 어디 있지?
+themselves|그들 자신||They did it themselves.|그들이 직접 했어.
+draw|그리다|🖍️|I like to draw animals.|나는 동물 그리는 걸 좋아해.
+white|흰|⚪|Snow is white.|눈은 하얘.
+date|날짜, 데이트|📅|What's the date today?|오늘 며칠이야?
+practice|연습하다|🎹|I practice the piano every day.|나는 매일 피아노를 연습해.
+model|모형, 모델||I made a model airplane.|나는 모형 비행기를 만들었어.
+raise|들어 올리다, 키우다|🙋|Raise your hand if you know.|알면 손 들어.
+customer|손님, 고객||The customer is always right.|손님은 언제나 옳다.
+front|앞|🔜|Sit in the front row.|앞줄에 앉아.
+explain|설명하다||Can you explain this word?|이 단어 설명해 줄래?
+door|문|🚪|Someone knocked on the door.|누군가 문을 두드렸어.
+outside|밖에||Let's play outside.|밖에서 놀자.
+behind|~ 뒤에||The ball is behind the tree.|공이 나무 뒤에 있어.
+economic|경제의||The country has economic problems.|그 나라는 경제 문제가 있어.
+site|장소, 현장, 사이트|🌐|Visit our web site.|우리 웹사이트에 방문하세요.
+approach|다가가다, 접근법||Don't approach the dog.|그 개에게 다가가지 마.
+teacher|선생님|🧑‍🏫|My teacher is funny.|우리 선생님은 재미있어.
+land|땅, 착륙하다|🛬|The plane landed safely.|비행기가 무사히 착륙했어.
+charge|요금, 충전하다|🔋|I need to charge my phone.|휴대폰을 충전해야 해.
+finally|마침내||Finally, the test is over!|드디어 시험이 끝났어!
+sign|표지판, 서명하다|🪧|Look at the sign.|표지판을 봐.
