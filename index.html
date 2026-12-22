@@ -87,7 +87,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 .steps{list-style:none;padding:0;margin:12px 0;display:grid;gap:8px}.steps .btn{width:100%}
 .exs{display:grid;gap:8px;margin:16px 0}
 .ex{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:2px solid var(--line)}
-.ex svg{width:22px;height:22px;flex:none;color:var(--acc)}.ex b{display:block;font-size:var(--f3)}.ex small{display:block;font-size:var(--f2);color:var(--soft)}
+.ex svg{width:22px;height:22px;flex:none;color:var(--acc);order:1;align-self:flex-start;margin-top:2px}.ex>span{flex:1;min-width:0}.ex b{display:block;font-size:var(--f3)}.ex small{display:block;font-size:var(--f2);color:var(--soft)}
 .goal{height:10px;background:var(--line);border-radius:var(--r1);overflow:hidden}.goal i{display:block;height:100%;background:var(--blue);border-radius:var(--r1);transition:width .5s}
 
 .src{border-top:1px solid var(--line);margin-top:24px;padding-top:12px;font-size:var(--f1);color:var(--soft)}
@@ -431,7 +431,7 @@ const unlocked=i=>i===0||done(i-1)||course(U[i].g)!==course(U[i-1].g);
 const nextStage=()=>{for(let i=0;i<U.length;i++)if(!done(i))return i;return U.length-1};
 
 let V={view:"home",pop:null,tab:"home"};
-function go(v){const nv=v.view&&v.view!==V.view;V=Object.assign({},V,v);render();app.scrollTop=0;if(nv){app.classList.remove("enter");void app.offsetWidth;app.classList.add("enter")}}
+function go(v){V=Object.assign({},V,v);render();app.scrollTop=0}
 
 const TABS=[["home","문법",'<path d="M4 20V9l8-5 8 5v11h-5v-6H9v6z" fill="currentColor"/>'],["book","공부",'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v14" stroke="currentColor" stroke-width="2"/>'],["words","단어장",'<path d="M5 3h11a3 3 0 0 1 3 3v15H8a3 3 0 0 1-3-3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="2"/>'],["idioms","숙어장",'<rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10h4M7 14h10" stroke="currentColor" stroke-width="2"/>'],["note","오답노트",'<path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/>']];
 const tabs=()=>`<nav class="tabs">${TABS.map(([k,l,s])=>`<button data-tab="${k}" class="${V.tab===k?"on":""}" ${V.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24">${s}</svg>${l}</button>`).join("")}</nav>`;
@@ -602,7 +602,8 @@ function vquiz(){const s=bookOf(V.tab)[V.vs];
 
 function render(){setTimeout(()=>{try{warm()}catch(e){}},0);topbar();$("top").hidden=["intro","step","play","vcard","vquiz"].includes(V.view);let r;
  switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "book":r=book();break;case "bpage":r=bpage();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;default:r=home()}
- app.innerHTML=r[0];foot.innerHTML=r[1]||"";
+ // 화면(view)이 바뀔 때만 들어오는 효과. 같은 화면에서 답을 누를 땐 효과 없이 바꿔서 깜빡이지 않게.
+ const nv=V.view!==render.v;render.v=V.view;app.classList.remove("enter");app.innerHTML=r[0];foot.innerHTML=r[1]||"";if(nv){void app.offsetWidth;app.classList.add("enter")}
  const ti=$("typeIn");if(ti&&V.res==null){ti.addEventListener("input",()=>{V.typed=ti.value;const b=foot.querySelector("[data-check]");if(b)b.disabled=!ti.value.trim()});ti.addEventListener("keydown",e=>{if(e.key==="Enter"&&ti.value.trim()){e.preventDefault();check()}})}
  const pg=$("pages");if(pg){pg.addEventListener("scroll",()=>{clearTimeout(pg._t);pg._t=setTimeout(pgSync,60)});const n=V.pg||0;requestAnimationFrame(()=>{pg.scrollLeft=n*pg.clientWidth;pgSync()})}}
 
