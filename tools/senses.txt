@@ -1,0 +1,313 @@
+# 단어장 '다른 뜻': 단어|뜻;예문;해석|뜻;예문;해석 ...  (직접 썼어요. ; 와 | 는 문장 안에 쓰지 말 것)
+# 기본 뜻·예문은 words.txt에 있어요. 여기는 그 밖의 뜻만.
+be|있다 (장소);My bag is on the chair.;내 가방은 의자 위에 있어.
+have|먹다, 마시다;Let's have lunch together.;점심 같이 먹자.|(병을) 앓다;I have a cold.;나 감기 걸렸어.
+to|~하기 위해 (to + 동사);I went out to buy milk.;우유를 사러 나갔어.
+it|(날씨·시간을 말할 때);It is ten o'clock.;10시야.
+for|~ 동안;I slept for ten hours.;나는 열 시간 동안 잤어.
+that|~라는 것 (접속사);I know that you are busy.;네가 바쁜 거 알아.
+on|~에 (요일·날짜);See you on Monday.;월요일에 봐.|켜진;The TV is on.;TV가 켜져 있어.
+with|~을 가지고 (도구);Cut it with scissors.;가위로 잘라.
+do|(의문문·부정문을 만들 때);Do you like apples?;사과 좋아해?
+as|~할 때, ~하면서;She smiled as she sang.;그녀는 노래하면서 웃었어.|~만큼 (as ~ as);He is as tall as his dad.;그는 아빠만큼 키가 커.
+at|~을 향해;Look at me.;나를 봐.
+but|~ 말고는;Everyone but Tom came.;톰 말고는 모두 왔어.
+by|~까지 (기한);Finish it by Friday.;금요일까지 끝내.|~에 의해;This picture was painted by my sister.;이 그림은 우리 언니가 그렸어.
+will|의지;I will do my best.;최선을 다할게.
+say|(글에) 쓰여 있다;The sign says "No parking.";표지판에 '주차 금지'라고 쓰여 있어.
+go|(일이) 되어 가다;How did the test go?;시험 어떻게 됐어?
+so|아주, 정말;I am so happy.;나 정말 행복해.|그렇게;I think so.;나도 그렇게 생각해.
+all|전부, 모두;That's all.;그게 다야.
+if|~인지 (아닌지);I asked if he was okay.;나는 그가 괜찮은지 물었어.
+one|(앞에 나온 것을 가리키는) 것;I like the red one.;나는 빨간 거가 좋아.
+about|약, 대략;It takes about ten minutes.;10분쯤 걸려.
+can|~해도 된다;Can I go to the bathroom?;화장실 가도 돼요?
+there|(There is) ~이 있다;There is a cat on the roof.;지붕 위에 고양이가 있어.
+know|알아보다;I knew her at once.;나는 그녀를 바로 알아봤어.
+more|더 (비교급);This book is more interesting.;이 책이 더 재미있어.
+get|도착하다;I got home at six.;나는 6시에 집에 도착했어.|~해지다;It's getting dark.;어두워지고 있어.
+who|~하는 (사람);I have a friend who lives in Jeju.;나는 제주에 사는 친구가 있어.
+like|~처럼, ~ 같은;She sings like a bird.;그녀는 새처럼 노래해.
+when|언제;When is your birthday?;네 생일이 언제야?
+think|~할까 생각하다;I'm thinking of learning guitar.;기타를 배울까 생각 중이야.
+make|~하게 만들다;This song makes me happy.;이 노래는 나를 행복하게 해.|(돈을) 벌다;She makes a lot of money.;그녀는 돈을 많이 벌어.
+time|번, 회;I watched it three times.;나는 그걸 세 번 봤어.|~ 배;It is two times bigger.;그건 두 배 더 커.
+see|알다, 이해하다;I see.;그렇구나.|만나다;See you tomorrow.;내일 봐.
+up|다 (끝까지);Eat it up.;다 먹어.
+some|어떤;Some people like rain.;어떤 사람들은 비를 좋아해.
+out|(불이) 꺼진;The light went out.;불이 나갔어.
+good|잘하는 (be good at);She is good at math.;그녀는 수학을 잘해.|맛있는;This soup is good.;이 국 맛있다.
+take|(시간이) 걸리다;It takes an hour.;한 시간 걸려.|(교통수단을) 타다;Let's take a taxi.;택시 타자.
+no|하나도 없는;There is no milk.;우유가 하나도 없어.
+well|건강한;I don't feel well.;몸이 안 좋아.|음, 글쎄;Well, let me think.;음, 생각 좀 해 볼게.
+just|그냥, 딱;It's just right.;딱 좋아.
+come|(~에서) 오다, 출신이다;I come from Korea.;나는 한국에서 왔어.
+work|작동하다;My phone doesn't work.;내 휴대폰이 안 돼.|효과가 있다;The plan worked!;계획이 통했어!
+use|사용, 쓸모;It's no use.;소용없어.
+then|그러면;Then let's go.;그럼 가자.
+only|외동인;I am an only child.;나는 외동이야.
+look|~해 보이다;You look tired.;너 피곤해 보여.
+want|~하고 싶다 (want to);I want to sleep.;자고 싶어.
+give|(행동을) 하다;Give me a call.;전화해 줘.
+first|먼저, 처음에;First, wash your hands.;먼저 손을 씻어.
+way|방식;I like the way you talk.;나는 네가 말하는 방식이 좋아.|(이쪽) 방향;Come this way.;이쪽으로 오세요.
+find|알게 되다;I found the book boring.;그 책은 지루했어.
+over|~ 넘게;Over 100 people came.;100명 넘게 왔어.|~ 위로 (건너서);The cat jumped over the wall.;고양이가 담을 넘어갔어.
+after|~을 따라;Repeat after me.;나를 따라 해.
+day|낮;I work during the day.;나는 낮에 일해.
+thing|일, 상황;Things are getting better.;상황이 나아지고 있어.
+most|가장 (최상급);This is the most beautiful place.;여기가 가장 아름다운 곳이야.
+mean|못된;Don't be mean to your brother.;동생한테 못되게 굴지 마.|~할 작정이다;I didn't mean to hurt you.;너를 아프게 할 생각은 없었어.
+even|평평한, 짝수의;Two is an even number.;2는 짝수야.
+may|~일지도 모른다;He may be at home.;그는 집에 있을지도 몰라.
+right|권리;Everyone has the right to learn.;모든 사람은 배울 권리가 있어.|바로;I'll be right back.;바로 돌아올게.
+back|등;My back hurts.;등이 아파.
+last|계속되다;The rain lasted all day.;비가 하루 종일 내렸어.
+tell|구별하다;I can't tell them apart.;둘을 구별 못 하겠어.
+call|~라고 부르다;Call me Mina.;미나라고 불러.
+company|함께 있음, 친구;I enjoy your company.;너랑 같이 있는 게 좋아.
+down|우울한;I feel down today.;오늘 기분이 처져.
+show|쇼, 공연;We went to a magic show.;우리는 마술 쇼를 보러 갔어.
+life|생활;School life is fun.;학교생활은 재밌어.
+man|사람, 인간;Man cannot live without water.;사람은 물 없이 살 수 없어.
+change|잔돈, 거스름돈;Here is your change.;거스름돈 여기 있어요.|갈아입다, 갈아타다;Change trains at Seoul Station.;서울역에서 기차를 갈아타.
+place|놓다;Place the cups on the table.;컵을 탁자 위에 놓아.
+long|오래;I can't wait long.;오래 못 기다려.
+feel|만져 보다;Feel this cloth. It's soft.;이 천 만져 봐. 부드러워.
+too|~도, 또한;I like it too.;나도 그거 좋아.
+still|가만히 있는;Sit still!;가만히 앉아 있어!
+write|(편지를) 쓰다, 연락하다;Write to me soon.;곧 편지해.
+great|큰;A great storm hit the city.;큰 폭풍이 그 도시를 덮쳤어.
+try|입어 보다 (try on);Can I try this on?;이거 입어 봐도 돼요?
+leave|두다, 남기다;Leave the door open.;문을 열어 둬.|(떠나다) 출발하다;The bus leaves at seven.;버스는 7시에 출발해.
+number|수, 양;A large number of people came.;아주 많은 사람이 왔어.
+part|역할;She played the part of a queen.;그녀는 여왕 역을 맡았어.
+point|점수;We won by two points.;우리가 2점 차로 이겼어.|가리키다;Don't point at people.;사람을 손가락으로 가리키지 마.
+little|어린;When I was little, I lived in Busan.;어릴 때 나는 부산에 살았어.
+help|도움;Thanks for your help.;도와줘서 고마워.
+ask|부탁하다;Ask him to call me.;그에게 나한테 전화하라고 해 줘.
+meet|(요구를) 충족하다;This meets my needs.;이게 내가 필요한 것에 딱 맞아.
+start|출발, 시작;We had a good start.;우리는 출발이 좋았어.
+put|입다 (put on);Put on your coat.;코트 입어.
+become|어울리다;That dress becomes you.;그 드레스 너한테 잘 어울려.
+interest|이자;The bank pays interest.;은행은 이자를 줘.
+country|시골;I want to live in the country.;나는 시골에 살고 싶어.
+old|나이가 ~인;How old are you?;너 몇 살이야?
+school|수업;School starts at nine.;수업은 9시에 시작해.
+late|늦게;I went to bed late.;늦게 잤어.|돌아가신;My late grandpa was a farmer.;돌아가신 우리 할아버지는 농부셨어.
+high|높이;Birds fly high.;새는 높이 날아.
+off|쉬는;I have a day off tomorrow.;나 내일 쉬는 날이야.
+next|옆에 (next to);Sit next to me.;내 옆에 앉아.
+end|끝나다;The movie ended at ten.;영화는 10시에 끝났어.
+live|살아 있는, 생방송의 [라이브];This is a live show.;이건 생방송이야.
+while|잠시 (a while);Wait for a while.;잠시 기다려.
+play|연주하다;I play the guitar.;나는 기타를 쳐.|연극;We saw a play at school.;우리는 학교에서 연극을 봤어.
+might|힘;He pushed with all his might.;그는 온 힘을 다해 밀었어.
+must|~임에 틀림없다;You must be tired.;너 피곤하겠다.
+course|코스 (요리 순서), 진로;The main course is steak.;주요리는 스테이크야.|물론 (of course);Of course!;물론이지!
+report|보고하다, 신고하다;Report it to the police.;경찰에 신고해.
+case|사건;The police solved the case.;경찰이 그 사건을 해결했어.|케이스, 통;Put it in the pencil case.;필통에 넣어.
+around|약, ~쯤;Come around five.;5시쯤 와.
+book|예약하다;I booked a table for two.;두 명 자리를 예약했어.
+kind|종류;What kind of music do you like?;어떤 종류의 음악을 좋아해?
+keep|가지고 있다, 보관하다;You can keep it.;그거 가져도 돼.|(약속을) 지키다;Keep your promise.;약속 지켜.
+hear|소식을 듣다;I heard about the news.;그 소식 들었어.
+every|~마다;The bus comes every ten minutes.;버스는 10분마다 와.
+question|질문하다, 의심하다;Nobody questioned his story.;아무도 그의 이야기를 의심하지 않았어.
+big|중요한;Today is a big day.;오늘은 중요한 날이야.
+set|(해가) 지다;The sun sets in the west.;해는 서쪽으로 져.|세트, 한 벌;I bought a set of pens.;펜 한 세트를 샀어.
+study|연구;This study is about sleep.;이 연구는 잠에 관한 거야.
+follow|(말을) 이해하다;Sorry, I don't follow you.;미안, 무슨 말인지 모르겠어.
+since|~ 때문에;Since it's late, let's go home.;늦었으니까 집에 가자.
+run|운영하다;She runs a small cafe.;그녀는 작은 카페를 운영해.|(기계가) 돌아가다;The engine is running.;엔진이 돌아가고 있어.
+turn|돌리다;Turn the key.;열쇠를 돌려.|~이 되다;The leaves turned red.;잎이 빨갛게 변했어.
+bring|데려오다;Bring your sister to the party.;파티에 여동생 데려와.
+hand|건네주다;Hand me the salt, please.;소금 좀 건네줘.|(시계) 바늘;The hour hand is on three.;시침이 3에 있어.
+state|말하다, 진술하다;Please state your name.;이름을 말씀해 주세요.
+move|감동시키다;The movie moved me.;그 영화는 나를 감동시켰어.
+area|면적;What is the area of this room?;이 방의 넓이가 얼마야?
+name|이름을 짓다;We named the dog Max.;우리는 개 이름을 맥스라고 지었어.
+read|~라고 쓰여 있다;The sign reads "Stop.";표지판에 '멈춤'이라고 쓰여 있어.
+open|영업 중인;The store is open until nine.;가게는 9시까지 열어.
+order|명령, 명령하다;The captain gave an order.;선장이 명령을 내렸어.|정리된 상태;Put the books in order.;책을 순서대로 정리해.
+word|약속 (one's word);I give you my word.;약속할게.
+issue|(잡지의) 호;Did you read the new issue?;새로 나온 호 읽었어?
+pay|월급, 급여;The pay is good.;월급이 괜찮아.|(관심을) 기울이다;Pay attention!;집중해!
+hold|(행사를) 열다;We will hold a party.;우리는 파티를 열 거야.|기다리다 (전화);Hold on, please.;잠시만 기다리세요.
+service|(교통) 운행;Bus service stops at midnight.;버스 운행은 자정에 끝나.
+second|초;Wait a second.;잠깐만.
+love|아주 좋아하다;I love chocolate.;나는 초콜릿을 정말 좋아해.
+plan|계획하다;I plan to visit Jeju.;제주에 갈 계획이야.
+close|가까운;The school is close to my house.;학교는 우리 집에서 가까워.|친한;We are close friends.;우리는 친한 친구야.
+lead|앞서다, 이어지다;This road leads to the beach.;이 길은 해변으로 이어져.
+face|마주하다, 맞서다;Face your fears.;두려움에 맞서.
+cost|(대가를) 치르게 하다;The mistake cost us the game.;그 실수 때문에 우리는 경기에서 졌어.
+room|공간, 자리;Is there room for me?;내 자리 있어?
+form|만들다, 형성하다;Form a circle.;원을 만들어.|모양;Ice is water in a solid form.;얼음은 고체 모양의 물이야.
+head|향하다;Let's head home.;집으로 가자.|우두머리;He is the head of the team.;그가 팀장이야.
+level|평평한;The floor is level.;바닥이 평평해.
+once|예전에;I once lived in Japan.;나는 예전에 일본에 살았어.|~하자마자;Once you start, don't stop.;시작하면 멈추지 마.
+bad|심한;I have a bad cold.;감기가 심해.
+line|(전화) 선;The line is busy.;통화 중이야.|대사;I forgot my lines.;대사를 까먹었어.
+present|현재의;What is your present address?;지금 주소가 어디예요?|출석한;All students are present.;학생들이 모두 출석했어.
+side|편;Whose side are you on?;너는 누구 편이야?
+sure|물론이지;Sure, I can help.;물론이지, 도와줄게.
+term|기간;This is a short-term plan.;이건 단기 계획이야.
+speak|연설하다;He spoke at the meeting.;그는 회의에서 발표했어.
+train|훈련하다;She trains every day.;그녀는 매일 훈련해.
+view|여기다, 보다;How do you view this problem?;이 문제를 어떻게 봐?
+hard|딱딱한;This bread is hard.;이 빵은 딱딱해.|열심히;Study hard.;열심히 공부해.
+party|정당;Which party won the election?;어느 정당이 선거에서 이겼어?
+control|조종 장치;Where is the remote control?;리모컨 어디 있어?
+lose|(살이) 빠지다;I lost two kilos.;살이 2킬로 빠졌어.
+story|층;The building has ten stories.;그 건물은 10층이야.
+stand|참다;I can't stand the noise.;그 소음을 못 참겠어.|가판대;I bought it at a fruit stand.;과일 가판대에서 샀어.
+rate|평가하다;Rate this movie from one to five.;이 영화를 1점에서 5점으로 평가해.
+care|돌보다 (care for);She cares for her grandma.;그녀는 할머니를 돌봐.
+expect|(아기를) 가지다;My aunt is expecting a baby.;우리 이모는 아기를 가졌어.
+sort|정리하다 (sort out);Let's sort out this problem.;이 문제를 해결하자.
+cause|대의, 목적;They gave money to a good cause.;그들은 좋은 일에 돈을 냈어.
+fall|넘어지다;I fell on the ice.;얼음판에서 넘어졌어.|가을;I love fall.;나는 가을이 좋아.
+deal|다루다 (deal with);I can deal with it.;내가 처리할 수 있어.|많은 양 (a great deal);I learned a great deal.;많이 배웠어.
+water|물을 주다;Water the plants every day.;매일 식물에 물을 줘.
+allow|(돈·시간을) 주다;Allow two hours for the trip.;이동에 두 시간을 잡아.
+watch|지켜보다, 조심하다;Watch your step.;발밑을 조심해.|손목시계;My watch is slow.;내 시계가 느려.
+base|~에 근거를 두다;The movie is based on a true story.;그 영화는 실화를 바탕으로 했어.
+past|~을 지나서;Walk past the bank.;은행을 지나서 걸어가.
+power|권력;The king had great power.;그 왕은 큰 권력이 있었어.
+test|검사하다, 시험해 보다;The doctor tested my eyes.;의사가 내 눈을 검사했어.
+center|중앙에 두다;Center the title on the page.;제목을 쪽 가운데에 놔.
+grow|~해지다;It grew dark.;어두워졌어.|(수염 등을) 기르다;He is growing a beard.;그는 수염을 기르고 있어.
+return|돌아옴;Happy return!;잘 돌아왔어!
+walk|산책;Let's go for a walk.;산책하러 가자.
+matter|중요하다;It doesn't matter.;상관없어.|물질;Everything is made of matter.;모든 것은 물질로 되어 있어.
+mind|신경 쓰다;Never mind.;신경 쓰지 마.
+value|소중히 여기다;I value our friendship.;나는 우리의 우정을 소중히 여겨.
+office|(병원) 진료실;The doctor's office is on the second floor.;진료실은 2층에 있어.
+record|음반;I bought an old record.;오래된 음반을 샀어.|녹음하다;Record your voice.;네 목소리를 녹음해.
+stay|머무름;Enjoy your stay!;즐거운 시간 보내세요!
+force|(군대 등) 부대;He joined the air force.;그는 공군에 입대했어.
+stop|정류장;Get off at the next stop.;다음 정류장에서 내려.
+light|가벼운;This box is light.;이 상자는 가벼워.|(불을) 붙이다;Light the candles.;초에 불을 붙여.
+develop|(병이) 생기다;He developed a cough.;그는 기침이 생겼어.
+bit|조금 (a bit);Wait a bit.;조금만 기다려.
+share|몫;This is your share.;이게 네 몫이야.
+answer|(전화를) 받다;Can you answer the phone?;전화 좀 받아 줄래?
+figure|몸매, 모양;She has a nice figure.;그녀는 몸매가 좋아.|숫자;Write the figure in the box.;칸에 숫자를 써.
+letter|글자;"A" is the first letter.;'A'는 첫 번째 글자야.
+subject|(문장의) 주어;"I" is the subject of the sentence.;'I'가 그 문장의 주어야.
+class|등급;I flew in business class.;나는 비즈니스석을 탔어.
+break|고장 내다;Don't break the toy.;장난감 망가뜨리지 마.|(규칙을) 어기다;He broke the rules.;그는 규칙을 어겼어.
+clear|치우다;Clear the table, please.;식탁 좀 치워 줘.|분명한;Is that clear?;알겠어?
+remain|남아 있다;Only two cookies remain.;쿠키가 두 개만 남았어.
+top|최고의;He is a top player.;그는 최고의 선수야.|윗옷;I like your top.;네 윗옷 예쁘다.
+win|(상을) 타다;She won first prize.;그녀는 1등 상을 탔어.
+note|음표;Can you sing this note?;이 음을 낼 수 있어?|지폐;I have a 10,000 won note.;나 만 원짜리 지폐가 있어.
+drive|(차로) 데려다주다;I'll drive you home.;집까지 태워 줄게.
+type|타자 치다;I can type fast.;나는 타자를 빨리 쳐.
+sound|건강한, 깊은 (잠);The baby is sound asleep.;아기가 깊이 잠들었어.
+eye|안목;She has an eye for color.;그녀는 색깔 보는 눈이 있어.
+game|경기;Did you watch the game last night?;어젯밤 경기 봤어?
+free|한가한;Are you free tonight?;오늘 밤에 시간 있어?
+moment|지금, 현재 (at the moment);He is busy at the moment.;그는 지금 바빠.
+sale|팔림, 판매;This house is for sale.;이 집은 팔려고 내놨어.
+body|본문, 몸체;Read the body of the letter.;편지 본문을 읽어.
+wait|(식당) 시중들다 (wait on);He waits on tables at a restaurant.;그는 식당에서 서빙을 해.
+general|장군;The general led the army.;장군이 군대를 이끌었어.
+appear|~인 것 같다;He appears to be sick.;그는 아픈 것 같아.
+full|완전한;Write your full name.;이름을 성까지 다 써.
+black|(커피에) 아무것도 안 넣은;I drink my coffee black.;나는 커피를 블랙으로 마셔.
+sense|(오감의) 감각;Dogs have a good sense of smell.;개는 냄새를 잘 맡아.|~을 느끼다;I sensed danger.;위험을 느꼈어.
+add|덧붙여 말하다;"And bring water," she added.;"그리고 물 가져와." 그녀가 덧붙였어.
+rule|다스리다;The king ruled the country.;왕이 나라를 다스렸어.
+pass|건네주다;Pass me the ball.;공 패스해 줘.|(시간이) 지나다;Time passes quickly.;시간이 빨리 가.
+produce|농산물;They sell fresh produce.;거기서는 신선한 농산물을 팔아.
+short|부족한;I'm short of money.;돈이 모자라.
+cover|(비용을) 대다, 다루다;The book covers many topics.;그 책은 여러 주제를 다뤄.|표지;I like the cover of this book.;이 책 표지가 마음에 들어.
+paper|신문;Did you read today's paper?;오늘 신문 읽었어?|과제, 논문;I wrote a paper on climate.;나는 기후에 관한 과제를 썼어.
+near|가까운;The station is near.;역이 가까워.
+staff|(전체) 직원;We have ten staff members.;직원이 10명이야.
+film|촬영하다;They filmed the movie in Jeju.;그들은 그 영화를 제주에서 촬영했어.
+account|설명 (take into account);Take the weather into account.;날씨도 고려해.
+shop|쇼핑하다;I like to shop online.;나는 인터넷 쇼핑을 좋아해.
+major|전공하다 (major in);She majors in math.;그녀는 수학을 전공해.
+design|설계하다;He designed this bridge.;그가 이 다리를 설계했어.
+event|(경기) 종목;The 100 meters is my favorite event.;100미터가 내가 가장 좋아하는 종목이야.
+condition|조건;I'll go on one condition.;한 가지 조건이 있으면 갈게.
+carry|(가게에서) 팔다;Do you carry this in blue?;이거 파란색도 있어요?
+table|표;Look at the table on page five.;5쪽의 표를 봐.
+certain|어떤, 일정한;Certain people don't like cats.;어떤 사람들은 고양이를 안 좋아해.
+forward|(편지·메일을) 전달하다;Please forward this email to me.;이 이메일을 저한테 전달해 주세요.
+main|가장 큰, 주된;This is the main road.;이게 큰길이야.
+bear|참다, 견디다;I can't bear the pain.;아픔을 참을 수가 없어.
+cut|줄이다;We need to cut costs.;비용을 줄여야 해.|상처;I have a cut on my finger.;손가락에 베인 상처가 있어.
+available|시간이 되는;Are you available tomorrow?;내일 시간 돼?
+strong|(맛이) 진한;This coffee is too strong.;이 커피는 너무 진해.
+rise|증가;There was a rise in prices.;물가가 올랐어.
+role|역할 (일에서);Parents play an important role.;부모는 중요한 역할을 해.
+join|연결하다;Join the two lines.;두 선을 이어.
+please|기쁘게 하다;It's hard to please him.;그를 기쁘게 하기는 어려워.
+step|밟다;Don't step on the grass.;잔디를 밟지 마.|계단;Watch the steps.;계단 조심해.
+true|진정한;He is a true friend.;그는 진정한 친구야.
+phone|전화하다;Phone me later.;나중에 전화해.
+draw|(커튼을) 치다;Draw the curtains.;커튼을 쳐.|무승부;The game was a draw.;경기는 무승부였어.
+date|데이트하다;They are dating.;그들은 사귀고 있어.|대추야자;Dates are sweet fruit.;대추야자는 달콤한 과일이야.
+practice|(의사·변호사의) 업무;He has a medical practice.;그는 병원을 운영해.
+model|모범;She is a model student.;그녀는 모범생이야.
+raise|(돈을) 모으다;We raised money for the poor.;우리는 어려운 사람들을 위해 돈을 모았어.|키우다;They raise chickens.;그들은 닭을 키워.
+front|정면의;Use the front door.;앞문을 이용하세요.
+land|나라, 땅;This land is beautiful.;이 땅은 아름다워.
+charge|(돈을) 청구하다;They charged me 5,000 won.;그들은 나한테 5천 원을 받았어.|책임;Who is in charge?;누가 책임자예요?
+sign|신호, 징후;Dark clouds are a sign of rain.;먹구름은 비가 올 징조야.
+approach|접근법;Try a new approach.;새로운 방법을 써 봐.
+site|부지, 현장;This is a building site.;여기는 공사 현장이야.
+travel|이동하다;Light travels fast.;빛은 빠르게 이동해.
+road|(~로 가는) 길;She is on the road to success.;그녀는 성공의 길을 걷고 있어.
+foot|피트 (길이 단위);He is six feet tall.;그는 키가 6피트야.|(산) 기슭;We camped at the foot of the mountain.;우리는 산기슭에서 캠핑했어.
+prepare|(음식을) 만들다;Mom prepared dinner.;엄마가 저녁을 차렸어.
+finish|끝, 결승점;It was a close finish.;아슬아슬한 결승이었어.
+arm|무기 (arms);The soldiers laid down their arms.;군인들이 무기를 내려놓았어.
+heart|한가운데;The park is in the heart of the city.;공원은 도시 한가운데에 있어.
+worry|걱정;Don't worry.;걱정하지 마.
+key|핵심, 비결;Practice is the key to success.;연습이 성공의 비결이야.|(피아노) 건반;Press the white key.;흰 건반을 눌러.
+plant|심다;Let's plant a tree.;나무를 심자.|공장;He works at a car plant.;그는 자동차 공장에서 일해.
+bed|화단;We have a flower bed.;우리 집에는 화단이 있어.
+station|(방송) 채널;What station is this?;이거 무슨 방송이야?
+player|(음악) 재생기;I have an old CD player.;나는 오래된 CD 플레이어가 있어.
+window|창구;Buy tickets at window two.;2번 창구에서 표를 사.
+season|양념하다;Season the soup with salt.;국에 소금으로 간을 해.
+box|권투하다;He boxes for fun.;그는 취미로 권투를 해.
+cold|추위;I don't like the cold.;나는 추위가 싫어.
+sing|(새가) 지저귀다;Birds are singing.;새들이 지저귀고 있어.
+dog|(뒤를) 따라다니다;Bad luck dogged him.;불운이 그를 따라다녔어.
+hair|털;My dog's hair is soft.;우리 개의 털은 부드러워.
+exercise|연습 문제;Do exercise three on page ten.;10쪽의 연습 문제 3번을 풀어.
+clock|(시간을) 재다;They clocked his speed.;그들은 그의 속도를 쟀어.
+dance|춤;Can I have this dance?;저랑 춤추실래요?
+dream|꿈꾸다;I dreamed about you.;네 꿈을 꿨어.|꿈 (희망);My dream is to be a singer.;내 꿈은 가수가 되는 거야.
+straight|곧은;Draw a straight line.;직선을 그어.|곧장;Go straight home.;곧장 집에 가.
+ship|(배송) 보내다;We will ship it today.;오늘 발송할게요.
+leg|(여행의) 구간;This is the last leg of our trip.;이게 우리 여행의 마지막 구간이야.
+cook|요리사;My uncle is a good cook.;우리 삼촌은 요리를 잘해.
+left|떠났다 (leave의 과거);He left an hour ago.;그는 한 시간 전에 떠났어.|남은;There is no cake left.;케이크가 하나도 안 남았어.
+corner|구석;Put the plant in the corner.;화분을 구석에 놔.
+ticket|딱지, 벌금;He got a parking ticket.;그는 주차 위반 딱지를 받았어.
+grade|등급을 매기다;The teacher graded our tests.;선생님이 시험지를 채점하셨어.
+sweet|친절한, 다정한;That's so sweet of you.;정말 다정하다.|사탕 (sweets);Don't eat too many sweets.;단것을 너무 많이 먹지 마.
+sick|질린;I'm sick of rain.;비라면 지긋지긋해.
+smart|말쑥한;You look smart in that suit.;그 정장 입으니까 멋져 보여.
+lend|(도움을) 주다;Can you lend me a hand?;좀 도와줄래?
+chicken|겁쟁이;Don't be a chicken.;겁먹지 마.
+cup|우승컵;They won the World Cup.;그들은 월드컵에서 우승했어.
+ear|(곡식의) 이삭;An ear of corn.;옥수수 한 자루.
+bridge|(차이를) 좁히다;Let's bridge the gap.;차이를 좁혀 보자.
+fruit|성과, 결실;Our hard work bore fruit.;우리의 노력이 결실을 맺었어.
+earth|흙, 땅;The earth is wet after the rain.;비가 온 뒤라 땅이 젖어 있어.
+mouth|(강의) 어귀;The city is at the mouth of the river.;그 도시는 강 어귀에 있어.
+nose|(냄새를) 맡다;The dog nosed around the box.;개가 상자 주위를 킁킁거렸어.
+bag|(봉지에) 담다;Can you bag these apples?;이 사과들 봉지에 담아 줄래요?
+mirror|비추다, 반영하다;The lake mirrored the mountains.;호수에 산이 비쳤어.
+lunch|점심을 먹다;Where do you usually lunch?;보통 어디서 점심 먹어?
+egg|(남을) 부추기다 (egg on);His friends egged him on.;친구들이 그를 부추겼어.
+rice|벼;Farmers grow rice here.;농부들이 여기서 벼를 길러.
+tired|싫증 난 (tired of);I'm tired of this game.;이 게임에 질렸어.

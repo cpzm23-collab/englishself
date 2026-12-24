@@ -236,7 +236,7 @@ td:first-child{font-weight:700}
 .pop>div{max-height:calc(92dvh - env(safe-area-inset-top));overflow-y:auto;overscroll-behavior:contain}
 .steps .btn{margin-top:0}
 .fc .ipa{font-size:var(--f2);opacity:.85}
-.txs{display:grid;gap:8px;margin-top:8px}.txs .flab small{font-weight:400}
+.txs{display:grid;gap:8px;margin-top:8px}.txs+.txs{margin-top:16px}.irr{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:999px;background:var(--blue);color:#fff;font-size:var(--f1)}.ex .sn{display:block;font-style:normal;font-size:var(--f1);font-weight:700;color:var(--soft);margin-bottom:2px}.txs .flab small{font-weight:400}
 /* 레벨 테스트 성적표 */
 .tres{list-style:none;padding:0;margin:8px 0;display:grid;gap:4px}
 .tres li{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:12px;align-items:center;padding:8px 12px;border-radius:var(--r2);background:var(--card)}
@@ -319,7 +319,8 @@ const MAXH=5,REGEN=30*60e3,GOAL=50,K="eg-v2";
 const day=d=>{d=d||new Date();return d.getFullYear()+"-"+(d.getMonth()+1)+"-"+d.getDate()};
 let S={xp:0,hearts:MAXH,hTime:Date.now(),streak:0,lastDay:"",today:{day:"",xp:0},stars:{},wrong:[],sfx:true,known:{}};
 try{const r=localStorage.getItem(K);if(r)S=Object.assign(S,JSON.parse(r));else{const o=JSON.parse(localStorage.getItem("eg-v1")||"null");if(o&&o.best)for(const i in o.best)if(o.best[i]>=4)S.stars[i]=1}}catch(e){}
-S.known=S.known||{};S.sp=S.sp||{};S.rv=S.rv||{};for(const i in S.stars)if(S.stars[i]>0&&U[i]&&U[i].st)S.sp[i]=U[i].st.length;
+S.known=S.known||{};{const m={};W.forEach(s=>s.l.forEach(w=>m[w[0]]=s.id));for(const k in S.known){const r=/^(w|ng)\d+:(.+)$/.exec(k);if(r){delete S.known[k];if(m[r[2]])S.known[m[r[2]]+":"+r[2]]=1}}}// 단어장 묶음이 바뀌면 외운 단어를 새 묶음으로 옮겨요
+S.sp=S.sp||{};S.rv=S.rv||{};for(const i in S.stars)if(S.stars[i]>0&&U[i]&&U[i].st)S.sp[i]=U[i].st.length;
 const save=()=>{try{localStorage.setItem(K,JSON.stringify(S))}catch(e){}};
 const $=i=>document.getElementById(i);
 const app=$("app"),foot=$("foot");
@@ -581,12 +582,13 @@ function setList(){const B=bookOf(V.tab),isW=V.tab==="words";
  return [wrap(h+"</div>"),tabs()]}
 function vcardStart(si){const s=bookOf(V.tab)[si];const unk=s.l.map((w,j)=>j).filter(j=>!S.known[s.id+":"+s.l[j][0]]);
  go({view:"vcard",vs:si,vq:shuf(unk.length?unk:s.l.map((w,j)=>j)),vp:0,flip:false});const w=s.l[V.vq[0]];if(w)say(w[0])}
+const exb=(e,k,t)=>`<button class="ex" data-sayw="${esc(e)}">${SPK}<span>${t?`<i class="sn">${esc(t)}</i>`:""}<b>${esc(e)}</b><small>${esc(k)}</small></span></button>`;
 const EXI=k=>(DATA.EX&&DATA.EX[k])||{};
 function vcard(){const s=bookOf(V.tab)[V.vs];if(V.vp>=V.vq.length){return [wrap(`<div class="end">${mascot("cheer",130,"pong")}<h1>한 바퀴 끝!</h1><p>${esc(s.t)}: 외운 것 ${s.l.filter(w=>S.known[s.id+":"+w[0]]).length} / ${s.l.length}</p></div>`),`<div class="foot"><div class="wrap"><button class="btn" data-vcard="${V.vs}">한 번 더</button><button class="btn ghost" data-vback>목록으로</button></div></div>`]}
  const w=s.l[V.vq[V.vp]];
  return [wrap(`<div class="lhead"><button class="x" data-vback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.vp/V.vq.length*100}%"></i></div><span class="note">${V.vp+1}/${V.vq.length}</span></div>
- <div class="fc"><button data-flip class="${V.flip?"back":""}" aria-label="카드 뒤집기">${V.flip?`<span class="wd">${esc(w[1])}</span><span>${esc(w[0])}</span><span class="exs">${esc(w[3])}</span><span class="exk">${esc(w[4])}</span>`:`<span class="wd">${esc(w[0])}</span>${EXI(w[0]).ipa?`<span class="ipa">${esc(EXI(w[0]).ipa)}</span>`:""}<span class="tap">뜻을 떠올린 뒤 눌러요</span>`}</button></div>
- <div class="spk"><button data-sayw="${esc(w[0])}">${SPK}단어</button><button class="slow" data-sayw="${esc(w[3])}">예문 듣기</button></div>${V.flip&&EXI(w[0]).tx?`<div class="txs"><p class="flab">예문 더 보기 <small>Tatoeba</small></p>${EXI(w[0]).tx.map(([e,k])=>`<button class="ex" data-sayw="${esc(e)}">${SPK}<span><b>${esc(e)}</b><small>${esc(k)}</small></span></button>`).join("")}</div>`:""}`),
+ <div class="fc"><button data-flip class="${V.flip?"back":""}" aria-label="카드 뒤집기">${V.flip?`<span class="wd">${esc(w[1])}</span><span>${esc(w[0])}</span>`:`<span class="wd">${esc(w[0])}</span>${EXI(w[0]).ipa?`<span class="ipa">${esc(EXI(w[0]).ipa)}</span>`:""}<span class="tap">뜻을 떠올린 뒤 눌러요</span>`}</button></div>
+ <div class="spk"><button data-sayw="${esc(w[0])}">${SPK}단어</button></div>${V.flip?`${w[7]&&w[7].length?`<div class="txs"><p class="flab">동사 변화${w[7][2]?` <span class="irr">불규칙</span>`:""}</p><button class="ex" data-sayw="${esc([w[0],w[7][0],w[7][1]].join(", ").replace(/\//g," or "))}">${SPK}<span><b>${esc(w[0])} – ${esc(w[7][0])} – ${esc(w[7][1])}</b><small>현재 – 과거 – 과거분사</small></span></button></div>`:""}<div class="txs"><p class="flab">예문</p>${exb(w[3],w[4])}${(w[6]||[]).map(s=>exb(s[0],s[1])).join("")}</div>${w[5]&&w[5].length?`<div class="txs"><p class="flab">다른 뜻</p>${w[5].map(s=>exb(s[1],s[2],s[0])).join("")}</div>`:""}`:""}${V.flip&&EXI(w[0]).tx?`<div class="txs"><p class="flab">예문 더 보기 <small>Tatoeba</small></p>${EXI(w[0]).tx.map(([e,k])=>exb(e,k)).join("")}</div>`:""}`),
  `<div class="foot"><div class="wrap"><div class="row2"><button class="btn ghost" data-vknow="0">또 볼래요</button><button class="btn" data-vknow="1">알아요</button></div></div></div>`]}
 function vquizStart(si){const s=bookOf(V.tab)[si];const q=shuf(s.l.map((w,j)=>j)).slice(0,10).map(j=>{const ts=["pic","listen","mean"];return {j,t:ts[Math.floor(Math.random()*ts.length)]}});
  go({view:"vquiz",vs:si,vq:q,vp:0,vsel:null,vok:0,vopts:null});vqAuto()}
@@ -669,7 +671,7 @@ if(d.test!=null)return begin("test");
 
 const hot=window.claude?.hot;
 hot?.snapshot(()=>V);
-const boot=dt=>{if(dt&&dt.view)V=Object.assign(V,dt);if(V.view==="play"&&(!V.items||!V.items[V.pos]))V.view="home";if((V.view==="vcard"||V.view==="vquiz")&&!V.vq)V.view="sets";if(V.view==="vquiz"&&V.vq&&V.vq[0]&&V.vq[0].j==null)V.view="sets";render()};
+const boot=dt=>{if(dt&&dt.view)V=Object.assign(V,dt);if(V.view==="play"&&(!V.items||!V.items[V.pos]))V.view="home";if((V.view==="vcard"||V.view==="vquiz")&&(!V.vq||!bookOf(V.tab)[V.vs]))V.view="sets";if(V.view==="vquiz"&&V.vq&&V.vq[0]&&V.vq[0].j==null)V.view="sets";render()};
 hot?.ready?hot.ready(boot):boot(hot?.data);
 setInterval(topbar,60e3);
 Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,700))]).then(()=>document.documentElement.classList.remove("ld"));

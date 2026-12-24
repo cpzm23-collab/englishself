@@ -3,9 +3,6 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, os.path.dirname(__file__))
 from content import COMIC, W, I
-# NGSL 빈도 상위 500 (tools/ngsl.txt, CC BY-SA 4.0) → 50개씩 단어장 세트로
-_ng = [tuple(l.rstrip("\n").split("|")) for l in open(Path(__file__).parent / "ngsl.txt", encoding="utf-8") if l.strip() and not l.startswith("#")]
-W = W + [(f"ng{i//50+1}", f"자주 쓰는 단어 {i+1}~{i+50}위", _ng[i:i+50]) for i in range(0, len(_ng), 50)]
 
 OUT = str(ROOT)  # data.js가 여기에 생겨요
 U = json.load(open(ROOT / "tools" / "U.json", encoding="utf-8"))
@@ -58,6 +55,8 @@ for B in (W, I):
     for _, _, l in B:
         for x in l:
             texts.add(x[0]); texts.add(x[3])
+            for k in (5, 6):
+                for s in (x[k] if len(x) > k else ()): texts.add(s[1] if k == 5 else s[0])
 aud = {t: "a/" + hashlib.md5(t.encode()).hexdigest()[:10] + ".mp3" for t in sorted(texts)}
 # 소리 파일이 없는 문장은 연결하지 않아요 → 앱이 바로 휴대폰 음성으로 읽어 줘요 (--audio로 만들 때는 모두 연결)
 if "--audio" not in sys.argv:

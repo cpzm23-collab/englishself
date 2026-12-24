@@ -1,0 +1,687 @@
+# 단어장 '예문' 추가분: 단어|예문;해석|예문;해석  (기본 뜻 예문. words.txt의 예문 1개 + 여기 2개 = 3개)
+# 직접 썼어요. ; 와 | 는 문장 안에 쓰지 말 것.
+the|The sun is very bright.;해가 아주 밝아.|Pass me the salt, please.;소금 좀 건네줘.
+be|Be quiet in the library.;도서관에서는 조용히 해.|They will be here soon.;그들은 곧 여기 올 거야.
+and|My mom and dad are at work.;엄마와 아빠는 일하러 가셨어.|I washed my face and brushed my teeth.;나는 세수하고 이를 닦았어.
+of|A cup of tea, please.;차 한 잔 주세요.|One of my friends lives in Japan.;내 친구 중 한 명은 일본에 살아.
+to|Give the book to me.;그 책을 나에게 줘.|We went to the beach.;우리는 바닷가에 갔어.
+a|She is a nurse.;그녀는 간호사야.|I want a glass of water.;물 한 잔 마시고 싶어.
+in|I was born in May.;나는 5월에 태어났어.|He lives in Canada.;그는 캐나다에 살아.
+have|We have a big dog.;우리는 큰 개를 키워.|Do you have a pen?;펜 있어?
+it|I lost my phone. I can't find it.;휴대폰을 잃어버렸어. 그걸 못 찾겠어.|It is very hot today.;오늘 아주 더워.
+you|Are you ready?;준비됐어?|I miss you.;네가 보고 싶어.
+he|He is my uncle.;그는 우리 삼촌이야.|Where does he live?;그는 어디 살아?
+for|I bought flowers for my mom.;엄마께 드릴 꽃을 샀어.|We waited for an hour.;우리는 한 시간 동안 기다렸어.
+they|They are my classmates.;그들은 우리 반 친구들이야.|They went home early.;그들은 일찍 집에 갔어.
+not|This is not my bag.;이건 내 가방이 아니야.|Please do not run here.;여기서 뛰지 마세요.
+that|That is my school.;저게 우리 학교야.|Who is that man?;저 남자는 누구야?
+we|We are going to the park.;우리는 공원에 가는 중이야.|We had fun today.;우리 오늘 즐거웠어.
+on|Put the cup on the table.;컵을 탁자 위에 놔.|There is a spider on the wall.;벽에 거미가 있어.
+with|I live with my grandparents.;나는 조부모님과 함께 살아.|Do you want to play with us?;우리랑 같이 놀래?
+this|This is my friend Jisu.;얘는 내 친구 지수야.|I like this song.;나는 이 노래가 좋아.
+I|I like ice cream.;나는 아이스크림을 좋아해.|I can play the piano.;나는 피아노를 칠 수 있어.
+do|What do you do on weekends?;주말에 뭐 해?|Do your best.;최선을 다해.
+as|She is famous as a singer.;그녀는 가수로 유명해.|I used the box as a table.;나는 상자를 탁자로 썼어.
+at|I am at home.;나는 집에 있어.|School starts at nine.;학교는 9시에 시작해.
+she|She is my sister.;그녀는 내 언니야.|She likes to draw.;그녀는 그림 그리기를 좋아해.
+but|I want to go, but I'm busy.;가고 싶은데 바빠.|He is young but very wise.;그는 어리지만 아주 지혜로워.
+from|This letter is from my friend.;이 편지는 내 친구가 보낸 거야.|I walk from home to school.;나는 집에서 학교까지 걸어가.
+by|Sit by me.;내 옆에 앉아.|I sent it by email.;이메일로 보냈어.
+will|It will rain tomorrow.;내일 비가 올 거야.|I will help you.;내가 도와줄게.
+or|Is it a boy or a girl?;남자아이야, 여자아이야?|You can walk or take the bus.;걸어가거나 버스를 타도 돼.
+say|Say hello to your mom.;어머니께 안부 전해 줘.|He didn't say anything.;그는 아무 말도 안 했어.
+go|I go to bed at ten.;나는 10시에 자러 가.|Where did you go yesterday?;어제 어디 갔었어?
+so|It was late, so I took a taxi.;늦어서 택시를 탔어.|The movie was so funny.;그 영화 정말 웃겼어.
+all|All my friends came.;친구들이 모두 왔어.|I ate all the cookies.;쿠키를 다 먹었어.
+if|If you are tired, take a rest.;피곤하면 쉬어.|Call me if you need help.;도움이 필요하면 전화해.
+one|I need one more chair.;의자가 하나 더 필요해.|One day, I will visit Paris.;언젠가 파리에 갈 거야.
+would|I would like a cheeseburger.;치즈버거 주세요.|Would you open the door?;문 좀 열어 주시겠어요?
+about|We talked about the movie.;우리는 그 영화에 대해 이야기했어.|I'm worried about my test.;시험이 걱정돼.
+can|Can you speak Chinese?;중국어 할 줄 알아?|Birds can fly.;새는 날 수 있어.
+which|Which one is yours?;어느 게 네 거야?|Which bus goes to the airport?;어느 버스가 공항에 가요?
+there|I went there last year.;작년에 거기 갔었어.|Is anybody there?;거기 누구 있어요?
+know|Do you know the answer?;답 알아?|I don't know what to do.;어떻게 해야 할지 모르겠어.
+more|Can I have more rice?;밥 좀 더 주실래요?|Read more books.;책을 더 많이 읽어.
+get|I get up at seven.;나는 7시에 일어나.|Where did you get that hat?;그 모자 어디서 났어?
+who|Who made this cake?;이 케이크 누가 만들었어?|Who is your teacher?;너희 선생님은 누구야?
+like|Do you like music?;음악 좋아해?|I like playing games.;나는 게임하는 걸 좋아해.
+when|When I was young, I lived in Daegu.;어렸을 때 나는 대구에 살았어.|I was sleeping when you called.;네가 전화했을 때 나는 자고 있었어.
+think|What do you think?;어떻게 생각해?|I think it will rain.;비가 올 것 같아.
+make|Don't make noise.;시끄럽게 하지 마.|I made a new friend.;새 친구를 사귀었어.
+time|I don't have time.;나 시간이 없어.|Time flies.;시간이 빨리 가.
+see|I saw a movie yesterday.;어제 영화를 봤어.|Can you see the stars?;별 보여?
+what|What do you want?;뭘 원해?|What time do you get up?;몇 시에 일어나?
+up|Look up at the sky.;하늘을 올려다봐.|The price went up.;가격이 올랐어.
+some|I bought some apples.;사과를 몇 개 샀어.|Do you want some tea?;차 좀 마실래?
+other|I have two cats. One is white, and the other is black.;고양이가 두 마리 있어. 하나는 흰색이고 다른 하나는 검은색이야.|Be kind to other people.;다른 사람들에게 친절하게 대해.
+out|He is out now.;그는 지금 외출 중이야.|Take the trash out.;쓰레기 좀 내다 버려.
+good|Have a good time!;좋은 시간 보내!|He is a good singer.;그는 노래를 잘하는 가수야.
+people|Some people don't like spicy food.;어떤 사람들은 매운 음식을 싫어해.|How many people are in your family?;너희 가족은 몇 명이야?
+year|I am thirteen years old.;나는 열세 살이야.|Happy New Year!;새해 복 많이 받아!
+take|Take a seat, please.;자리에 앉으세요.|I take a shower every morning.;나는 매일 아침 샤워해.
+no|I have no idea.;전혀 모르겠어.|No problem.;괜찮아.
+well|I slept well.;잘 잤어.|He doesn't sing well.;그는 노래를 잘 못해.
+because|I'm happy because it's Friday.;금요일이라서 기분 좋아.|She cried because she lost her cat.;그녀는 고양이를 잃어버려서 울었어.
+very|Thank you very much.;정말 고마워.|This is very easy.;이건 아주 쉬워.
+just|I'm just looking.;그냥 구경하는 거예요.|He just left.;그는 방금 떠났어.
+come|Can you come to my party?;내 파티에 올 수 있어?|Spring has come.;봄이 왔어.
+could|I could swim when I was five.;나는 다섯 살 때 수영할 수 있었어.|Could you say that again?;다시 말씀해 주시겠어요?
+work|I have a lot of work to do.;할 일이 많아.|She works very hard.;그녀는 아주 열심히 일해.
+use|How do you use this machine?;이 기계 어떻게 써?|I use my phone to study.;나는 휴대폰으로 공부해.
+than|Cats are smaller than dogs.;고양이는 개보다 작아.|I like summer more than winter.;나는 겨울보다 여름이 더 좋아.
+now|Let's go now.;지금 가자.|Where are you now?;지금 어디야?
+then|I was a child then.;그때 나는 어렸어.|First do your homework, then play.;먼저 숙제하고 놀아.
+also|She is a singer. She is also an actor.;그녀는 가수야. 배우이기도 해.|He speaks English and also French.;그는 영어도 하고 프랑스어도 해.
+into|Put the milk into the fridge.;우유를 냉장고에 넣어.|She jumped into the pool.;그녀는 수영장에 뛰어들었어.
+only|She is only five years old.;그녀는 겨우 다섯 살이야.|You are the only one for me.;너는 나에게 단 하나뿐인 사람이야.
+look|Look! It's snowing.;봐! 눈이 와.|I looked for my glasses.;나는 안경을 찾았어.
+want|What do you want for dinner?;저녁에 뭐 먹고 싶어?|I want to be a singer.;나는 가수가 되고 싶어.
+give|My grandma gave me some money.;할머니가 용돈을 주셨어.|Please give me a chance.;한 번만 기회를 줘.
+first|January is the first month of the year.;1월은 한 해의 첫 번째 달이야.|She won first prize.;그녀가 1등 상을 탔어.
+new|We have a new teacher.;새 선생님이 오셨어.|What's new?;별일 없어?
+way|Is this the right way?;이 길이 맞아?|There is no way out.;나갈 방법이 없어.
+find|I found a coin on the street.;길에서 동전을 주웠어.|Did you find your bag?;가방 찾았어?
+over|The plane flew over the city.;비행기가 도시 위로 날아갔어.|Come over here.;이쪽으로 와.
+any|I don't have any money.;나 돈이 하나도 없어.|Is there any milk?;우유 좀 있어?
+after|I brush my teeth after meals.;나는 식사 후에 이를 닦아.|After lunch, we played soccer.;점심 먹고 우리는 축구를 했어.
+day|What day is it today?;오늘 무슨 요일이야?|I study two hours a day.;나는 하루에 두 시간 공부해.
+where|Where is the bathroom?;화장실이 어디예요?|Where are you going?;어디 가?
+thing|What's that thing?;저건 뭐야?|Pack your things.;짐 챙겨.
+most|Most people have phones.;대부분의 사람은 휴대폰이 있어.|Who scored the most goals?;누가 골을 가장 많이 넣었어?
+should|You should eat more vegetables.;채소를 더 먹어야 해.|What should I do?;나 어떻게 해야 해?
+need|I need a new bag.;새 가방이 필요해.|You don't need to hurry.;서두를 필요 없어.
+much|I don't eat much.;나는 많이 안 먹어.|Thank you so much.;정말 고마워.
+right|You are right.;네 말이 맞아.|Raise your right hand.;오른손을 들어.
+how|How old are you?;몇 살이야?|How do you go to school?;학교에 어떻게 가?
+back|Go back to your seat.;자리로 돌아가.|Call me back, please.;다시 전화해 줘.
+mean|I mean it.;진심이야.|What do you mean?;무슨 뜻이야?
+even|He didn't even say goodbye.;그는 작별 인사조차 안 했어.|It's even colder today.;오늘은 훨씬 더 추워.
+may|May I use your pen?;펜 써도 될까요?|You may go home now.;이제 집에 가도 돼.
+here|I am here.;나 여기 있어.|Here is your coffee.;커피 여기 있어요.
+many|How many books do you have?;책이 몇 권 있어?|Many birds fly south in winter.;많은 새들이 겨울에 남쪽으로 날아가.
+such|I have never seen such a big fish.;그렇게 큰 물고기는 처음 봐.|Don't say such things.;그런 말 하지 마.
+last|This is the last question.;이게 마지막 문제야.|I went to Busan last summer.;지난여름에 부산에 갔어.
+child|She is an only child.;그녀는 외동이야.|Every child loves toys.;모든 아이는 장난감을 좋아해.
+tell|Tell me about your family.;너희 가족에 대해 말해 줘.|Don't tell anyone.;아무에게도 말하지 마.
+really|Really?;정말?|It was really fun.;정말 재미있었어.
+call|What do you call this in English?;이걸 영어로 뭐라고 해?|Please call me Jay.;저를 제이라고 불러 주세요.
+before|I was nervous before the test.;시험 전에 긴장했어.|Have we met before?;우리 전에 만난 적 있어요?
+company|He started his own company.;그는 자기 회사를 차렸어.|This company makes cars.;이 회사는 자동차를 만들어.
+through|The train went through a tunnel.;기차가 터널을 지나갔어.|I heard it through a friend.;친구를 통해서 그걸 들었어.
+down|The sun went down.;해가 졌어.|Write it down.;그걸 적어.
+show|Can you show me the way?;길 좀 알려 줄래요?|He showed us his new phone.;그는 우리에게 새 휴대폰을 보여 줬어.
+life|I want to live a happy life.;행복한 삶을 살고 싶어.|The doctor saved his life.;의사가 그의 목숨을 구했어.
+man|He is a kind man.;그는 친절한 남자야.|Who is that old man?;저 할아버지는 누구야?
+change|The weather changes quickly.;날씨가 빨리 바뀌어.|I changed my mind.;나 마음이 바뀌었어.
+place|Let's find a place to sit.;앉을 곳을 찾자.|Paris is a beautiful place.;파리는 아름다운 곳이야.
+long|How long is the river?;그 강은 얼마나 길어?|It was a long day.;긴 하루였어.
+between|Don't eat between meals.;식사 사이에 간식 먹지 마.|What's the difference between them?;그 둘의 차이가 뭐야?
+feel|How do you feel?;기분이 어때?|I feel sick.;몸이 안 좋아.
+too|It's too hot.;너무 더워.|Me too!;나도!
+still|Are you still at school?;아직 학교야?|It's still raining.;아직 비가 와.
+problem|Can you solve this problem?;이 문제 풀 수 있어?|What's the problem?;뭐가 문제야?
+write|Please write your answer.;답을 써 주세요.|She writes in her diary every day.;그녀는 매일 일기를 써.
+same|We go to the same school.;우리는 같은 학교에 다녀.|I want the same one.;나도 같은 걸로 할게.
+lot|A lot of people were there.;거기에 사람이 많았어.|Thanks a lot!;정말 고마워!
+great|That's great!;잘됐다!|We had a great time.;우리는 정말 즐거운 시간을 보냈어.
+try|I'll try again.;다시 해 볼게.|Try to be on time.;시간 맞춰 오도록 해.
+leave|What time do you leave home?;몇 시에 집에서 나가?|Please leave me alone.;나 좀 혼자 내버려 둬.
+number|Pick a number from one to ten.;1부터 10까지 숫자 하나 골라.|My lucky number is seven.;내 행운의 숫자는 7이야.
+both|I like both of them.;나는 둘 다 좋아.|Both my parents work.;우리 부모님은 두 분 다 일하셔.
+own|Each student has their own desk.;학생마다 자기 책상이 있어.|I want my own car.;내 차를 갖고 싶어.
+part|I like this part of the song.;이 노래에서 이 부분이 좋아.|Part of the cake is gone.;케이크 일부가 없어졌어.
+point|What's the point?;요점이 뭐야?|He pointed at the map.;그는 지도를 가리켰어.
+little|We have a little time.;시간이 조금 있어.|She has a little dog.;그녀는 작은 개를 키워.
+help|Help! I can't swim!;살려 줘! 수영 못 해!|Can I help you?;도와드릴까요?
+ask|May I ask your name?;이름을 여쭤봐도 될까요?|Ask your teacher.;선생님께 여쭤봐.
+meet|Let's meet at the park.;공원에서 만나자.|I met my friend at the mall.;쇼핑몰에서 친구를 만났어.
+start|When did you start learning English?;영어는 언제 배우기 시작했어?|Let's start!;시작하자!
+talk|Can we talk?;우리 이야기 좀 할 수 있어?|Don't talk in class.;수업 시간에 떠들지 마.
+something|Something is wrong.;뭔가 잘못됐어.|I have something for you.;너한테 줄 게 있어.
+put|Where did you put my keys?;내 열쇠 어디에 뒀어?|Put your hand up.;손 들어.
+another|Let's try another way.;다른 방법을 해 보자.|See you another time.;다음에 봐.
+become|He wants to become a scientist.;그는 과학자가 되고 싶어 해.|It became cold.;추워졌어.
+interest|He has no interest in sports.;그는 운동에 관심이 없어.|Science is my main interest.;과학이 내 주요 관심사야.
+country|Korea is a beautiful country.;한국은 아름다운 나라야.|I want to visit many countries.;나는 여러 나라에 가 보고 싶어.
+old|My grandpa is old but healthy.;우리 할아버지는 연세가 많지만 건강하셔.|I found my old photos.;옛날 사진을 찾았어.
+each|Each room has a window.;방마다 창문이 있어.|They cost 1,000 won each.;하나에 천 원이야.
+school|My school is near my house.;우리 학교는 집 근처에 있어.|There is no school today.;오늘은 학교 안 가.
+late|Don't be late for school.;학교에 늦지 마.|It's too late.;너무 늦었어.
+high|How high is that building?;저 건물은 얼마나 높아?|She got a high score.;그녀는 높은 점수를 받았어.
+different|Every person is different.;사람은 모두 달라.|This tastes different.;이건 맛이 달라.
+off|Get off the bus here.;여기서 버스에서 내려.|Take off your shoes.;신발 벗어.
+next|Who is next?;다음은 누구야?|The next bus comes at five.;다음 버스는 5시에 와.
+end|Wait until the end.;끝까지 기다려.|We met at the end of May.;우리는 5월 말에 만났어.
+live|Where do you live?;어디 살아?|Fish live in water.;물고기는 물에 살아.
+why|Why did you do that?;왜 그랬어?|Why not?;왜 안 돼?
+while|Don't use your phone while driving.;운전하는 동안 휴대폰을 쓰지 마.|She called while I was out.;내가 나가 있는 동안 그녀가 전화했어.
+world|He is the fastest man in the world.;그는 세상에서 가장 빠른 사람이야.|There are many languages in the world.;세계에는 많은 언어가 있어.
+week|I go swimming twice a week.;나는 일주일에 두 번 수영하러 가.|Last week was very busy.;지난주는 아주 바빴어.
+play|Children are playing in the park.;아이들이 공원에서 놀고 있어.|Do you play any sports?;무슨 운동 해?
+might|I might be late.;나 늦을지도 몰라.|You might like this book.;이 책 마음에 들지도 몰라.
+must|I must finish this today.;오늘 이걸 꼭 끝내야 해.|You must not touch it.;그거 만지면 안 돼.
+home|Let's stay home today.;오늘은 집에 있자.|What time did you get home?;몇 시에 집에 왔어?
+never|I will never forget you.;너를 절대 잊지 않을 거야.|I have never been to Japan.;나는 일본에 가 본 적이 없어.
+include|Does the price include tax?;가격에 세금이 포함돼 있어요?|The team includes three girls.;그 팀에는 여자아이 세 명이 있어.
+course|The course takes six weeks.;그 과정은 6주 걸려.|He finished the online course.;그는 온라인 강좌를 다 들었어.
+house|Come to my house after school.;방과 후에 우리 집에 와.|The house is next to a river.;그 집은 강 옆에 있어.
+report|Did you finish your book report?;독후감 다 썼어?|The news report was about the storm.;그 뉴스 보도는 폭풍에 관한 거였어.
+group|A group of birds flew by.;새 떼가 날아갔어.|Our group won first place.;우리 모둠이 1등을 했어.
+case|Take an umbrella just in case.;혹시 모르니까 우산 가져가.|In my case, I study at night.;나 같은 경우는 밤에 공부해.
+woman|That woman is a famous writer.;저 여자분은 유명한 작가야.|A young woman helped me.;젊은 여자분이 나를 도와줬어.
+around|She traveled around the world.;그녀는 세계 일주를 했어.|Turn around!;뒤돌아 봐!
+book|This book is very interesting.;이 책은 아주 재미있어.|Open your books, please.;책을 펴세요.
+family|My family is big.;우리 가족은 대가족이야.|We had a family trip.;우리는 가족 여행을 갔어.
+seem|He seems happy.;그는 행복해 보여.|It seems like a good idea.;좋은 생각 같아.
+let|Let's go!;가자!|My mom let me play games.;엄마가 게임하게 해 주셨어.
+again|Try again.;다시 해 봐.|See you again!;또 봐!
+kind|Thank you. You are very kind.;고마워요. 정말 친절하시네요.|Be kind to animals.;동물에게 다정하게 대해.
+keep|Keep quiet, please.;조용히 해 주세요.|Keep your room clean.;방을 깨끗하게 유지해.
+hear|I heard a strange sound.;이상한 소리를 들었어.|I can't hear you.;네 말이 안 들려.
+system|The computer system is down.;컴퓨터 시스템이 멈췄어.|Our body has many systems.;우리 몸에는 여러 기관계가 있어.
+every|Every child is special.;모든 아이는 특별해.|I see him every day.;나는 그를 매일 봐.
+question|Can I ask you a question?;질문 하나 해도 될까?|That's a good question.;좋은 질문이야.
+during|I slept during the movie.;영화 보는 동안 잤어.|We went to Jeju during the vacation.;우리는 방학 동안 제주에 갔어.
+always|I always eat breakfast.;나는 항상 아침을 먹어.|You are always late!;너는 맨날 늦어!
+big|They live in a big house.;그들은 큰 집에 살아.|It's a big problem.;그건 큰 문제야.
+set|Set the alarm for six.;알람을 6시에 맞춰.|She set the box on the floor.;그녀는 상자를 바닥에 내려놓았어.
+small|This shirt is too small.;이 셔츠는 너무 작아.|I live in a small town.;나는 작은 마을에 살아.
+study|She studies at the library.;그녀는 도서관에서 공부해.|I need to study for the test.;시험공부를 해야 해.
+follow|Follow the arrows.;화살표를 따라가.|The dog followed me home.;개가 집까지 나를 따라왔어.
+begin|The movie begins at seven.;영화는 7시에 시작해.|It began to rain.;비가 오기 시작했어.
+important|This is an important meeting.;이건 중요한 회의야.|Family is important to me.;가족은 나에게 중요해.
+since|We have been friends since childhood.;우리는 어릴 때부터 친구야.|It has rained since Monday.;월요일부터 비가 오고 있어.
+run|Don't run in the hallway.;복도에서 뛰지 마.|He ran to catch the bus.;그는 버스를 타려고 뛰었어.
+under|The ball rolled under the car.;공이 차 밑으로 굴러갔어.|Children under 7 are free.;7세 미만 어린이는 무료야.
+turn|Turn left at the bank.;은행에서 왼쪽으로 돌아.|Turn on the TV.;TV 켜.
+few|Few people know the truth.;진실을 아는 사람은 거의 없어.|Wait a few minutes.;몇 분만 기다려.
+bring|Can you bring me some water?;물 좀 가져다줄래?|Don't forget to bring your book.;책 가져오는 거 잊지 마.
+early|Let's leave early.;일찍 출발하자.|She is an early bird.;그녀는 아침형 인간이야.
+hand|Wash your hands.;손 씻어.|He held the baby in his hands.;그는 두 손으로 아기를 안았어.
+state|Texas is a big state.;텍사스는 큰 주야.|He was in a state of shock.;그는 충격에 빠진 상태였어.
+move|Don't move!;움직이지 마!|Can you move your chair?;의자 좀 옮겨 줄래?
+money|I don't have enough money.;돈이 부족해.|Time is money.;시간은 돈이야.
+fact|In fact, I don't like it.;사실 나는 그게 싫어.|Here are some fun facts about cats.;고양이에 관한 재미있는 사실이 몇 가지 있어.
+however|I like it. However, it's too expensive.;마음에 들어. 하지만 너무 비싸.|He tried hard. However, he failed.;그는 열심히 했어. 하지만 실패했어.
+area|This is a no-smoking area.;여기는 금연 구역이야.|They live in a rural area.;그들은 시골 지역에 살아.
+provide|The hotel provides breakfast.;그 호텔은 아침을 제공해.|Trees provide shade.;나무는 그늘을 만들어 줘.
+name|What's your name?;이름이 뭐야?|I forgot his name.;그의 이름을 잊어버렸어.
+read|Can you read this word?;이 단어 읽을 수 있어?|I read the news every morning.;나는 매일 아침 뉴스를 읽어.
+friend|She is a friend of mine.;그녀는 내 친구야.|I played with my friends.;나는 친구들과 놀았어.
+month|I visit my grandma once a month.;한 달에 한 번 할머니 댁에 가.|What month is it?;지금 몇 월이야?
+large|Elephants are large animals.;코끼리는 큰 동물이야.|A large number of people came.;많은 사람이 왔어.
+business|He went to China on business.;그는 출장으로 중국에 갔어.|It's none of your business.;네가 상관할 일 아니야.
+without|Don't leave without me.;나 빼고 가지 마.|I drink coffee without sugar.;나는 커피를 설탕 없이 마셔.
+information|Thank you for the information.;정보 고마워.|Where can I get information?;어디서 정보를 얻을 수 있어요?
+open|The door is open.;문이 열려 있어.|Open your mouth.;입 벌려.
+order|I ordered a pizza.;피자를 주문했어.|Line up in order of height.;키 순서대로 줄 서.
+government|The government made a new law.;정부가 새 법을 만들었어.|He works for the government.;그는 정부에서 일해.
+word|What does this word mean?;이 단어는 무슨 뜻이야?|I don't believe a word he says.;나는 그가 하는 말을 하나도 안 믿어.
+issue|This is an important issue.;이건 중요한 문제야.|We talked about the issue.;우리는 그 문제에 대해 이야기했어.
+market|There is a fish market near here.;이 근처에 수산 시장이 있어.|My grandma goes to the market every day.;우리 할머니는 매일 시장에 가셔.
+pay|Can I pay by card?;카드로 계산해도 돼요?|How much did you pay?;얼마 냈어?
+build|Birds build nests.;새는 둥지를 지어.|We built a sandcastle.;우리는 모래성을 쌓았어.
+hold|Can you hold this for me?;이것 좀 들어 줄래?|Hold on tight!;꽉 잡아!
+service|The food was good, but the service was slow.;음식은 좋았는데 서비스가 느렸어.|There is no phone service here.;여기는 휴대폰이 안 터져.
+against|Are you for or against the plan?;그 계획에 찬성해, 반대해?|He leaned against the wall.;그는 벽에 기댔어.
+believe|I can't believe it!;믿을 수가 없어!|Do you believe in ghosts?;귀신이 있다고 믿어?
+second|This is my second visit.;이번이 두 번째 방문이야.|My room is on the second floor.;내 방은 2층에 있어.
+though|It's cold. I like it, though.;추워. 그래도 나는 좋아.|Though he is rich, he isn't happy.;그는 부자지만 행복하지 않아.
+yes|Yes, please.;네, 주세요.|Say yes!;좋다고 말해!
+love|I love you.;사랑해.|She loves reading.;그녀는 책 읽기를 정말 좋아해.
+increase|The number of students increased.;학생 수가 늘었어.|There was an increase in sales.;판매량이 늘었어.
+job|My dad lost his job.;우리 아빠가 직장을 잃으셨어.|Good job!;잘했어!
+plan|Do you have any plans this weekend?;이번 주말에 계획 있어?|Everything went as planned.;모든 게 계획대로 됐어.
+result|The test results came out.;시험 결과가 나왔어.|As a result, he was late.;그 결과 그는 늦었어.
+away|The school is two kilometers away.;학교는 2킬로미터 떨어져 있어.|Put your toys away.;장난감 치워.
+example|For example, apples and bananas are fruit.;예를 들어 사과와 바나나는 과일이야.|Look at the example first.;먼저 보기를 봐.
+happen|The accident happened last night.;그 사고는 어젯밤에 일어났어.|What happened to your leg?;다리 왜 그래?
+offer|They offered me a job.;그들이 나에게 일자리를 제안했어.|Thank you for your offer.;제안해 줘서 고마워.
+young|She looks young.;그녀는 어려 보여.|When I was young, I was shy.;어릴 때 나는 수줍음이 많았어.
+close|The store closes at nine.;가게는 9시에 문을 닫아.|Close your eyes.;눈 감아.
+program|I wrote a computer program.;나는 컴퓨터 프로그램을 만들었어.|She joined a summer program.;그녀는 여름 프로그램에 참가했어.
+lead|You lead, and I'll follow.;네가 앞장서, 내가 따라갈게.|The teacher led us to the gym.;선생님이 우리를 체육관으로 데려가셨어.
+buy|I bought a gift for my friend.;친구 선물을 샀어.|Where did you buy that?;그거 어디서 샀어?
+understand|Do you understand?;이해했어?|I understand how you feel.;네 기분 이해해.
+thank|Thank you so much!;정말 고마워!|I want to thank my teacher.;선생님께 감사드리고 싶어.
+far|How far is it?;얼마나 멀어?|My school is not far.;우리 학교는 멀지 않아.
+today|What day is it today?;오늘 무슨 요일이야?|I'm so tired today.;나 오늘 너무 피곤해.
+hour|The movie is two hours long.;그 영화는 두 시간짜리야.|I'll be back in an hour.;한 시간 뒤에 돌아올게.
+student|There are 30 students in my class.;우리 반에는 학생이 30명 있어.|He is a high school student.;그는 고등학생이야.
+face|She has a round face.;그녀는 얼굴이 동그래.|Why the long face?;왜 시무룩해?
+hope|I hope it doesn't rain.;비가 안 오면 좋겠어.|Don't lose hope.;희망을 잃지 마.
+idea|That's a great idea!;그거 좋은 생각이다!|I have no idea.;전혀 모르겠어.
+cost|The tickets cost 10,000 won.;표는 만 원이야.|The cost of living is high.;생활비가 많이 들어.
+less|I spend less time on games now.;요즘 나는 게임하는 시간이 줄었어.|It costs less than 5,000 won.;5천 원도 안 해.
+room|Clean your room.;방 청소해.|This is the meeting room.;여기가 회의실이야.
+until|I'll wait until five.;5시까지 기다릴게.|Don't open it until your birthday.;생일 전까지 열지 마.
+reason|There is no reason to worry.;걱정할 이유가 없어.|What's the reason for being late?;늦은 이유가 뭐야?
+form|Ice is a form of water.;얼음은 물의 한 형태야.|Sign the form here.;여기 서류에 서명하세요.
+spend|How do you spend your free time?;여가 시간을 어떻게 보내?|I spent a week in Jeju.;나는 제주에서 일주일을 보냈어.
+head|He hit his head on the door.;그는 문에 머리를 부딪혔어.|Nod your head.;고개를 끄덕여.
+car|I want to buy a car.;차를 사고 싶어.|Get in the car.;차에 타.
+learn|I learned to swim last year.;나는 작년에 수영을 배웠어.|We learn something new every day.;우리는 매일 새로운 걸 배워.
+level|The water level is rising.;물 높이가 올라가고 있어.|This game has ten levels.;이 게임은 10단계가 있어.
+person|You are the first person here.;네가 여기 처음 온 사람이야.|He is a very funny person.;그는 아주 재미있는 사람이야.
+experience|Do you have any experience?;경험 있어요?|Traveling is a good experience.;여행은 좋은 경험이야.
+once|I play tennis once a week.;나는 일주일에 한 번 테니스를 쳐.|Once upon a time, there was a king.;옛날 옛적에 한 왕이 있었어.
+member|How many members are in the club?;동아리 회원이 몇 명이야?|She is a member of our family.;그녀는 우리 가족이야.
+enough|Is this enough?;이걸로 충분해?|I'm old enough to go alone.;나는 혼자 갈 만큼 컸어.
+bad|Smoking is bad for you.;담배는 몸에 나빠.|I'm bad at math.;나는 수학을 못해.
+city|I live in the city.;나는 도시에 살아.|Paris is a beautiful city.;파리는 아름다운 도시야.
+night|I can't sleep at night.;밤에 잠이 안 와.|We stayed there for two nights.;우리는 거기서 이틀 밤을 묵었어.
+able|Will you be able to come?;올 수 있겠어?|She is an able student.;그녀는 유능한 학생이야.
+support|Thank you for your support.;응원해 줘서 고마워.|Which team do you support?;너는 어느 팀을 응원해?
+whether|Ask him whether he likes it.;그가 그걸 좋아하는지 물어봐.|I'm not sure whether it's true.;그게 사실인지 잘 모르겠어.
+line|Draw a line under the word.;단어 밑에 줄을 그어.|There is a long line at the store.;가게에 줄이 길어.
+present|Thank you for the present.;선물 고마워.|Live in the present.;현재를 살아.
+side|There are trees on both sides of the road.;길 양쪽에 나무가 있어.|Lie on your side.;옆으로 누워.
+quite|It's quite cold today.;오늘 꽤 추워.|She is quite tall.;그녀는 키가 꽤 커.
+although|Although it was raining, we played soccer.;비가 왔지만 우리는 축구를 했어.|Although she is young, she is wise.;그녀는 어리지만 지혜로워.
+sure|I'm sure you can do it.;너는 분명히 할 수 있어.|Make sure you lock the door.;문 꼭 잠가.
+term|What does this term mean?;이 용어는 무슨 뜻이야?|The first term ends in July.;1학기는 7월에 끝나.
+least|He has the least money of us all.;그는 우리 중에서 돈이 제일 적어.|At least we tried.;적어도 우리는 해 봤어.
+age|At your age, I was very shy.;네 나이 때 나는 아주 수줍었어.|They are the same age.;그들은 동갑이야.
+low|The ceiling is very low.;천장이 아주 낮아.|Speak in a low voice.;작은 목소리로 말해.
+speak|Please speak slowly.;천천히 말씀해 주세요.|Can I speak to Mina?;미나랑 통화할 수 있어요?
+within|Please answer within a week.;일주일 안에 답해 주세요.|The store is within walking distance.;그 가게는 걸어갈 수 있는 거리에 있어.
+process|We learned about the process of making paper.;우리는 종이를 만드는 과정을 배웠어.|It's a long process.;그건 긴 과정이야.
+public|Don't shout in public.;사람들 앞에서 소리 지르지 마.|Take public transportation.;대중교통을 이용해.
+often|How often do you exercise?;얼마나 자주 운동해?|It often snows here.;여기는 눈이 자주 와.
+train|The train leaves at ten.;기차는 10시에 떠나.|I missed the train.;기차를 놓쳤어.
+possible|Come as soon as possible.;가능한 한 빨리 와.|Anything is possible.;무엇이든 가능해.
+actually|Actually, it was my fault.;사실 내 잘못이었어.|Did you actually see it?;진짜로 그걸 봤어?
+rather|It's rather cold today.;오늘 좀 추운 편이야.|I'd rather walk.;차라리 걸을래.
+view|The room has an ocean view.;그 방은 바다가 보여.|In my view, he is right.;내 생각에는 그가 옳아.
+together|We grew up together.;우리는 함께 자랐어.|Let's sing together.;같이 노래하자.
+consider|I'm considering a new job.;새 직장을 생각 중이야.|Consider other people's feelings.;다른 사람의 기분을 생각해.
+price|What's the price of this bag?;이 가방 가격이 얼마예요?|Prices are going up.;물가가 오르고 있어.
+parent|My parents are very kind.;우리 부모님은 아주 다정하셔.|Parents should listen to their children.;부모는 아이의 말을 들어 줘야 해.
+hard|He works hard every day.;그는 매일 열심히 일해.|It's hard to say goodbye.;작별 인사는 어려워.
+party|Are you coming to the party?;파티에 올 거야?|We threw a surprise party for him.;우리는 그를 위해 깜짝 파티를 열었어.
+local|Let's eat at a local restaurant.;동네 식당에서 먹자.|He reads the local news.;그는 지역 뉴스를 읽어.
+control|He lost control of the car.;그는 차를 제어하지 못했어.|You can't control the weather.;날씨는 마음대로 할 수 없어.
+already|The movie has already started.;영화가 벌써 시작했어.|Are you leaving already?;벌써 가?
+concern|My main concern is money.;내 가장 큰 걱정은 돈이야.|There is no cause for concern.;걱정할 이유가 없어.
+product|This shop sells farm products.;이 가게는 농산물을 팔아.|We need a better product.;우리는 더 나은 제품이 필요해.
+lose|Don't lose your ticket.;표 잃어버리지 마.|Our team lost the game.;우리 팀이 경기에서 졌어.
+story|This is a true story.;이건 실화야.|My grandpa tells funny stories.;우리 할아버지는 재미있는 이야기를 해 주셔.
+almost|It's almost time for lunch.;거의 점심시간이야.|I almost forgot!;하마터면 잊을 뻔했어!
+continue|Let's continue tomorrow.;내일 계속하자.|The rain continued all night.;비가 밤새 계속 내렸어.
+stand|Please stand up.;일어서 주세요.|We stood in line for an hour.;우리는 한 시간 동안 줄을 섰어.
+whole|The whole class laughed.;반 전체가 웃었어.|I spent the whole day at home.;하루 종일 집에 있었어.
+yet|Is dinner ready yet?;저녁 벌써 준비됐어?|He hasn't called yet.;그는 아직 전화를 안 했어.
+rate|The birth rate is going down.;출생률이 떨어지고 있어.|He talks at a fast rate.;그는 말이 빨라.
+care|She takes good care of her dog.;그녀는 개를 잘 돌봐.|I don't care.;난 상관없어.
+expect|I didn't expect to see you here.;여기서 너를 볼 줄은 몰랐어.|What do you expect from me?;나한테 뭘 기대해?
+effect|Music has a good effect on plants.;음악은 식물에 좋은 영향을 줘.|The movie has great special effects.;그 영화는 특수 효과가 대단해.
+sort|What sort of food do you like?;어떤 종류의 음식을 좋아해?|Sort the trash before you throw it away.;버리기 전에 쓰레기를 분리해.
+ever|Have you ever been to Busan?;부산에 가 본 적 있어?|It's the best pizza ever!;이건 역대 최고의 피자야!
+anything|I didn't eat anything.;아무것도 안 먹었어.|You can ask me anything.;뭐든지 물어봐도 돼.
+cause|Smoking causes cancer.;흡연은 암을 일으켜.|What is the cause of the problem?;그 문제의 원인이 뭐야?
+fall|Be careful not to fall.;넘어지지 않게 조심해.|The cup fell off the table.;컵이 탁자에서 떨어졌어.
+deal|Okay, deal!;좋아, 그렇게 하자!|I got a good deal on this phone.;이 휴대폰 싸게 잘 샀어.
+water|Can I have some water?;물 좀 주실래요?|The water is too cold.;물이 너무 차가워.
+send|I sent you an email.;너한테 이메일 보냈어.|Please send me a photo.;사진 한 장 보내 줘.
+allow|My parents don't allow me to stay out late.;부모님은 내가 늦게까지 밖에 있는 걸 허락하지 않으셔.|Dogs are not allowed here.;여기는 개 출입 금지야.
+soon|Get well soon.;빨리 나아.|Dinner will be ready soon.;저녁이 곧 준비될 거야.
+watch|Watch out!;조심해!|Let's watch a movie tonight.;오늘 밤에 영화 보자.
+base|The lamp has a heavy base.;그 램프는 받침이 무거워.|The soldiers went back to the base.;군인들이 기지로 돌아갔어.
+probably|It will probably snow tomorrow.;내일 아마 눈이 올 거야.|You're probably right.;아마 네 말이 맞을 거야.
+suggest|What do you suggest?;뭘 추천해?|He suggested going to the beach.;그가 바닷가에 가자고 했어.
+past|Forget the past.;지난 일은 잊어.|It's ten past five.;5시 10분이야.
+power|Knowledge is power.;아는 것이 힘이다.|The storm cut off the power.;폭풍 때문에 전기가 끊겼어.
+test|How was the test?;시험 어땠어?|I got 100 on the test.;시험에서 100점 받았어.
+visit|Come and visit us!;우리 집에 놀러 와!|We visited the museum.;우리는 박물관을 방문했어.
+center|There is a shopping center near here.;이 근처에 쇼핑센터가 있어.|Stand in the center.;가운데에 서.
+grow|Kids grow fast.;아이들은 빨리 자라.|We grow tomatoes in our garden.;우리는 정원에서 토마토를 길러.
+nothing|I have nothing to say.;할 말이 없어.|Nothing is impossible.;불가능한 것은 없어.
+return|When will you return?;언제 돌아와?|I returned the book to the library.;도서관에 책을 반납했어.
+mother|My mother is a good cook.;우리 엄마는 요리를 잘하셔.|Happy Mother's Day!;즐거운 어머니날 보내세요!
+walk|Let's walk to the park.;공원까지 걷자.|I walk to school every day.;나는 매일 걸어서 학교에 가.
+matter|It's a matter of time.;시간문제야.|What's the matter with you?;너 무슨 일 있어?
+mind|Do you mind if I open the window?;창문 열어도 될까요?|I changed my mind.;마음을 바꿨어.
+value|Don't judge a person's value by money.;돈으로 사람의 가치를 판단하지 마.|This card has no value.;이 카드는 쓸모가 없어.
+office|The office opens at nine.;사무실은 9시에 문을 열어.|Come to my office after class.;수업 끝나고 내 사무실로 와.
+record|He holds the school record.;그는 학교 기록을 갖고 있어.|Keep a record of your spending.;쓴 돈을 기록해 둬.
+stay|I stayed at a hotel.;나는 호텔에 묵었어.|Stay calm.;침착해.
+force|Don't use force.;힘을 쓰지 마.|They forced him to leave.;그들은 그를 억지로 떠나게 했어.
+stop|Stop talking.;그만 말해.|The rain stopped.;비가 그쳤어.
+several|I've seen that movie several times.;그 영화를 여러 번 봤어.|Several students were absent.;학생 몇 명이 결석했어.
+light|The light is too bright.;불빛이 너무 밝아.|The light turned green.;신호등이 초록불로 바뀌었어.
+develop|The country developed quickly.;그 나라는 빠르게 발전했어.|They developed a new game.;그들은 새 게임을 개발했어.
+remember|Do you remember me?;나 기억나?|Remember to call your mom.;엄마한테 전화하는 거 잊지 마.
+bit|It's a bit cold.;좀 추워.|Can you speak a bit louder?;조금만 더 크게 말해 줄래?
+share|We share a room.;우리는 방을 같이 써.|Share your ideas with the class.;반 친구들에게 생각을 나눠 봐.
+real|Is this real gold?;이거 진짜 금이야?|He is my real brother.;그는 내 친형이야.
+answer|Answer the question.;질문에 답해.|He didn't answer my call.;그는 내 전화를 안 받았어.
+sit|Please sit down.;앉으세요.|Can I sit here?;여기 앉아도 돼요?
+figure|Can you figure out the answer?;답을 알아낼 수 있어?|She is a famous figure in history.;그녀는 역사 속 유명한 인물이야.
+letter|I got a letter from my grandma.;할머니께 편지를 받았어.|There are 26 letters in English.;영어에는 글자가 26개 있어.
+decide|I can't decide what to eat.;뭘 먹을지 못 정하겠어.|We decided to go camping.;우리는 캠핑을 가기로 했어.
+language|English is a world language.;영어는 세계 언어야.|Body language is important.;몸짓 언어는 중요해.
+subject|What subject do you teach?;무슨 과목을 가르치세요?|Let's change the subject.;화제를 바꾸자.
+class|There are 25 students in our class.;우리 반에는 학생이 25명 있어.|Don't be late for class.;수업에 늦지 마.
+development|The development of the internet changed the world.;인터넷의 발달은 세상을 바꿨어.|Sleep is important for child development.;잠은 아이의 발달에 중요해.
+town|There is a new cafe in town.;동네에 새 카페가 생겼어.|My grandma lives in a quiet town.;우리 할머니는 조용한 마을에 사셔.
+half|I waited for half an hour.;30분 동안 기다렸어.|Half of the class is absent.;반의 절반이 결석했어.
+minute|The bus will come in five minutes.;버스가 5분 뒤에 올 거야.|Can I talk to you for a minute?;잠깐 이야기할 수 있어?
+food|What is your favorite food?;가장 좋아하는 음식이 뭐야?|Don't waste food.;음식 낭비하지 마.
+break|Who broke the window?;누가 창문을 깼어?|The lunch break is one hour.;점심시간은 한 시간이야.
+clear|The water is very clear.;물이 아주 맑아.|Your voice is clear.;네 목소리가 또렷해.
+future|I'm worried about my future.;내 미래가 걱정돼.|In the future, cars will fly.;미래에는 차가 날 거야.
+either|You can have either cake or ice cream.;케이크나 아이스크림 중 하나 먹어도 돼.|I can't swim. — I can't either.;나 수영 못 해. — 나도 못 해.
+ago|The movie started ten minutes ago.;영화는 10분 전에 시작했어.|Long ago, dinosaurs lived here.;오래전에 여기에 공룡이 살았어.
+per|The speed limit is 60 kilometers per hour.;제한 속도는 시속 60킬로미터야.|I drink two cups of milk per day.;나는 하루에 우유 두 잔을 마셔.
+remain|He remained silent.;그는 계속 아무 말도 안 했어.|Only a few people remained.;몇 사람만 남아 있었어.
+top|Write your name at the top.;맨 위에 이름을 써.|She is at the top of her class.;그녀는 반에서 1등이야.
+among|He was among the best students.;그는 최우수 학생 중 한 명이었어.|The house is among the trees.;그 집은 나무들 사이에 있어.
+win|Who won the race?;누가 경주에서 이겼어?|I hope we win.;우리가 이기면 좋겠어.
+color|Red is my favorite color.;빨간색이 내가 가장 좋아하는 색이야.|The leaves change color in fall.;가을에는 잎 색깔이 변해.
+involve|The game involves a lot of running.;그 경기는 많이 뛰어야 해.|Don't involve me in your fight.;너희 싸움에 나를 끌어들이지 마.
+reach|We reached the station at noon.;우리는 정오에 역에 도착했어.|Keep it out of children's reach.;아이들 손이 닿지 않는 곳에 둬.
+social|Humans are social animals.;인간은 사회적 동물이야.|We study social studies at school.;우리는 학교에서 사회 과목을 배워.
+period|The first period is math.;1교시는 수학이야.|It was a hard period in my life.;그때는 내 인생에서 힘든 시기였어.
+across|The bank is across the street.;은행은 길 건너편에 있어.|He swam across the river.;그는 헤엄쳐서 강을 건넜어.
+note|Take notes in class.;수업 시간에 필기해.|She wrote me a thank-you note.;그녀가 나에게 감사 쪽지를 써 줬어.
+history|We have a history test tomorrow.;내일 역사 시험이 있어.|This building has a long history.;이 건물은 역사가 길어.
+create|She created a beautiful painting.;그녀는 아름다운 그림을 만들어 냈어.|The new factory will create jobs.;새 공장은 일자리를 만들 거야.
+drive|Can you drive?;운전할 줄 알아?|We drove to the beach.;우리는 차를 타고 바닷가에 갔어.
+along|There are trees along the road.;길을 따라 나무가 있어.|Can I come along?;나도 따라가도 돼?
+type|What type of movies do you like?;어떤 종류의 영화를 좋아해?|He is not my type.;그는 내 스타일이 아니야.
+sound|I heard a loud sound.;큰 소리를 들었어.|Turn down the sound.;소리 좀 줄여.
+eye|Close your eyes.;눈을 감아.|She has a good eye for fashion.;그녀는 패션 감각이 좋아.
+music|What kind of music do you like?;어떤 음악을 좋아해?|Turn up the music!;음악 크게 틀어!
+game|Do you want to play a board game?;보드게임 할래?|We won the game.;우리가 경기에서 이겼어.
+political|He has strong political views.;그는 정치적 견해가 뚜렷해.|We don't talk about political things at dinner.;우리는 저녁 먹을 때 정치 얘기는 안 해.
+free|You are free to go.;이제 가도 돼.|I got a free ticket.;공짜 표를 받았어.
+receive|Did you receive my message?;내 메시지 받았어?|She received an award.;그녀는 상을 받았어.
+moment|Just a moment, please.;잠시만요.|I'll never forget this moment.;이 순간을 절대 잊지 못할 거야.
+sale|The store is having a big sale.;그 가게는 큰 세일을 하고 있어.|The sale ends on Sunday.;할인은 일요일에 끝나.
+policy|What is the store's return policy?;그 가게의 환불 정책이 뭐예요?|Honesty is the best policy.;정직이 최선의 방책이다.
+further|I can't walk any further.;더는 못 걷겠어.|For further information, call us.;더 많은 정보는 저희에게 전화 주세요.
+body|The human body is amazing.;인간의 몸은 놀라워.|My whole body hurts.;온몸이 아파.
+require|This job requires patience.;이 일은 인내심이 필요해.|Students are required to wear uniforms.;학생들은 교복을 입어야 해.
+wait|Wait for me!;나 기다려 줘!|I can't wait for the vacation.;방학이 너무 기다려져.
+general|In general, I like summer.;대체로 나는 여름이 좋아.|This book is for the general public.;이 책은 일반인을 위한 거야.
+appear|He suddenly appeared at the door.;그가 갑자기 문 앞에 나타났어.|Stars appear at night.;별은 밤에 나타나.
+toward|She walked toward the door.;그녀는 문 쪽으로 걸어갔어.|We are working toward our goal.;우리는 목표를 향해 노력하고 있어.
+team|I'm on the soccer team.;나는 축구부야.|Which team won?;어느 팀이 이겼어?
+easy|The test was easy.;시험이 쉬웠어.|Take it easy.;천천히 해.
+individual|Each individual is important.;한 사람 한 사람이 다 중요해.|We had individual lessons.;우리는 개인 수업을 받았어.
+full|The bus is full.;버스가 꽉 찼어.|The glass is full of water.;컵에 물이 가득 차 있어.
+black|She wore a black dress.;그녀는 검은 드레스를 입었어.|The sky turned black.;하늘이 새까매졌어.
+sense|He has a good sense of humor.;그는 유머 감각이 좋아.|It doesn't make sense.;그건 말이 안 돼.
+perhaps|Perhaps it will rain.;아마 비가 올 거야.|Perhaps you're right.;아마 네 말이 맞을 거야.
+add|Add two and three.;2와 3을 더해.|Can I add my name to the list?;명단에 제 이름도 넣어도 될까요?
+rule|What are the rules of the game?;그 게임 규칙이 뭐야?|Don't break the rules.;규칙을 어기지 마.
+pass|Can you pass me the salt?;소금 좀 건네줄래?|We passed a big park.;우리는 큰 공원을 지나갔어.
+produce|Bees produce honey.;벌은 꿀을 만들어.|Korea produces many cars.;한국은 자동차를 많이 생산해.
+sell|They sold their house.;그들은 집을 팔았어.|Do you sell stamps here?;여기서 우표 팔아요?
+short|The movie was short.;영화가 짧았어.|He is shorter than his sister.;그는 누나보다 키가 작아.
+agree|I don't agree.;나는 동의하지 않아.|We agreed to meet at six.;우리는 6시에 만나기로 했어.
+law|It is against the law.;그건 법에 어긋나.|She is studying law.;그녀는 법을 공부하고 있어.
+everything|Everything is ready.;모든 게 준비됐어.|Is everything okay?;별일 없지?
+research|I did some research on the internet.;인터넷으로 좀 조사했어.|He is doing research on cancer.;그는 암을 연구하고 있어.
+cover|Cover your mouth when you cough.;기침할 때 입을 가려.|Snow covered the ground.;눈이 땅을 덮었어.
+paper|Write it on a piece of paper.;종이에 써.|This bag is made of paper.;이 가방은 종이로 만들었어.
+position|Put the chairs back in position.;의자를 제자리에 갖다 놔.|He got a new position at work.;그는 회사에서 새 자리를 맡았어.
+near|My house is near the school.;우리 집은 학교 근처야.|Don't go near the fire.;불 가까이 가지 마.
+human|Humans can talk.;인간은 말을 할 수 있어.|To err is human.;실수는 누구나 해.
+computer|My computer is too slow.;내 컴퓨터는 너무 느려.|He is good with computers.;그는 컴퓨터를 잘 다뤄.
+situation|I'm in a difficult situation.;나는 곤란한 상황이야.|How is the situation now?;지금 상황은 어때?
+staff|The staff are very friendly.;직원들이 아주 친절해.|Ask a member of staff.;직원에게 물어보세요.
+activity|We do many activities at camp.;캠프에서 여러 활동을 해.|What after-school activities do you do?;무슨 방과 후 활동 해?
+film|It was a great film.;정말 좋은 영화였어.|Have you seen this film?;이 영화 봤어?
+morning|Good morning!;좋은 아침!|I jog in the morning.;나는 아침에 조깅해.
+war|The war ended in 1945.;그 전쟁은 1945년에 끝났어.|War is terrible.;전쟁은 끔찍해.
+account|I opened a bank account.;은행 계좌를 열었어.|Log in to your account.;계정에 로그인해.
+shop|There is a flower shop near here.;이 근처에 꽃집이 있어.|I went to the shop to buy bread.;빵 사러 가게에 갔어.
+major|This is a major problem.;이건 중대한 문제야.|What is your major?;전공이 뭐예요?
+someone|Someone took my umbrella.;누가 내 우산을 가져갔어.|I need someone to help me.;누가 나를 좀 도와줬으면 좋겠어.
+above|The bird is flying above the trees.;새가 나무 위로 날고 있어.|The temperature is above 30 degrees.;기온이 30도가 넘어.
+design|She studies fashion design.;그녀는 패션 디자인을 공부해.|I designed my own T-shirt.;내 티셔츠를 직접 디자인했어.
+event|The festival is a big event.;축제는 큰 행사야.|What events happened today?;오늘 무슨 일들이 있었어?
+special|You are special to me.;너는 나에게 특별해.|What's today's special?;오늘의 특별 요리는 뭐예요?
+sometimes|Sometimes I walk to school.;가끔 나는 학교에 걸어가.|It sometimes snows in April.;4월에 가끔 눈이 와.
+condition|The car is in good condition.;그 차는 상태가 좋아.|He is in no condition to drive.;그는 운전할 상태가 아니야.
+carry|Can you carry this box?;이 상자 들 수 있어?|She always carries a book.;그녀는 항상 책을 가지고 다녀.
+choose|You can choose any color.;아무 색이나 골라도 돼.|I chose the red one.;나는 빨간 걸 골랐어.
+father|My father is a firefighter.;우리 아버지는 소방관이셔.|He looks like his father.;그는 아버지를 닮았어.
+decision|It's your decision.;그건 네가 결정할 일이야.|We made a decision.;우리는 결정을 내렸어.
+table|Put the plates on the table.;접시를 식탁 위에 놔.|Can I reserve a table for four?;네 명 자리를 예약할 수 있어요?
+certain|Are you certain about that?;그거 확실해?|It's certain that he will win.;그가 이길 게 확실해.
+forward|Move forward slowly.;천천히 앞으로 가.|I look forward to seeing you.;너를 만나기를 고대하고 있어.
+main|What is the main dish?;주요리가 뭐예요?|The main entrance is over there.;정문은 저쪽에 있어.
+die|Plants die without water.;식물은 물 없이는 죽어.|He died at the age of 90.;그는 90세에 돌아가셨어.
+bear|The bear is sleeping in the cave.;곰이 동굴에서 자고 있어.|Polar bears live in the Arctic.;북극곰은 북극에 살아.
+cut|I cut my finger.;손가락을 베었어.|Can you cut the cake?;케이크 좀 잘라 줄래?
+describe|Can you describe the man?;그 남자 생김새를 말해 줄래요?|Words can't describe it.;말로 표현할 수가 없어.
+himself|He hurt himself.;그는 다쳤어.|He talks to himself.;그는 혼잣말을 해.
+available|Tickets are available online.;표는 인터넷으로 살 수 있어.|Is this room available tonight?;오늘 밤 이 방 비어 있어요?
+especially|It's especially cold today.;오늘은 특히 추워.|I like sports, especially soccer.;나는 운동을 좋아하는데, 특히 축구를 좋아해.
+strong|The wind is very strong.;바람이 아주 세.|She is a strong woman.;그녀는 강인한 여성이야.
+rise|Prices are rising.;물가가 오르고 있어.|The river rose after the rain.;비가 온 뒤 강물이 불었어.
+girl|The little girl is my niece.;그 꼬마 여자아이는 내 조카야.|There are ten girls in my class.;우리 반에는 여자아이가 열 명 있어.
+maybe|Maybe he is sick.;아마 그는 아픈가 봐.|Maybe we can meet tomorrow.;내일 만날 수 있을지도 몰라.
+community|We helped clean the community park.;우리는 동네 공원 청소를 도왔어.|He is well known in the community.;그는 지역 사회에서 잘 알려져 있어.
+else|Anything else?;더 필요한 거 있으세요?|Someone else took it.;다른 사람이 가져갔어.
+particular|Is there anything in particular you want?;특별히 원하는 거 있어?|I like this particular song.;나는 특히 이 노래가 좋아.
+role|What is your role in the team?;팀에서 네 역할이 뭐야?|He got the lead role in the play.;그는 연극에서 주연을 맡았어.
+join|I joined the soccer club.;나는 축구 동아리에 들어갔어.|Will you join us for dinner?;저녁 같이 먹을래?
+difficult|It's difficult to wake up early.;일찍 일어나기는 어려워.|This is a difficult question.;이건 어려운 질문이야.
+please|Please help me.;저 좀 도와주세요.|Can I have some water, please?;물 좀 주시겠어요?
+detail|Pay attention to details.;세세한 부분에 신경 써.|I can't remember the details.;자세한 건 기억이 안 나.
+difference|There is a big difference.;큰 차이가 있어.|It makes no difference to me.;나한테는 상관없어.
+action|We need to take action now.;지금 행동해야 해.|I like action movies.;나는 액션 영화를 좋아해.
+health|Smoking is bad for your health.;흡연은 건강에 나빠.|He is in good health.;그는 건강해.
+eat|What did you eat for lunch?;점심에 뭐 먹었어?|Don't eat too fast.;너무 빨리 먹지 마.
+step|Watch your step.;발밑을 조심해.|The first step is the hardest.;첫걸음이 가장 어려워.
+true|My dream came true!;내 꿈이 이루어졌어!|Is it true that you're moving?;너 이사 간다는 게 사실이야?
+phone|Can I use your phone?;네 휴대폰 써도 돼?|She is on the phone.;그녀는 통화 중이야.
+themselves|They enjoyed themselves at the party.;그들은 파티에서 즐거운 시간을 보냈어.|The kids made lunch by themselves.;아이들이 스스로 점심을 만들었어.
+draw|Can you draw a cat?;고양이 그릴 수 있어?|She drew a map for me.;그녀가 나에게 지도를 그려 줬어.
+white|She has white shoes.;그녀는 흰 신발이 있어.|The walls are white.;벽이 하얘.
+date|Write the date at the top.;맨 위에 날짜를 써.|Let's set a date for the party.;파티 날짜를 정하자.
+practice|Practice makes perfect.;연습하면 완벽해져.|We have soccer practice today.;오늘 축구 연습이 있어.
+model|She wants to be a fashion model.;그녀는 패션모델이 되고 싶어 해.|This is the newest model.;이게 최신 모델이야.
+raise|Raise your hand before you speak.;말하기 전에 손을 들어.|They raised the price.;그들은 가격을 올렸어.
+customer|The shop has many customers.;그 가게는 손님이 많아.|He is a regular customer.;그는 단골손님이야.
+front|There is a tree in front of my house.;우리 집 앞에 나무가 있어.|I sat in the front seat.;나는 앞자리에 앉았어.
+explain|Let me explain.;내가 설명할게.|The teacher explained the rule again.;선생님이 규칙을 다시 설명해 주셨어.
+door|Open the door, please.;문 좀 열어 줘.|Lock the door at night.;밤에는 문을 잠가.
+outside|It's cold outside.;밖이 추워.|Wait for me outside.;밖에서 기다려.
+behind|Who is behind you?;네 뒤에 누구야?|The sun went behind the clouds.;해가 구름 뒤로 숨었어.
+economic|The country is growing fast in economic terms.;그 나라는 경제적으로 빠르게 성장하고 있어.|Economic news is often hard to understand.;경제 뉴스는 이해하기 어려울 때가 많아.
+site|This site has useful information.;이 사이트에는 유용한 정보가 있어.|It is a famous historic site.;거기는 유명한 유적지야.
+approach|Winter is approaching.;겨울이 다가오고 있어.|The train is approaching the station.;기차가 역에 다가오고 있어.
+teacher|She is an English teacher.;그녀는 영어 선생님이야.|Ask your teacher for help.;선생님께 도와 달라고 해.
+land|The land here is good for farming.;여기 땅은 농사짓기에 좋아.|We will land in ten minutes.;10분 뒤에 착륙합니다.
+charge|There is no charge for kids.;아이들은 요금이 없어.|My phone is charging.;내 휴대폰 충전 중이야.
+finally|I finally found my keys.;드디어 열쇠를 찾았어.|Finally, add some salt.;마지막으로 소금을 조금 넣어.
+sign|Sign your name here.;여기에 서명하세요.|The sign says "Exit.";표지판에 '출구'라고 쓰여 있어.
+travel|I like to travel by train.;나는 기차로 여행하는 걸 좋아해.|She traveled to many countries.;그녀는 여러 나라를 여행했어.
+happy|Happy birthday!;생일 축하해!|I'm happy to see you.;만나서 기뻐.
+road|This road goes to the airport.;이 길은 공항으로 가.|Don't play on the road.;도로에서 놀지 마.
+culture|Every country has its own culture.;나라마다 고유한 문화가 있어.|K-pop is part of Korean culture.;케이팝은 한국 문화의 일부야.
+foot|I went there on foot.;나는 거기에 걸어서 갔어.|My feet are cold.;발이 시려.
+animal|What's your favorite animal?;가장 좋아하는 동물이 뭐야?|Don't feed the animals.;동물에게 먹이를 주지 마세요.
+arrive|What time does the train arrive?;기차는 몇 시에 도착해?|He arrived late.;그는 늦게 도착했어.
+street|I live on this street.;나는 이 거리에 살아.|Look both ways before you cross the street.;길을 건너기 전에 양쪽을 봐.
+sport|Soccer is a popular sport.;축구는 인기 있는 운동이야.|I play sports after school.;나는 방과 후에 운동을 해.
+prepare|I'm preparing for the exam.;시험 준비를 하고 있어.|She prepared a speech.;그녀는 연설을 준비했어.
+finish|Did you finish your homework?;숙제 다 했어?|The game finished at nine.;경기는 9시에 끝났어.
+arm|I broke my arm.;팔이 부러졌어.|She held the baby in her arms.;그녀는 아기를 품에 안았어.
+heart|She has a kind heart.;그녀는 마음씨가 착해.|I love you with all my heart.;진심으로 사랑해.
+forget|I forgot your birthday.;네 생일을 깜빡했어.|I will never forget this day.;이날을 절대 잊지 못할 거야.
+worry|I worry about my grandma.;할머니가 걱정돼.|Don't worry about me.;내 걱정은 하지 마.
+key|Where are my car keys?;내 차 열쇠 어디 있어?|This key opens the front door.;이 열쇠로 앞문을 열어.
+plant|I have many plants in my room.;내 방에는 식물이 많아.|This plant needs a lot of sun.;이 식물은 햇빛이 많이 필요해.
+evening|Good evening!;안녕하세요! (저녁 인사)|What do you do in the evening?;저녁에 뭐 해?
+bed|It's time for bed.;잘 시간이야.|I went to bed early.;일찍 잤어.
+yesterday|Where were you yesterday?;어제 어디 있었어?|It was cold yesterday.;어제 추웠어.
+station|I'll meet you at the station.;역에서 만나.|The fire station is near my school.;소방서는 우리 학교 근처에 있어.
+environment|Plastic is bad for the environment.;플라스틱은 환경에 나빠.|We need to protect the environment.;우리는 환경을 보호해야 해.
+player|He is the best player on the team.;그는 팀에서 최고의 선수야.|Each team has eleven players.;각 팀은 선수가 열한 명이야.
+tomorrow|What are you doing tomorrow?;내일 뭐 해?|Tomorrow is Saturday.;내일은 토요일이야.
+window|Who broke the window?;누가 창문을 깼어?|Look out the window.;창밖을 봐.
+holiday|Christmas is my favorite holiday.;크리스마스는 내가 가장 좋아하는 휴일이야.|We went to Jeju for the holiday.;우리는 휴가로 제주에 갔어.
+season|Which season do you like best?;어느 계절이 제일 좋아?|There are four seasons in Korea.;한국에는 사계절이 있어.
+movie|What movie did you see?;무슨 영화 봤어?|The movie was boring.;그 영화는 지루했어.
+doctor|You should see a doctor.;병원에 가 봐.|My dream is to be a doctor.;내 꿈은 의사가 되는 거야.
+hospital|My grandpa is in the hospital.;우리 할아버지는 입원해 계셔.|The hospital is open 24 hours.;그 병원은 24시간 열어.
+popular|This song is very popular.;이 노래는 아주 인기 있어.|Pizza is popular with kids.;피자는 아이들에게 인기가 많아.
+bus|I missed the bus.;버스를 놓쳤어.|Where is the bus stop?;버스 정류장이 어디예요?
+village|The village is near the sea.;그 마을은 바다 근처에 있어.|Everyone in the village knows him.;마을 사람들은 모두 그를 알아.
+brother|I have two brothers.;나는 남자 형제가 두 명 있어.|My little brother is five.;내 남동생은 다섯 살이야.
+energy|I have no energy today.;오늘 기운이 하나도 없어.|Solar energy is clean.;태양 에너지는 깨끗해.
+box|What's in the box?;상자 안에 뭐가 있어?|I keep my toys in a box.;나는 장난감을 상자에 보관해.
+cold|It's cold outside.;밖이 추워.|I want a cold drink.;차가운 음료 마시고 싶어.
+baby|She had a baby girl.;그녀는 여자아기를 낳았어.|Don't cry like a baby.;아기처럼 울지 마.
+sing|She sings in a choir.;그녀는 합창단에서 노래해.|Let's sing together.;같이 노래하자.
+adult|Adults need eight hours of sleep.;어른은 여덟 시간 자야 해.|This movie is for adults only.;이 영화는 성인 전용이야.
+dog|I walk my dog every day.;나는 매일 개를 산책시켜.|The dog is barking.;개가 짖고 있어.
+protect|Wear a helmet to protect your head.;머리를 보호하려면 헬멧을 써.|The mother bird protects her babies.;어미 새는 새끼들을 지켜.
+science|I have science class today.;오늘 과학 수업이 있어.|She is good at science.;그녀는 과학을 잘해.
+hair|I cut my hair.;머리를 잘랐어.|He has curly hair.;그는 곱슬머리야.
+exercise|Exercise is good for your health.;운동은 건강에 좋아.|You should exercise more.;너는 운동을 더 해야 해.
+restaurant|This restaurant is famous for noodles.;이 식당은 국수로 유명해.|We had dinner at a restaurant.;우리는 식당에서 저녁을 먹었어.
+clock|The clock on the wall is fast.;벽시계가 빨라.|Look at the clock.;시계를 봐.
+weekend|Have a nice weekend!;좋은 주말 보내!|I sleep late on weekends.;나는 주말에 늦잠을 자.
+song|This is my favorite song.;이게 내가 가장 좋아하는 노래야.|She wrote a song for her mom.;그녀는 엄마를 위해 노래를 만들었어.
+afternoon|Good afternoon!;안녕하세요! (오후 인사)|I take a nap in the afternoon.;나는 오후에 낮잠을 자.
+dance|Let's dance!;춤추자!|She dances very well.;그녀는 춤을 아주 잘 춰.
+sister|My sister is older than me.;우리 언니는 나보다 나이가 많아.|Do you have any sisters?;여자 형제 있어?
+dream|Follow your dream.;꿈을 따라가.|I had a strange dream.;이상한 꿈을 꿨어.
+garden|My grandma grows flowers in her garden.;우리 할머니는 정원에서 꽃을 키우셔.|Let's have lunch in the garden.;정원에서 점심 먹자.
+famous|This city is famous for its food.;이 도시는 음식으로 유명해.|He wants to be famous.;그는 유명해지고 싶어 해.
+writer|She is a children's book writer.;그녀는 동화 작가야.|Who is your favorite writer?;가장 좋아하는 작가가 누구야?
+invite|Thank you for inviting me.;초대해 줘서 고마워.|Who did you invite to the party?;파티에 누구를 초대했어?
+chair|This chair is comfortable.;이 의자는 편해.|Bring me a chair.;의자 하나 가져다줘.
+weather|The weather is nice today.;오늘 날씨가 좋아.|What will the weather be like tomorrow?;내일 날씨 어때?
+straight|Stand up straight.;똑바로 서.|She has straight hair.;그녀는 생머리야.
+ship|The ship sailed across the sea.;배가 바다를 건너갔어.|We went to the island by ship.;우리는 배를 타고 섬에 갔어.
+leg|I hurt my leg.;다리를 다쳤어.|Spiders have eight legs.;거미는 다리가 여덟 개야.
+dinner|What's for dinner?;저녁 메뉴가 뭐야?|Let's have dinner together.;저녁 같이 먹자.
+horse|The horse is running fast.;말이 빨리 달리고 있어.|I rode a horse in Jeju.;제주에서 말을 탔어.
+library|The library closes at six.;도서관은 6시에 문을 닫아.|I borrowed a book from the library.;도서관에서 책을 빌렸어.
+river|We swam in the river.;우리는 강에서 수영했어.|The Han River runs through Seoul.;한강은 서울을 가로질러 흘러.
+artist|The artist painted my picture.;그 화가가 내 그림을 그려 줬어.|He wants to be an artist.;그는 예술가가 되고 싶어 해.
+corner|Turn right at the corner.;모퉁이에서 오른쪽으로 돌아.|There is a store around the corner.;모퉁이를 돌면 가게가 있어.
+cook|Can you cook?;요리할 줄 알아?|I cooked dinner for my family.;가족을 위해 저녁을 만들었어.
+map|Can you show me on the map?;지도에서 보여 줄래요?|I got lost without a map.;지도 없이 길을 잃었어.
+island|We stayed on a small island.;우리는 작은 섬에 머물렀어.|There are many islands in Korea.;한국에는 섬이 많아.
+left|I write with my left hand.;나는 왼손으로 글씨를 써.|The bank is on your left.;은행은 왼쪽에 있어.
+solve|Can you solve this math problem?;이 수학 문제 풀 수 있어?|We solved the problem together.;우리는 함께 문제를 해결했어.
+neighbor|My neighbor is very friendly.;우리 이웃은 아주 친절해.|We are neighbors.;우리는 이웃이야.
+traffic|I was late because of traffic.;차가 막혀서 늦었어.|Traffic is heavy in the morning.;아침에는 차가 많이 막혀.
+funny|He told a funny story.;그가 웃긴 이야기를 해 줬어.|That's not funny.;그거 하나도 안 웃겨.
+mountain|The mountain is covered with snow.;산이 눈으로 덮여 있어.|We hiked up the mountain.;우리는 산에 올랐어.
+ticket|How much is a ticket?;표 한 장에 얼마예요?|I lost my train ticket.;기차표를 잃어버렸어.
+bag|Can I put my bag here?;여기에 가방 둬도 돼요?|She bought a new bag.;그녀는 새 가방을 샀어.
+bird|Birds fly south in winter.;새들은 겨울에 남쪽으로 날아가.|The bird built a nest.;새가 둥지를 지었어.
+novel|This novel is very long.;이 소설은 아주 길어.|She wrote her first novel.;그녀는 첫 소설을 썼어.
+earth|We live on the Earth.;우리는 지구에 살아.|The Earth goes around the sun.;지구는 태양 주위를 돌아.
+kitchen|The kitchen smells good.;부엌에서 좋은 냄새가 나.|We eat in the kitchen.;우리는 부엌에서 밥을 먹어.
+engineer|He is a computer engineer.;그는 컴퓨터 엔지니어야.|Engineers built this bridge.;기술자들이 이 다리를 지었어.
+nurse|The nurse gave me a shot.;간호사가 나에게 주사를 놔 줬어.|She works as a nurse.;그녀는 간호사로 일해.
+lunch|Let's have lunch.;점심 먹자.|I brought my lunch.;도시락 싸 왔어.
+afraid|Don't be afraid.;무서워하지 마.|I'm afraid of the dark.;나는 어둠이 무서워.
+healthy|Vegetables are healthy.;채소는 몸에 좋아.|My grandma is very healthy.;우리 할머니는 아주 건강하셔.
+egg|How do you like your eggs?;달걀은 어떻게 해 드릴까요?|The bird laid three eggs.;새가 알을 세 개 낳았어.
+concert|We went to a concert last night.;우리는 어젯밤에 콘서트에 갔어.|The concert was amazing.;콘서트가 굉장했어.
+swim|Let's swim in the sea.;바다에서 수영하자.|Fish swim in the water.;물고기는 물속에서 헤엄쳐.
+museum|The museum is closed on Mondays.;그 박물관은 월요일에 문을 닫아.|We saw dinosaur bones at the museum.;우리는 박물관에서 공룡 뼈를 봤어.
+scientist|The scientist found a new star.;그 과학자는 새로운 별을 발견했어.|Scientists study nature.;과학자들은 자연을 연구해.
+mouth|Don't talk with your mouth full.;입에 음식을 넣고 말하지 마.|Close your mouth when you chew.;씹을 때는 입을 다물어.
+cup|I drink a cup of coffee every morning.;나는 매일 아침 커피 한 잔을 마셔.|Wash your cup.;컵 씻어.
+forest|We took a walk in the forest.;우리는 숲에서 산책했어.|Many animals live in the forest.;숲에는 많은 동물이 살아.
+bridge|The bridge is very long.;그 다리는 아주 길어.|We walked across the bridge.;우리는 다리를 걸어서 건넜어.
+grade|I got a good grade in English.;영어에서 좋은 점수를 받았어.|What grade are you in?;몇 학년이야?
+farmer|My grandpa is a farmer.;우리 할아버지는 농부셔.|Farmers work hard.;농부들은 열심히 일해.
+fruit|Eat more fruit.;과일을 더 먹어.|What fruit do you like?;어떤 과일 좋아해?
+ear|I have an earache.;귀가 아파.|He whispered in my ear.;그가 내 귀에 속삭였어.
+cat|My cat likes to sleep.;우리 고양이는 자는 걸 좋아해.|The cat caught a mouse.;고양이가 쥐를 잡았어.
+sad|The movie was very sad.;그 영화는 아주 슬펐어.|Don't be sad.;슬퍼하지 마.
+sick|My brother is sick in bed.;내 동생은 아파서 누워 있어.|I feel sick.;속이 안 좋아.
+medicine|Did you take your medicine?;약 먹었어?|This medicine tastes bitter.;이 약은 맛이 써.
+sweet|I love sweet things.;나는 단것을 좋아해.|These grapes are sweet.;이 포도는 달아.
+milk|I drink milk every morning.;나는 매일 아침 우유를 마셔.|We are out of milk.;우유가 다 떨어졌어.
+pilot|The pilot landed the plane safely.;조종사가 비행기를 안전하게 착륙시켰어.|I want to be a pilot.;나는 비행기 조종사가 되고 싶어.
+angry|Why are you angry?;왜 화났어?|He got angry at me.;그가 나한테 화냈어.
+breakfast|What did you have for breakfast?;아침으로 뭐 먹었어?|Breakfast is ready.;아침 준비됐어.
+meat|I don't eat much meat.;나는 고기를 많이 안 먹어.|This meat is very soft.;이 고기 아주 부드러워.
+borrow|I borrowed a book from my friend.;친구에게 책을 빌렸어.|Can I borrow your umbrella?;우산 좀 빌려도 될까?
+proud|My parents are proud of me.;부모님은 나를 자랑스러워하셔.|I'm proud of our team.;나는 우리 팀이 자랑스러워.
+reporter|The reporter wrote about the fire.;그 기자는 화재에 대해 기사를 썼어.|She works as a TV reporter.;그녀는 TV 기자로 일해.
+bike|Can you ride a bike?;자전거 탈 줄 알아?|My bike is broken.;내 자전거가 고장 났어.
+smart|She is a smart student.;그녀는 똑똑한 학생이야.|That was a smart idea.;그거 똑똑한 생각이었어.
+tooth|I have a toothache.;이가 아파.|The baby has two teeth.;그 아기는 이가 두 개 났어.
+honest|Be honest with me.;나한테 솔직하게 말해.|She is an honest person.;그녀는 정직한 사람이야.
+uniform|Soldiers wear uniforms.;군인들은 제복을 입어.|I don't like our school uniform.;나는 우리 교복이 마음에 안 들어.
+nervous|I get nervous before a speech.;발표 전에는 긴장돼.|Don't be nervous.;긴장하지 마.
+nose|Blow your nose.;코 풀어.|Dogs have a good nose.;개는 냄새를 잘 맡아.
+designer|He is a game designer.;그는 게임 디자이너야.|The designer made a beautiful dress.;그 디자이너는 아름다운 드레스를 만들었어.
+singer|She is a great singer.;그녀는 훌륭한 가수야.|The singer sang my favorite song.;그 가수가 내가 가장 좋아하는 노래를 불렀어.
+mirror|She looked at herself in the mirror.;그녀는 거울에 비친 자기 모습을 봤어.|There is a mirror in the bathroom.;화장실에 거울이 있어.
+festival|The music festival is next week.;음악 축제는 다음 주야.|Many people came to the festival.;많은 사람이 축제에 왔어.
+vegetable|Carrots are my favorite vegetable.;당근은 내가 가장 좋아하는 채소야.|We grow vegetables in our garden.;우리는 정원에서 채소를 길러.
+sugar|Do you take sugar in your coffee?;커피에 설탕 넣어?|Too much sugar is bad for your teeth.;설탕을 너무 많이 먹으면 이에 나빠.
+bread|I eat bread for breakfast.;나는 아침으로 빵을 먹어.|This bread is fresh.;이 빵은 갓 구웠어.
+lend|I lent him my bike.;나는 그에게 자전거를 빌려줬어.|Could you lend me some money?;돈 좀 빌려줄 수 있어?
+chicken|We had fried chicken for dinner.;우리는 저녁으로 치킨을 먹었어.|There are chickens on the farm.;농장에 닭이 있어.
+cousin|My cousin lives in Busan.;내 사촌은 부산에 살아.|I played with my cousins.;사촌들과 놀았어.
+salt|Pass me the salt, please.;소금 좀 건네줘.|Don't put too much salt in it.;소금을 너무 많이 넣지 마.
+pig|Pigs are smart animals.;돼지는 똑똑한 동물이야.|The pig is rolling in the mud.;돼지가 진흙에서 뒹굴고 있어.
+cow|The cow is eating grass.;소가 풀을 먹고 있어.|There are ten cows on the farm.;농장에 소가 열 마리 있어.
+guitar|Can you play the guitar?;기타 칠 줄 알아?|He bought a new guitar.;그는 새 기타를 샀어.
+piano|She plays the piano very well.;그녀는 피아노를 아주 잘 쳐.|I take piano lessons.;나는 피아노 수업을 받아.
+ski|Can you ski?;스키 탈 줄 알아?|We went skiing last winter.;우리는 지난겨울에 스키 타러 갔어.
+menu|What's on the menu today?;오늘 메뉴가 뭐야?|The menu is in English.;메뉴가 영어로 되어 있어.
+grandmother|My grandmother is 80 years old.;우리 할머니는 여든 살이셔.|I visit my grandmother every Sunday.;나는 일요일마다 할머니 댁에 가.
+ocean|The Pacific Ocean is very big.;태평양은 아주 넓어.|We swam in the ocean.;우리는 바다에서 수영했어.
+uncle|My uncle is a police officer.;우리 삼촌은 경찰관이야.|I stayed at my uncle's house.;나는 삼촌 댁에 머물렀어.
+rice|Koreans eat rice every day.;한국인은 매일 밥을 먹어.|Do you want more rice?;밥 더 먹을래?
+sheep|The sheep are eating grass.;양들이 풀을 먹고 있어.|I can't sleep. I'm counting sheep.;잠이 안 와. 양을 세고 있어.
+aunt|My aunt lives in Canada.;우리 이모는 캐나다에 살아.|My aunt gave me a present.;고모가 나에게 선물을 주셨어.
+lazy|He is too lazy to clean his room.;그는 너무 게을러서 방을 안 치워.|It was a lazy Sunday.;느긋한 일요일이었어.
+homework|I have a lot of homework.;숙제가 많아.|Did you do your homework?;숙제 했어?
+classroom|Don't run in the classroom.;교실에서 뛰지 마.|Our classroom is on the third floor.;우리 교실은 3층에 있어.
+notebook|I lost my notebook.;공책을 잃어버렸어.|Write the new words in your notebook.;새 단어를 공책에 써.
+math|I have a math test tomorrow.;내일 수학 시험이 있어.|She is good at math.;그녀는 수학을 잘해.
+brave|Be brave!;용기를 내!|The brave boy saved the dog.;그 용감한 소년이 개를 구했어.
+shy|Don't be shy.;부끄러워하지 마.|He was too shy to talk.;그는 너무 부끄러워서 말을 못 했어.
+excited|I'm so excited!;너무 신나!|The kids are excited about Christmas.;아이들은 크리스마스 때문에 들떠 있어.
+bored|I'm bored. Let's go out.;심심해. 나가자.|The students looked bored.;학생들이 지루해 보였어.
+tired|You look tired.;너 피곤해 보여.|I'm too tired to walk.;너무 피곤해서 못 걷겠어.
+hungry|Are you hungry?;배고파?|I'm not hungry yet.;아직 배 안 고파.
+surprised|I was surprised to see him.;그를 보고 깜짝 놀랐어.|She looked surprised.;그녀는 놀란 것 같았어.
+worried|I'm worried about you.;네가 걱정돼.|Don't look so worried.;그렇게 걱정스러운 얼굴 하지 마.
+lonely|He lives alone, but he isn't lonely.;그는 혼자 살지만 외롭지 않아.|I felt lonely at the new school.;새 학교에서 외로웠어.
+juice|I drink apple juice every morning.;나는 매일 아침 사과 주스를 마셔.|Do you want some juice?;주스 좀 마실래?
+delicious|The cake looks delicious.;케이크가 맛있어 보여.|Thank you for the delicious meal.;맛있는 식사 고마워요.
+spicy|I can't eat spicy food.;나는 매운 음식을 못 먹어.|This soup is too spicy.;이 국은 너무 매워.
+bathroom|May I use the bathroom?;화장실 써도 될까요?|He is in the bathroom.;그는 화장실에 있어.
+sofa|Dad is sleeping on the sofa.;아빠가 소파에서 주무시고 계셔.|We bought a new sofa.;우리는 새 소파를 샀어.
+umbrella|I forgot my umbrella.;우산을 깜빡했어.|Can we share your umbrella?;우산 같이 써도 될까?
+fever|I have a high fever.;열이 많이 나.|Her fever went down.;그녀의 열이 내렸어.
+birthday|When is your birthday?;생일이 언제야?|We had a birthday party.;우리는 생일 파티를 했어.
+hobby|Do you have any hobbies?;취미 있어?|Drawing is my hobby.;그림 그리기가 내 취미야.
+camping|I love camping in the mountains.;나는 산에서 캠핑하는 걸 좋아해.|Let's go camping this weekend.;이번 주말에 캠핑 가자.
+subway|The subway is fast.;지하철은 빨라.|I take the subway to work.;나는 지하철로 출근해.
+airplane|I saw an airplane in the sky.;하늘에서 비행기를 봤어.|It's my first time on an airplane.;비행기는 처음 타 봐.
+airport|How do I get to the airport?;공항에 어떻게 가요?|We waited at the airport for two hours.;우리는 공항에서 두 시간 기다렸어.
+rabbit|The rabbit is eating a carrot.;토끼가 당근을 먹고 있어.|I have a white rabbit.;나는 흰 토끼를 키워.
+lion|The lion is sleeping.;사자가 자고 있어.|Lions live in groups.;사자는 무리 지어 살아.
+tiger|The tiger has stripes.;호랑이는 줄무늬가 있어.|Tigers are big cats.;호랑이는 큰 고양잇과 동물이야.
+elephant|The elephant is very big.;코끼리는 아주 커.|Elephants never forget.;코끼리는 절대 잊지 않아.
+monkey|The monkey climbed the tree.;원숭이가 나무에 올라갔어.|Monkeys are very smart.;원숭이는 아주 똑똑해.
+snake|The snake is long.;그 뱀은 길어.|Snakes don't have legs.;뱀은 다리가 없어.
+whale|The blue whale is the biggest animal.;대왕고래는 가장 큰 동물이야.|We saw a whale from the boat.;우리는 배에서 고래를 봤어.
+dolphin|Dolphins live in groups.;돌고래는 무리 지어 살아.|The dolphin jumped out of the water.;돌고래가 물 밖으로 뛰어올랐어.
+insect|Bees are insects.;벌은 곤충이야.|Insects have six legs.;곤충은 다리가 여섯 개야.
+zoo|Let's go to the zoo.;동물원에 가자.|The zoo has two pandas.;그 동물원에는 판다가 두 마리 있어.
+chef|The chef cooked a special dinner.;요리사가 특별한 저녁을 만들었어.|I want to be a chef.;나는 요리사가 되고 싶어.
+police officer|The police officer helped the lost child.;경찰관이 길 잃은 아이를 도와줬어.|My aunt is a police officer.;우리 이모는 경찰관이야.
+firefighter|The firefighter saved the cat.;소방관이 고양이를 구했어.|He wants to be a firefighter.;그는 소방관이 되고 싶어 해.
+vet|I took my cat to the vet.;고양이를 데리고 동물 병원에 갔어.|The vet is very kind.;그 수의사는 아주 친절해.
