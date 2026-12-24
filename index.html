@@ -47,7 +47,7 @@ mark{background:var(--yel);color:var(--onacc);padding:0 4px;border-radius:var(--
 #foot{flex:none}
 #foot:empty{display:none}
 .foot{background:var(--bg);border-top:1px solid var(--line);padding:12px 0 calc(12px + env(safe-area-inset-bottom))}
-.tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 .tabs button{background:none;border-radius:0;display:grid;justify-items:center;gap:2px;font-size:var(--f1);color:var(--soft);padding:8px 2px;min-height:58px}
 .tabs button svg{width:26px;height:26px}
 .tabs button.on{color:var(--acc);font-weight:700}
@@ -171,6 +171,10 @@ td:first-child{font-weight:700}
 .inp{width:100%;font:700 var(--f4) "Inclusive Sans","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;padding:16px;border-radius:var(--r3);border:2px solid var(--line);background:var(--bg);color:var(--ink)}
 .hint{background:none;color:var(--acc);font-weight:700;padding:8px 0}
 .spk{display:flex;gap:12px;justify-content:center;margin:8px 0 16px}
+.mic{display:flex;align-items:center;justify-content:center;gap:8px}.mic svg{width:22px;height:22px}.mic.on{outline:3px solid var(--acc);outline-offset:2px}
+.hok{color:var(--ok);font-weight:700}.hno{color:var(--bad);text-decoration:underline}
+.heard{background:var(--card);border:2px solid var(--line);border-radius:var(--r3);padding:12px 16px;display:grid;gap:4px;margin:8px 0}.heard.good{border-color:var(--ok);background:var(--okbg)}.heard small,.heard span{color:var(--soft);font-size:var(--f1)}
+.chat{display:grid;gap:10px}.tb.bot{max-width:92%}.tb.me{justify-self:end;max-width:88%}.tb.me .ex{border-color:var(--blue)}
 .spk button{background:var(--blue);color:#fff;display:flex;align-items:center;gap:8px;font-weight:700}
 .spk button.slow{background:var(--card);color:var(--acc);border:1px solid var(--line)}
 .spk svg{width:26px;height:26px}
@@ -433,7 +437,7 @@ const nextStage=()=>{for(let i=0;i<U.length;i++)if(!done(i))return i;return U.le
 let V={view:"home",pop:null,tab:"home"};
 function go(v){V=Object.assign({},V,v);render();app.scrollTop=0}
 
-const TABS=[["home","문법",'<path d="M4 20V9l8-5 8 5v11h-5v-6H9v6z" fill="currentColor"/>'],["book","공부",'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v14" stroke="currentColor" stroke-width="2"/>'],["words","단어장",'<path d="M5 3h11a3 3 0 0 1 3 3v15H8a3 3 0 0 1-3-3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="2"/>'],["idioms","숙어장",'<rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10h4M7 14h10" stroke="currentColor" stroke-width="2"/>'],["note","오답노트",'<path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/>']];
+const TABS=[["home","문법",'<path d="M4 20V9l8-5 8 5v11h-5v-6H9v6z" fill="currentColor"/>'],["book","공부",'<path d="M12 6c-2-1.5-5-2-8-2v14c3 0 6 .5 8 2 2-1.5 5-2 8-2V4c-3 0-6 .5-8 2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 6v14" stroke="currentColor" stroke-width="2"/>'],["words","단어장",'<path d="M5 3h11a3 3 0 0 1 3 3v15H8a3 3 0 0 1-3-3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 8h6M9 12h6" stroke="currentColor" stroke-width="2"/>'],["idioms","숙어장",'<rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M7 10h4M7 14h10" stroke="currentColor" stroke-width="2"/>'],["speak","말하기",'<rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>'],["note","오답노트",'<path d="M6 3h12v18l-6-4-6 4z" fill="none" stroke="currentColor" stroke-width="2"/>']];
 const tabs=()=>`<nav class="tabs">${TABS.map(([k,l,s])=>`<button data-tab="${k}" class="${V.tab===k?"on":""}" ${V.tab===k?'aria-current="page"':""}><svg viewBox="0 0 24 24">${s}</svg>${l}</button>`).join("")}</nav>`;
 
 /* home */
@@ -616,8 +620,83 @@ function patch(a,b){const bn=[...b.childNodes];
   if(x.nodeName==="INPUT"){x.disabled=y.disabled;return}
   patch(x,y)});
  while(a.childNodes.length>bn.length)a.removeChild(a.lastChild)}
-function render(){setTimeout(()=>{try{warm()}catch(e){}},0);topbar();$("top").hidden=["intro","step","play","vcard","vquiz"].includes(V.view);let r;
- switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "book":r=book();break;case "bpage":r=bpage();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;default:r=home()}
+// 말하기: 따라 말하기 + 정해진 대화. 음성인식은 브라우저 기능(크롬=Google, 사파리=Apple 서버에서 글자로 바꿔요).
+const TALK=[
+ {t:"카페에서 주문하기",l:[
+  ["Hi! What can I get for you?","안녕하세요! 뭐 드릴까요?","coffee latte tea americano have like get","Can I have an iced latte, please?","아이스 라테 한 잔 주세요."],
+  ["What size would you like?","사이즈는 어떤 걸로 드릴까요?","small medium large regular tall size","A medium, please.","중간 사이즈요."],
+  ["For here or to go?","드시고 가세요, 가져가세요?","here go take","To go, please.","가져갈게요."],
+  ["That's five dollars. How would you like to pay?","5달러예요. 어떻게 계산하시겠어요?","card cash pay","By card, please.","카드로 할게요."]]},
+ {t:"처음 만난 사람과 인사",l:[
+  ["Hi, I'm Alex. What's your name?","안녕하세요, 저는 알렉스예요. 이름이 뭐예요?","name i'm im am call","My name is Minji.","제 이름은 민지예요."],
+  ["Nice to meet you. Where are you from?","만나서 반가워요. 어디서 왔어요?","from korea seoul busan live","I'm from Korea.","한국에서 왔어요."],
+  ["What do you do?","무슨 일을 하세요?","student work job teacher i'm im am school","I'm a student.","저는 학생이에요."],
+  ["What do you like to do in your free time?","시간 날 때 뭐 하는 걸 좋아해요?","like love enjoy play watch read listen","I like watching movies.","영화 보는 걸 좋아해요."]]},
+ {t:"길 묻기",l:[
+  ["Hi, can I help you?","안녕하세요, 도와드릴까요?","where station find looking how way","Where is the subway station?","지하철역이 어디예요?"],
+  ["Go straight and turn left at the bank.","쭉 가다가 은행에서 왼쪽으로 도세요.","far long walk how minutes thank thanks","Is it far from here?","여기서 멀어요?"],
+  ["No, it's about five minutes on foot.","아니요, 걸어서 5분쯤이에요.","thank thanks great ok okay","Thank you so much!","정말 고마워요!"]]},
+ {t:"식당에서",l:[
+  ["Good evening. How many people?","안녕하세요. 몇 분이세요?","two one three four people just table","A table for two, please.","두 명이요."],
+  ["Are you ready to order?","주문하시겠어요?","yes i'd like have order steak pasta minute","Yes, I'd like the pasta.","네, 파스타로 할게요."],
+  ["Would you like something to drink?","마실 건 뭐로 드릴까요?","water coke juice tea coffee no please","Just water, please.","물만 주세요."],
+  ["How was everything?","음식은 어떠셨어요?","good great delicious nice fine check bill","It was delicious. Can I get the check?","맛있었어요. 계산서 주시겠어요?"]]},
+ {t:"옷 가게에서",l:[
+  ["Hello! Are you looking for anything?","안녕하세요! 찾는 거 있으세요?","looking just shirt shoes want need browsing","I'm looking for a T-shirt.","티셔츠를 찾고 있어요."],
+  ["What size do you wear?","어떤 사이즈 입으세요?","small medium large size","Medium, I think.","미디엄일 거예요."],
+  ["Would you like to try it on?","입어 보시겠어요?","yes sure fitting room no ok okay","Yes, where is the fitting room?","네, 탈의실이 어디예요?"],
+  ["It's twenty dollars.","20달러예요.","take buy ok okay card discount cheaper expensive","Okay, I'll take it.","좋아요, 이걸로 살게요."]]},
+ {t:"약국에서",l:[
+  ["Hi, how can I help you?","안녕하세요, 어떻게 오셨어요?","headache cold sick fever hurt hurts medicine stomach","I have a headache.","머리가 아파요."],
+  ["How long have you had it?","언제부터 아팠어요?","since days day yesterday morning hours week","Since yesterday.","어제부터요."],
+  ["Take this medicine twice a day.","이 약을 하루에 두 번 드세요.","thank thanks ok okay food meal meals after before","Thank you. Should I take it after meals?","고마워요. 밥 먹고 먹어야 해요?"],
+  ["Yes, after meals. Get some rest.","네, 식후에요. 푹 쉬세요.","thank thanks will ok okay bye","Thanks, I will.","고마워요, 그럴게요."]]}];
+const MIC='<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
+const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+const nw=s=>String(s).toLowerCase().replace(/[’]/g,"'").replace(/[^a-z0-9' ]+/g," ").split(/\s+/).filter(Boolean);
+// 원래 문장 단어마다 들렸는지 표시. 후보 여러 개 중 제일 많이 맞은 걸 써요.
+function hearMark(target,alts){let best=null;for(const a of alts){const h=nw(a),left=h.slice(),m=String(target).split(/\s+/).filter(Boolean).map(o=>{const w=nw(o).join("");if(!w)return [o,1];const i=left.findIndex(x=>x.replace(/'/g,"")===w.replace(/'/g,""));if(i<0)return [o,0];left.splice(i,1);return [o,1]});const sc=m.filter(x=>x[1]).length/(m.length||1);if(!best||sc>best.sc)best={sc,m,said:a}}return best}
+let REC=null;
+function listen(cb){if(!SR)return toast("이 브라우저는 음성인식이 안 돼요. 크롬이나 사파리로 열어 주세요");
+ try{if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}
+ if(REC){try{REC.abort()}catch(e){}}const r=new SR();REC=r;r.lang="en-US";r.interimResults=false;r.maxAlternatives=3;let got=0;
+ r.onresult=e=>{got=1;cb([...e.results[0]].map(a=>a.transcript))};
+ r.onerror=e=>{got=1;V.mic=0;if(e.error!=="aborted")toast(e.error==="not-allowed"||e.error==="service-not-allowed"?"마이크 권한을 허용해 주세요":"잘 안 들렸어요. 다시 말해 봐요");render()};
+ r.onend=()=>{REC=null;if(V.mic){V.mic=0;render()}if(!got)toast("소리가 안 들렸어요. 다시 눌러 말해 봐요")};
+ V.mic=1;render();try{r.start()}catch(e){V.mic=0;render()}}
+const micBtn=(attr,label)=>`<button class="btn mic${V.mic?" on":""}" ${attr}>${MIC}${V.mic?"듣는 중… 말해 보세요":label}</button>`;
+function speak(){let h=`<h1 style="font-size:var(--f5)">말하기</h1><p class="note">듣고, 따라 말하고, 대화해요. 마이크를 누르고 영어로 말하면 앱이 알아들은 문장을 보여 줘요.</p>`;
+ if(!SR)h+=`<p class="note" style="color:var(--bad)">이 브라우저는 음성인식을 지원하지 않아요. 휴대폰은 크롬(안드로이드)이나 사파리(아이폰), 컴퓨터는 크롬이나 엣지로 열어 주세요.</p>`;
+ h+=`<div class="sets"><div class="set"><h3>따라 말하기</h3><p class="note">단어장 예문 10개를 듣고 똑같이 말해요. 맞게 말한 단어는 초록색으로 보여요.</p><div style="margin-top:10px"><button class="btn" data-shgo>시작하기</button></div></div>`;
+ h+=TALK.map((c,i)=>`<div class="set"><h3>대화: ${esc(c.t)}</h3><p class="note">${esc(c.l[0][0])}</p><div style="margin-top:10px"><button class="btn ghost" data-tkgo="${i}">대화하기</button></div></div>`).join("");
+ h+=`</div><p class="note" style="margin-top:16px">말한 소리는 글자로 바꾸기 위해 브라우저 회사(Google 또는 Apple) 서버로 보내져요. 이 앱은 녹음을 따로 저장하지 않아요.</p>`;
+ return [wrap(h),tabs()]}
+function shStart(){const all=[];W.forEach(s=>s.l.forEach(w=>{if(w[3]&&nw(w[3]).length<=12)all.push([w[3],w[4]])}));go({view:"shadow",shq:shuf(all).slice(0,10),shp:0,shok:0,heard:null,mic:0});const q=V.shq[0];if(q)say(q[0])}
+function shadow(){const q=V.shq[V.shp];
+ if(!q)return [wrap(`<div class="end">${mascot("cheer",130,"pong")}<h1>따라 말하기 끝!</h1><p>잘 말한 문장 ${V.shok||0} / ${V.shq.length}</p></div>`),`<div class="foot"><div class="wrap"><button class="btn" data-shgo>한 번 더</button><button class="btn ghost" data-spback>목록으로</button></div></div>`];
+ const hd=V.heard;
+ return [wrap(`<div class="lhead"><button class="x" data-spback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.shp/V.shq.length*100}%"></i></div><span class="note">${V.shp+1}/${V.shq.length}</span></div>
+ <p class="flab">듣고 똑같이 말해요</p><p class="qq">${hd?hd.m.map(([w,ok])=>`<span class="${ok?"hok":"hno"}">${esc(w)}</span>`).join(" "):esc(q[0])}</p><p class="note">${esc(q[1])}</p>
+ <div class="spk"><button data-sayw="${esc(q[0])}">${SPK}듣기</button><button data-sayslowx="${esc(q[0])}">${SPK}천천히</button></div>
+ ${hd?`<div class="heard ${hd.sc>=.8?"good":""}"><small>앱이 알아들은 말</small><b>${esc(hd.said)}</b><span>${hd.sc>=.8?"잘했어요!":"빨간 단어를 다시 연습해 봐요"} (${Math.round(hd.sc*100)}%)</span></div>`:""}`),
+ `<div class="foot"><div class="wrap">${hd?`<div class="row2"><button class="btn ghost" data-shmic>다시 말하기</button><button class="btn" data-shnext>다음</button></div>`:`<div class="row2"><button class="btn ghost" data-shnext>건너뛰기</button>${micBtn("data-shmic","말하기")}</div>`}</div></div>`]}
+function tkStart(i){go({view:"talk",tk:i,tp:0,tlog:[],heard:null,hint:0,mic:0});setTimeout(()=>say(TALK[i].l[0][0]),300)}
+function talk(){const c=TALK[V.tk],L=c.l[V.tp],done=!L;
+ const log=V.tlog.map(([who,en,ko])=>`<div class="tb ${who}"><button class="ex" data-sayw="${esc(en)}">${who==="bot"?SPK:""}<span><b>${esc(en)}</b>${ko?`<small>${esc(ko)}</small>`:""}</span></button></div>`).join("");
+ const cur=done?`<div class="end">${mascot("cheer",110,"dal")}<h1>대화 완성!</h1></div>`:`<div class="tb bot"><button class="ex" data-sayw="${esc(L[0])}">${SPK}<span><b>${esc(L[0])}</b><small>${esc(L[1])}</small></span></button></div>`+
+  (V.heard?`<div class="tb me"><div class="heard"><small>앱이 알아들은 말</small><b>${esc(V.heard)}</b><span>뜻이 잘 안 통했어요. 다시 말하거나 예시 답을 따라 해 봐요.</span></div></div>`:"")+
+  (V.hint?`<div class="txs"><p class="flab">이렇게 말해 봐요</p>${exb(L[3],L[4])}</div>`:"");
+ return [wrap(`<div class="lhead"><button class="x" data-spback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.tp/c.l.length*100}%"></i></div><span class="note">${esc(c.t)}</span></div><div class="chat">${log}${cur}</div>`),
+  done?`<div class="foot"><div class="wrap"><button class="btn" data-tkgo="${V.tk}">한 번 더</button><button class="btn ghost" data-spback>목록으로</button></div></div>`:
+  `<div class="foot"><div class="wrap"><div class="row2">${V.hint?`<button class="btn ghost" data-tkskip>넘어가기</button>`:`<button class="btn ghost" data-tkhint>예시 답 보기</button>`}${micBtn("data-tkmic","대답하기")}</div></div></div>`]}
+function tkHeard(alts){V.mic=0;const L=TALK[V.tk].l[V.tp],keys=L[2].split(" ");
+ const ok=alts.find(a=>nw(a).some(w=>keys.includes(w)))||(hearMark(L[3],alts).sc>=.6?alts[0]:null);
+ if(!ok){V.heard=alts[0];sfx("no");return render()}
+ sfx("ok");addXp(3);tkNext(ok)}
+function tkNext(said){V.tlog.push(["bot",TALK[V.tk].l[V.tp][0],TALK[V.tk].l[V.tp][1]]);if(said)V.tlog.push(["me",said,""]);V.tp++;V.heard=null;V.hint=0;
+ const N=TALK[V.tk].l[V.tp];if(!N){markDay();sfx("win")}save();render();if(N)setTimeout(()=>say(N[0]),400)}
+function render(){setTimeout(()=>{try{warm()}catch(e){}},0);topbar();$("top").hidden=["intro","step","play","vcard","vquiz","shadow","talk"].includes(V.view);let r;
+ switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "book":r=book();break;case "bpage":r=bpage();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;case "speak":r=speak();break;case "shadow":r=shadow();break;case "talk":r=talk();break;default:r=home()}
  // 화면(view)이 바뀔 때만 들어오는 효과. 같은 화면에서 답을 누를 땐 효과 없이 바꿔서 깜빡이지 않게.
  // 같은 화면에서는 바뀐 부분만 고쳐요(morph). 통째로 다시 그리면 휴대폰에서 깜빡여요.
  const nv=V.view!==render.v;render.v=V.view;
@@ -631,7 +710,7 @@ document.addEventListener("click",e=>{const b=e.target.closest("button,.pop");if
  if(b.id==="pPrev")return pgGo(-1);
  if(b.id==="pNext"){if((V.pg||0)>=NP()-1)return begin(V.view==="step"?"step":"lesson");return pgGo(1)}
  if(b.classList.contains("pop")){if(e.target===b)go({pop:null});return}
- if(d.tab){const t=d.tab;return go({tab:t,view:t==="home"?"home":t==="note"?"note":t==="book"?"book":"sets",pop:null})}
+ if(d.tab){const t=d.tab;return go({tab:t,view:t==="home"?"home":t==="note"?"note":t==="book"?"book":t==="speak"?"speak":"sets",pop:null})}
 if(d.book!=null)return go({view:"bpage",bu:+d.book});
  if(d.closeb!=null)return go({pop:null});
  if(d.node!=null){if(!unlocked(+d.node)){toast("앞 단계를 먼저 깨야 열려요");b.classList.remove("shake");void b.offsetWidth;b.classList.add("shake");return}if(U.every((u,j)=>done(j))&&b.classList.contains("go"))return begin("practice");return go({view:"home",tab:"home",pop:+d.node})}
@@ -653,6 +732,15 @@ if(d.test!=null)return begin("test");
   V.vp++;V.flip=false;if(V.vp>=V.vq.length){markDay();sfx("win")}else say(s.l[V.vq[V.vp]][0]);save();return render()}
  if(d.vpick!=null&&V.vsel==null){V.vsel=+d.vpick;const s=bookOf(V.tab)[V.vs],a=V.vq[V.vp].j;if(V.vsel===a){V.vok++;addXp(5);sfx("ok")}else sfx("no");save();render();if(V.vsel===a)setTimeout(()=>say(s.l[a][0]),300);return}
  if(d.vnext!=null){V.vp++;V.vsel=null;V.vopts=null;if(V.vp>=V.vq.length){markDay();save();sfx("win")}render();return vqAuto()}
+ if(d.shgo!=null)return shStart();
+ if(d.spback!=null){if(REC){try{REC.abort()}catch(e){}}return go({view:"speak",mic:0})}
+ if(d.sayslowx!=null)return say(d.sayslowx,true);
+ if(d.shmic!=null){if(V.mic)return;return listen(a=>{V.mic=0;const q=V.shq[V.shp],h=hearMark(q[0],a);if(h.sc>=.8){if(!(V.heard&&V.heard.sc>=.8)){V.shok=(V.shok||0)+1;addXp(3)}sfx("ok")}else sfx("no");V.heard=h;save();render()})}
+ if(d.shnext!=null){V.shp++;V.heard=null;if(V.shp>=V.shq.length){markDay();save();sfx("win")}render();const q=V.shq[V.shp];if(q)setTimeout(()=>say(q[0]),300);return}
+ if(d.tkgo!=null)return tkStart(+d.tkgo);
+ if(d.tkmic!=null){if(V.mic)return;V.heard=null;return listen(tkHeard)}
+ if(d.tkhint!=null){V.hint=1;render();return say(TALK[V.tk].l[V.tp][3])}
+ if(d.tkskip!=null)return tkNext("");
  const it=V.items&&V.items[V.pos];
  if(d.sayx!=null)return say(U[it.u].x[it.i][0]);
  if(d.sayslow!=null)return say(U[it.u].x[it.i][0],true);
