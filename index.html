@@ -174,7 +174,11 @@ td:first-child{font-weight:700}
 .mic{display:flex;align-items:center;justify-content:center;gap:8px}.mic svg{width:22px;height:22px}.mic.on{outline:3px solid var(--acc);outline-offset:2px}
 .hok{color:var(--ok);font-weight:700}.hno{color:var(--bad);text-decoration:underline}
 .heard{background:var(--card);border:2px solid var(--line);border-radius:var(--r3);padding:12px 16px;display:grid;gap:4px;margin:8px 0}.heard.good{border-color:var(--ok);background:var(--okbg)}.heard small,.heard span{color:var(--soft);font-size:var(--f1)}
-.chat{display:grid;gap:10px}.tb.bot{max-width:92%}.tb.me{justify-self:end;max-width:88%}.tb.me .ex{border-color:var(--blue)}
+.chat{display:grid;gap:10px}
+.seg{display:flex;gap:8px;margin:8px 0 16px}.seg button{flex:1;background:var(--card);border:2px solid var(--line);color:var(--soft);font-weight:700}.seg button.on{border-color:var(--acc);color:var(--acc)}
+.frh,.fr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px 10px}.frh{padding:0 16px;margin-bottom:6px;font-size:var(--f1);font-weight:700;color:var(--soft)}
+.frs{display:grid;gap:8px}.fr{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:var(--r2);padding:10px 16px;line-height:1.35}.fr b{overflow-wrap:anywhere}.fr small{grid-column:1/-1;font-size:var(--f1);color:var(--soft)}.heard.live b{min-height:1.45em}
+.miss{display:flex;flex-wrap:wrap;gap:8px}.miss button{display:flex;align-items:center;gap:6px;background:var(--card);border:2px solid var(--bad);color:var(--bad);font-weight:700;padding:8px 14px}.miss svg{width:18px;height:18px}.tb.bot{max-width:92%}.tb.me{justify-self:end;max-width:88%}.tb.me .ex{border-color:var(--blue)}
 .spk button{background:var(--blue);color:#fff;display:flex;align-items:center;gap:8px;font-weight:700}
 .spk button.slow{background:var(--card);color:var(--acc);border:1px solid var(--line)}
 .spk svg{width:26px;height:26px}
@@ -350,7 +354,7 @@ const IOS=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==="Mac
 if(navigator.audioSession)try{navigator.audioSession.type="playback"}catch(e){}
 const CTX=window.AudioContext||window.webkitAudioContext,FAST=!!CTX&&(!IOS||!!navigator.audioSession);
 let AC=null;const BUF=new Map(),PLAYING={};
-function ac(){if(!FAST)return null;if(!AC)AC=new CTX();if(AC.state==="suspended")AC.resume();return AC}
+function ac(){if(!FAST)return null;if(!AC)AC=new CTX();if(AC.state!=="running"&&AC.state!=="closed")AC.resume();return AC}
 addEventListener("pointerdown",()=>ac(),{capture:true,passive:true});
 function warmFile(f){if(!f||BUF.has(f)||!ac())return;
  BUF.set(f,fetch(f).then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(b=>new Promise((y,n)=>AC.decodeAudioData(b,y,n))).then(b=>BUF.set(f,b)).catch(()=>BUF.delete(f)))}
@@ -582,8 +586,18 @@ function note(){let h=`<h1 style="font-size:var(--f5)">오답노트</h1><p class
 const bookOf=k=>k==="words"?W:I;
 function setList(){const B=bookOf(V.tab),isW=V.tab==="words";
  let h=`<h1 style="font-size:var(--f5)">${isW?"단어장":"숙어장"}</h1><p class="note">영어를 보고 뜻을 떠올려요. 카드로 외우고, 퀴즈로 확인해요.</p><div class="sets">`;
+ if(isW){const F=FORMS();h+=`<div class="set"><h3>동사 변화표</h3><p class="note">동사 ${F.length}개의 과거형과 과거분사형을 한눈에 봐요. 불규칙 동사는 ${F.filter(w=>w[7][2]).length}개예요.</p><div style="margin-top:10px"><button class="btn" data-forms>변화표 보기</button></div></div>`}
  h+=B.map((s,si)=>{const kn=s.l.filter(w=>S.known[s.id+":"+w[0]]).length;return `<div class="set"><h3>${esc(s.t)}</h3><div class="prev">${s.l.slice(0,4).map(w=>`<span><b>${esc(w[0])}</b> ${esc(w[1])}</span>`).join("")}</div><div class="pb"><i style="width:${kn/s.l.length*100}%"></i></div><div class="note">외운 것 ${kn} / ${s.l.length}</div><div class="row2" style="margin-top:10px"><button class="btn ghost" data-vquiz="${si}">퀴즈</button><button class="btn" data-vcard="${si}">카드로 외우기</button></div></div>`}).join("");
  return [wrap(h+"</div>"),tabs()]}
+// 동사 변화표: 단어장 동사를 알파벳 순으로. 누르면 "go, went, gone"을 읽어요(카드의 동사 변화 버튼과 같은 말).
+const FSAY=w=>[w[0],w[7][0],w[7][1]].join(", ").replace(/\//g," or ");
+const FORMS=()=>{const m=new Map();W.forEach(s=>s.l.forEach(w=>{if(w[7]&&w[7].length&&!m.has(w[0]))m.set(w[0],w)}));return [...m.values()].sort((a,b)=>a[0].localeCompare(b[0]))};
+function forms(){const F=FORMS(),irr=F.filter(w=>w[7][2]),L=V.fall?F:irr,sp=x=>esc(x).replace(/\//g," / ");
+ return [wrap(`<div class="lhead"><button class="x" data-vback aria-label="단어장으로">×</button><h1 style="font-size:var(--f5);margin:0">동사 변화표</h1></div>
+ <p class="note">현재 – 과거 – 과거분사. 줄을 누르면 세 형태를 이어서 읽어 줘요.</p>
+ <div class="seg"><button class="${V.fall?"":"on"}" data-fall="0">불규칙 ${irr.length}</button><button class="${V.fall?"on":""}" data-fall="1">전체 ${F.length}</button></div>
+ <div class="frh"><span>현재</span><span>과거</span><span>과거분사</span></div>
+ <div class="frs">${L.map(w=>`<button class="fr" data-sayw="${esc(FSAY(w))}"><b>${esc(w[0])}</b><b>${sp(w[7][0])}</b><b>${sp(w[7][1])}</b><small>${esc(w[1])}${V.fall&&w[7][2]?` <span class="irr">불규칙</span>`:""}</small></button>`).join("")}</div>`),tabs()]}
 function vcardStart(si){const s=bookOf(V.tab)[si];const unk=s.l.map((w,j)=>j).filter(j=>!S.known[s.id+":"+s.l[j][0]]);
  go({view:"vcard",vs:si,vq:shuf(unk.length?unk:s.l.map((w,j)=>j)),vp:0,flip:false});const w=s.l[V.vq[0]];if(w)say(w[0])}
 const exb=(e,k,t)=>`<button class="ex" data-sayw="${esc(e)}">${SPK}<span>${t?`<i class="sn">${esc(t)}</i>`:""}<b>${esc(e)}</b><small>${esc(k)}</small></span></button>`;
@@ -592,7 +606,7 @@ function vcard(){const s=bookOf(V.tab)[V.vs];if(V.vp>=V.vq.length){return [wrap(
  const w=s.l[V.vq[V.vp]];
  return [wrap(`<div class="lhead"><button class="x" data-vback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.vp/V.vq.length*100}%"></i></div><span class="note">${V.vp+1}/${V.vq.length}</span></div>
  <div class="fc"><button data-flip class="${V.flip?"back":""}" aria-label="카드 뒤집기">${V.flip?`<span class="wd">${esc(w[1])}</span><span>${esc(w[0])}</span>`:`<span class="wd">${esc(w[0])}</span>${EXI(w[0]).ipa?`<span class="ipa">${esc(EXI(w[0]).ipa)}</span>`:""}<span class="tap">뜻을 떠올린 뒤 눌러요</span>`}</button></div>
- <div class="spk"><button data-sayw="${esc(w[0])}">${SPK}단어</button></div>${V.flip?`${w[7]&&w[7].length?`<div class="txs"><p class="flab">동사 변화${w[7][2]?` <span class="irr">불규칙</span>`:""}</p><button class="ex" data-sayw="${esc([w[0],w[7][0],w[7][1]].join(", ").replace(/\//g," or "))}">${SPK}<span><b>${esc(w[0])} – ${esc(w[7][0])} – ${esc(w[7][1])}</b><small>현재 – 과거 – 과거분사</small></span></button></div>`:""}<div class="txs"><p class="flab">예문</p>${exb(w[3],w[4])}${(w[6]||[]).map(s=>exb(s[0],s[1])).join("")}</div>${w[5]&&w[5].length?`<div class="txs"><p class="flab">다른 뜻</p>${w[5].map(s=>exb(s[1],s[2],s[0])).join("")}</div>`:""}`:""}${V.flip&&EXI(w[0]).tx?`<div class="txs"><p class="flab">예문 더 보기 <small>Tatoeba</small></p>${EXI(w[0]).tx.map(([e,k])=>exb(e,k)).join("")}</div>`:""}`),
+ <div class="spk"><button data-sayw="${esc(w[0])}">${SPK}단어</button></div>${V.flip?`${w[7]&&w[7].length?`<div class="txs"><p class="flab">동사 변화${w[7][2]?` <span class="irr">불규칙</span>`:""}</p><button class="ex" data-sayw="${esc(FSAY(w))}">${SPK}<span><b>${esc(w[0])} – ${esc(w[7][0])} – ${esc(w[7][1])}</b><small>현재 – 과거 – 과거분사</small></span></button></div>`:""}<div class="txs"><p class="flab">예문</p>${exb(w[3],w[4])}${(w[6]||[]).map(s=>exb(s[0],s[1])).join("")}</div>${w[5]&&w[5].length?`<div class="txs"><p class="flab">다른 뜻</p>${w[5].map(s=>exb(s[1],s[2],s[0])).join("")}</div>`:""}`:""}${V.flip&&EXI(w[0]).tx?`<div class="txs"><p class="flab">예문 더 보기 <small>Tatoeba</small></p>${EXI(w[0]).tx.map(([e,k])=>exb(e,k)).join("")}</div>`:""}`),
  `<div class="foot"><div class="wrap"><div class="row2"><button class="btn ghost" data-vknow="0">또 볼래요</button><button class="btn" data-vknow="1">알아요</button></div></div></div>`]}
 function vquizStart(si){const s=bookOf(V.tab)[si];const q=shuf(s.l.map((w,j)=>j)).slice(0,10).map(j=>{const ts=["pic","listen","mean"];return {j,t:ts[Math.floor(Math.random()*ts.length)]}});
  go({view:"vquiz",vs:si,vq:q,vp:0,vsel:null,vok:0,vopts:null});vqAuto()}
@@ -621,70 +635,61 @@ function patch(a,b){const bn=[...b.childNodes];
   patch(x,y)});
  while(a.childNodes.length>bn.length)a.removeChild(a.lastChild)}
 // 말하기: 따라 말하기 + 정해진 대화. 음성인식은 브라우저 기능(크롬=Google, 사파리=Apple 서버에서 글자로 바꿔요).
-const TALK=[
- {t:"카페에서 주문하기",l:[
-  ["Hi! What can I get for you?","안녕하세요! 뭐 드릴까요?","coffee latte tea americano have like get","Can I have an iced latte, please?","아이스 라테 한 잔 주세요."],
-  ["What size would you like?","사이즈는 어떤 걸로 드릴까요?","small medium large regular tall size","A medium, please.","중간 사이즈요."],
-  ["For here or to go?","드시고 가세요, 가져가세요?","here go take","To go, please.","가져갈게요."],
-  ["That's five dollars. How would you like to pay?","5달러예요. 어떻게 계산하시겠어요?","card cash pay","By card, please.","카드로 할게요."]]},
- {t:"처음 만난 사람과 인사",l:[
-  ["Hi, I'm Alex. What's your name?","안녕하세요, 저는 알렉스예요. 이름이 뭐예요?","name i'm im am call","My name is Minji.","제 이름은 민지예요."],
-  ["Nice to meet you. Where are you from?","만나서 반가워요. 어디서 왔어요?","from korea seoul busan live","I'm from Korea.","한국에서 왔어요."],
-  ["What do you do?","무슨 일을 하세요?","student work job teacher i'm im am school","I'm a student.","저는 학생이에요."],
-  ["What do you like to do in your free time?","시간 날 때 뭐 하는 걸 좋아해요?","like love enjoy play watch read listen","I like watching movies.","영화 보는 걸 좋아해요."]]},
- {t:"길 묻기",l:[
-  ["Hi, can I help you?","안녕하세요, 도와드릴까요?","where station find looking how way","Where is the subway station?","지하철역이 어디예요?"],
-  ["Go straight and turn left at the bank.","쭉 가다가 은행에서 왼쪽으로 도세요.","far long walk how minutes thank thanks","Is it far from here?","여기서 멀어요?"],
-  ["No, it's about five minutes on foot.","아니요, 걸어서 5분쯤이에요.","thank thanks great ok okay","Thank you so much!","정말 고마워요!"]]},
- {t:"식당에서",l:[
-  ["Good evening. How many people?","안녕하세요. 몇 분이세요?","two one three four people just table","A table for two, please.","두 명이요."],
-  ["Are you ready to order?","주문하시겠어요?","yes i'd like have order steak pasta minute","Yes, I'd like the pasta.","네, 파스타로 할게요."],
-  ["Would you like something to drink?","마실 건 뭐로 드릴까요?","water coke juice tea coffee no please","Just water, please.","물만 주세요."],
-  ["How was everything?","음식은 어떠셨어요?","good great delicious nice fine check bill","It was delicious. Can I get the check?","맛있었어요. 계산서 주시겠어요?"]]},
- {t:"옷 가게에서",l:[
-  ["Hello! Are you looking for anything?","안녕하세요! 찾는 거 있으세요?","looking just shirt shoes want need browsing","I'm looking for a T-shirt.","티셔츠를 찾고 있어요."],
-  ["What size do you wear?","어떤 사이즈 입으세요?","small medium large size","Medium, I think.","미디엄일 거예요."],
-  ["Would you like to try it on?","입어 보시겠어요?","yes sure fitting room no ok okay","Yes, where is the fitting room?","네, 탈의실이 어디예요?"],
-  ["It's twenty dollars.","20달러예요.","take buy ok okay card discount cheaper expensive","Okay, I'll take it.","좋아요, 이걸로 살게요."]]},
- {t:"약국에서",l:[
-  ["Hi, how can I help you?","안녕하세요, 어떻게 오셨어요?","headache cold sick fever hurt hurts medicine stomach","I have a headache.","머리가 아파요."],
-  ["How long have you had it?","언제부터 아팠어요?","since days day yesterday morning hours week","Since yesterday.","어제부터요."],
-  ["Take this medicine twice a day.","이 약을 하루에 두 번 드세요.","thank thanks ok okay food meal meals after before","Thank you. Should I take it after meals?","고마워요. 밥 먹고 먹어야 해요?"],
-  ["Yes, after meals. Get some rest.","네, 식후에요. 푹 쉬세요.","thank thanks will ok okay bye","Thanks, I will.","고마워요, 그럴게요."]]}];
+// 대화 대본은 tools/talk.txt → data.js(DATA.T)
+const TALK=DATA.T||[];
 const MIC='<svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/></svg>';
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 const nw=s=>String(s).toLowerCase().replace(/[’]/g,"'").replace(/[^a-z0-9' ]+/g," ").split(/\s+/).filter(Boolean);
 // 원래 문장 단어마다 들렸는지 표시. 후보 여러 개 중 제일 많이 맞은 걸 써요.
 function hearMark(target,alts){let best=null;for(const a of alts){const h=nw(a),left=h.slice(),m=String(target).split(/\s+/).filter(Boolean).map(o=>{const w=nw(o).join("");if(!w)return [o,1];const i=left.findIndex(x=>x.replace(/'/g,"")===w.replace(/'/g,""));if(i<0)return [o,0];left.splice(i,1);return [o,1]});const sc=m.filter(x=>x[1]).length/(m.length||1);if(!best||sc>best.sc)best={sc,m,said:a}}return best}
 let REC=null;
+const AS=t=>{try{if(navigator.audioSession)navigator.audioSession.type=t}catch(e){}};
+function micStop(){if(REC)REC._halt()}
+// 듣는 중에 다른 버튼을 누르면 듣기를 그만두고 결과는 버려요.
+function micOff(){if(REC)REC._end(1)}
 function listen(cb){if(!SR)return toast("이 브라우저는 음성인식이 안 돼요. 크롬이나 사파리로 열어 주세요");
- try{if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}
- if(REC){try{REC.abort()}catch(e){}}const r=new SR();REC=r;r.lang="en-US";r.interimResults=false;r.maxAlternatives=3;let got=0;
- r.onresult=e=>{got=1;cb([...e.results[0]].map(a=>a.transcript))};
- r.onerror=e=>{got=1;V.mic=0;if(e.error!=="aborted")toast(e.error==="not-allowed"||e.error==="service-not-allowed"?"마이크 권한을 허용해 주세요":"잘 안 들렸어요. 다시 말해 봐요");render()};
- r.onend=()=>{REC=null;if(V.mic){V.mic=0;render()}if(!got)toast("소리가 안 들렸어요. 다시 눌러 말해 봐요")};
- V.mic=1;render();try{r.start()}catch(e){V.mic=0;render()}}
-const micBtn=(attr,label)=>`<button class="btn mic${V.mic?" on":""}" ${attr}>${MIC}${V.mic?"듣는 중… 말해 보세요":label}</button>`;
+ try{if(window.speechSynthesis)speechSynthesis.cancel()}catch(e){}stopVoice();micOff();
+ // 아이폰: 소리 모드가 '재생 전용'(playback)이면 마이크 소리가 안 들어가요. 듣는 동안만 '녹음+재생'으로 바꿔요.
+ AS("play-and-record");
+ const r=new SR();REC=r;r.lang="en-US";r.continuous=false;r.interimResults=true;r.maxAlternatives=3;
+ let fin=null,txt="",err="",done=0,quiet=0,fb=0;
+ // 아이폰은 말이 끝나도 혼자 안 멈춰요: 1.5초 조용하거나, 10초가 지나거나, 끝내기를 누르면 멈춰요.
+ const halt=()=>{if(done)return;try{r.stop()}catch(e){}clearTimeout(fb);fb=setTimeout(()=>end(),1200)},cap=setTimeout(halt,10000);
+ const end=drop=>{if(done)return;done=1;[cap,quiet,fb].forEach(clearTimeout);try{r.abort()}catch(e){}if(REC===r)REC=null;AS("playback");V.mic=0;
+  if(drop||err==="aborted")return render();
+  const a=fin||(txt?[txt]:null);if(a)return cb(a);
+  toast(err==="not-allowed"||err==="service-not-allowed"?"마이크 권한을 허용해 주세요. 아이폰은 설정 > 일반 > 키보드에서 받아쓰기도 켜 주세요":err==="network"?"음성인식 서버에 연결이 안 돼요. 인터넷을 확인해 주세요":"소리가 안 들렸어요. 다시 눌러 말해 봐요");render()};
+ r._end=end;r._halt=halt;
+ r.onresult=e=>{const Rs=[...e.results],T=Rs.map(x=>x[0].transcript.trim()).filter(Boolean);
+  txt=T.length>1&&T.every((t,i)=>!i||t.toLowerCase().startsWith(T[i-1].toLowerCase()))?T[T.length-1]:T.join(" ");
+  if(Rs.length&&Rs.every(x=>x.isFinal))fin=Rs.length===1?[...Rs[0]].map(a=>a.transcript):[txt];
+  const el=document.getElementById("live");if(el)el.textContent=txt;
+  clearTimeout(quiet);if(fin)halt();else quiet=setTimeout(halt,1500)};
+ r.onerror=e=>{err=e.error};r.onend=()=>end();
+ V.mic=1;render();try{r.start()}catch(e){end()}}
+const micBtn=(attr,label,g)=>`<button class="btn mic${g&&!V.mic?" ghost":""}${V.mic?" on":""}" ${attr}>${MIC}${V.mic?"끝내기":label}</button>`;
+const liveBox=()=>`<div class="heard live"><small>듣고 있어요… 다 말하면 끝내기를 눌러요</small><b id="live"></b></div>`;
 function speak(){let h=`<h1 style="font-size:var(--f5)">말하기</h1><p class="note">듣고, 따라 말하고, 대화해요. 마이크를 누르고 영어로 말하면 앱이 알아들은 문장을 보여 줘요.</p>`;
  if(!SR)h+=`<p class="note" style="color:var(--bad)">이 브라우저는 음성인식을 지원하지 않아요. 휴대폰은 크롬(안드로이드)이나 사파리(아이폰), 컴퓨터는 크롬이나 엣지로 열어 주세요.</p>`;
  h+=`<div class="sets"><div class="set"><h3>따라 말하기</h3><p class="note">단어장 예문 10개를 듣고 똑같이 말해요. 맞게 말한 단어는 초록색으로 보여요.</p><div style="margin-top:10px"><button class="btn" data-shgo>시작하기</button></div></div>`;
  h+=TALK.map((c,i)=>`<div class="set"><h3>대화: ${esc(c.t)}</h3><p class="note">${esc(c.l[0][0])}</p><div style="margin-top:10px"><button class="btn ghost" data-tkgo="${i}">대화하기</button></div></div>`).join("");
  h+=`</div><p class="note" style="margin-top:16px">말한 소리는 글자로 바꾸기 위해 브라우저 회사(Google 또는 Apple) 서버로 보내져요. 이 앱은 녹음을 따로 저장하지 않아요.</p>`;
  return [wrap(h),tabs()]}
-function shStart(){const all=[];W.forEach(s=>s.l.forEach(w=>{if(w[3]&&nw(w[3]).length<=12)all.push([w[3],w[4]])}));go({view:"shadow",shq:shuf(all).slice(0,10),shp:0,shok:0,heard:null,mic:0});const q=V.shq[0];if(q)say(q[0])}
+// 소리 파일(mp3)이 있는 문장을 먼저 써요: 바로 나오고, 아이폰 무음 모드에서도 들려요.
+function shStart(){const all=[],aud=[];W.forEach(s=>s.l.forEach(w=>{if(w[3]&&nw(w[3]).length<=12){all.push([w[3],w[4]]);if(AF(w[3]))aud.push([w[3],w[4]])}}));go({view:"shadow",shq:shuf(aud.length>=10?aud:all).slice(0,10),shp:0,shok:0,heard:null,mic:0});const q=V.shq[0];if(q)say(q[0])}
 function shadow(){const q=V.shq[V.shp];
  if(!q)return [wrap(`<div class="end">${mascot("cheer",130,"pong")}<h1>따라 말하기 끝!</h1><p>잘 말한 문장 ${V.shok||0} / ${V.shq.length}</p></div>`),`<div class="foot"><div class="wrap"><button class="btn" data-shgo>한 번 더</button><button class="btn ghost" data-spback>목록으로</button></div></div>`];
- const hd=V.heard;
+ const hd=V.mic?null:V.heard,miss=hd?[...new Set(hd.m.filter(x=>!x[1]).map(x=>x[0].replace(/[^A-Za-z0-9'’-]/g,"")).filter(Boolean))]:[];
  return [wrap(`<div class="lhead"><button class="x" data-spback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.shp/V.shq.length*100}%"></i></div><span class="note">${V.shp+1}/${V.shq.length}</span></div>
  <p class="flab">듣고 똑같이 말해요</p><p class="qq">${hd?hd.m.map(([w,ok])=>`<span class="${ok?"hok":"hno"}">${esc(w)}</span>`).join(" "):esc(q[0])}</p><p class="note">${esc(q[1])}</p>
  <div class="spk"><button data-sayw="${esc(q[0])}">${SPK}듣기</button><button data-sayslowx="${esc(q[0])}">${SPK}천천히</button></div>
- ${hd?`<div class="heard ${hd.sc>=.8?"good":""}"><small>앱이 알아들은 말</small><b>${esc(hd.said)}</b><span>${hd.sc>=.8?"잘했어요!":"빨간 단어를 다시 연습해 봐요"} (${Math.round(hd.sc*100)}%)</span></div>`:""}`),
- `<div class="foot"><div class="wrap">${hd?`<div class="row2"><button class="btn ghost" data-shmic>다시 말하기</button><button class="btn" data-shnext>다음</button></div>`:`<div class="row2"><button class="btn ghost" data-shnext>건너뛰기</button>${micBtn("data-shmic","말하기")}</div>`}</div></div>`]}
+ ${V.mic?liveBox():hd?`<div class="heard ${hd.sc>=.8?"good":""}"><small>앱이 알아들은 말</small><b>${esc(hd.said)}</b><span>${hd.sc>=.8?"잘했어요!":"빨간 단어를 다시 연습해 봐요"} (${Math.round(hd.sc*100)}%)</span></div>${miss.length?`<div class="txs"><p class="flab">발음이 안 된 단어 <small>눌러서 들어 봐요</small></p><div class="miss">${miss.map(w=>`<button data-sayw="${esc(w)}">${SPK}${esc(w)}</button>`).join("")}</div></div>`:""}`:""}`),
+ `<div class="foot"><div class="wrap">${hd?`<div class="row2">${micBtn("data-shmic","다시 말하기",1)}<button class="btn" data-shnext>다음</button></div>`:`<div class="row2"><button class="btn ghost" data-shnext>건너뛰기</button>${micBtn("data-shmic","말하기")}</div>`}</div></div>`]}
 function tkStart(i){go({view:"talk",tk:i,tp:0,tlog:[],heard:null,hint:0,mic:0});setTimeout(()=>say(TALK[i].l[0][0]),300)}
 function talk(){const c=TALK[V.tk],L=c.l[V.tp],done=!L;
  const log=V.tlog.map(([who,en,ko])=>`<div class="tb ${who}"><button class="ex" data-sayw="${esc(en)}">${who==="bot"?SPK:""}<span><b>${esc(en)}</b>${ko?`<small>${esc(ko)}</small>`:""}</span></button></div>`).join("");
  const cur=done?`<div class="end">${mascot("cheer",110,"dal")}<h1>대화 완성!</h1></div>`:`<div class="tb bot"><button class="ex" data-sayw="${esc(L[0])}">${SPK}<span><b>${esc(L[0])}</b><small>${esc(L[1])}</small></span></button></div>`+
-  (V.heard?`<div class="tb me"><div class="heard"><small>앱이 알아들은 말</small><b>${esc(V.heard)}</b><span>뜻이 잘 안 통했어요. 다시 말하거나 예시 답을 따라 해 봐요.</span></div></div>`:"")+
+  (V.mic?liveBox():V.heard?`<div class="tb me"><div class="heard"><small>앱이 알아들은 말</small><b>${esc(V.heard)}</b><span>뜻이 잘 안 통했어요. 다시 말하거나 예시 답을 따라 해 봐요.</span></div></div>`:"")+
   (V.hint?`<div class="txs"><p class="flab">이렇게 말해 봐요</p>${exb(L[3],L[4])}</div>`:"");
  return [wrap(`<div class="lhead"><button class="x" data-spback aria-label="목록으로">×</button><div class="lbar"><i style="width:${V.tp/c.l.length*100}%"></i></div><span class="note">${esc(c.t)}</span></div><div class="chat">${log}${cur}</div>`),
   done?`<div class="foot"><div class="wrap"><button class="btn" data-tkgo="${V.tk}">한 번 더</button><button class="btn ghost" data-spback>목록으로</button></div></div>`:
@@ -696,7 +701,7 @@ function tkHeard(alts){V.mic=0;const L=TALK[V.tk].l[V.tp],keys=L[2].split(" ");
 function tkNext(said){V.tlog.push(["bot",TALK[V.tk].l[V.tp][0],TALK[V.tk].l[V.tp][1]]);if(said)V.tlog.push(["me",said,""]);V.tp++;V.heard=null;V.hint=0;
  const N=TALK[V.tk].l[V.tp];if(!N){markDay();sfx("win")}save();render();if(N)setTimeout(()=>say(N[0]),400)}
 function render(){setTimeout(()=>{try{warm()}catch(e){}},0);topbar();$("top").hidden=["intro","step","play","vcard","vquiz","shadow","talk"].includes(V.view);let r;
- switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "book":r=book();break;case "bpage":r=bpage();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;case "speak":r=speak();break;case "shadow":r=shadow();break;case "talk":r=talk();break;default:r=home()}
+ switch(V.view){case "intro":r=intro();break;case "step":r=step();break;case "play":r=play();break;case "end":r=end();break;case "over":r=over();break;case "note":r=note();break;case "sets":r=setList();break;case "book":r=book();break;case "bpage":r=bpage();break;case "vcard":r=vcard();break;case "vquiz":r=vquiz();break;case "forms":r=forms();break;case "speak":r=speak();break;case "shadow":r=shadow();break;case "talk":r=talk();break;default:r=home()}
  // 화면(view)이 바뀔 때만 들어오는 효과. 같은 화면에서 답을 누를 땐 효과 없이 바꿔서 깜빡이지 않게.
  // 같은 화면에서는 바뀐 부분만 고쳐요(morph). 통째로 다시 그리면 휴대폰에서 깜빡여요.
  const nv=V.view!==render.v;render.v=V.view;
@@ -705,7 +710,7 @@ function render(){setTimeout(()=>{try{warm()}catch(e){}},0);topbar();$("top").hi
  const pg=$("pages");if(pg){if(!pg._on){pg._on=1;pg.addEventListener("scroll",()=>{clearTimeout(pg._t);pg._t=setTimeout(pgSync,60)})}const n=V.pg||0;requestAnimationFrame(()=>{pg.scrollLeft=n*pg.clientWidth;pgSync()})}}
 
 document.addEventListener("keydown",e=>{if((V.view==="intro"||V.view==="step")&&(e.key==="ArrowRight"||e.key==="ArrowLeft"))pgGo(e.key==="ArrowRight"?1:-1)});
-document.addEventListener("click",e=>{const b=e.target.closest("button,.pop");if(!b)return;const d=b.dataset;
+document.addEventListener("click",e=>{const b=e.target.closest("button,.pop");if(!b)return;const d=b.dataset;if(REC&&d.shmic==null&&d.tkmic==null)micOff();
  if(b.id==="sfxBtn"){S.sfx=!S.sfx;save();topbar();return}
  if(b.id==="pPrev")return pgGo(-1);
  if(b.id==="pNext"){if((V.pg||0)>=NP()-1)return begin(V.view==="step"?"step":"lesson");return pgGo(1)}
@@ -727,6 +732,8 @@ if(d.test!=null)return begin("test");
  if(d.vcard!=null)return vcardStart(+d.vcard);
  if(d.vquiz!=null)return vquizStart(+d.vquiz);
  if(d.vback!=null)return go({view:"sets"});
+ if(d.forms!=null)return go({view:"forms",fall:0});
+ if(d.fall!=null){V.fall=+d.fall;return render()}
  if(d.flip!=null){V.flip=!V.flip;return render()}
  if(d.vknow!=null){const s=bookOf(V.tab)[V.vs],w=s.l[V.vq[V.vp]],key=s.id+":"+w[0];if(d.vknow==="1"){if(!S.known[key]){S.known[key]=1;addXp(2)}}else{delete S.known[key];V.vq.push(V.vq[V.vp])}
   V.vp++;V.flip=false;if(V.vp>=V.vq.length){markDay();sfx("win")}else say(s.l[V.vq[V.vp]][0]);save();return render()}
@@ -735,10 +742,10 @@ if(d.test!=null)return begin("test");
  if(d.shgo!=null)return shStart();
  if(d.spback!=null){if(REC){try{REC.abort()}catch(e){}}return go({view:"speak",mic:0})}
  if(d.sayslowx!=null)return say(d.sayslowx,true);
- if(d.shmic!=null){if(V.mic)return;return listen(a=>{V.mic=0;const q=V.shq[V.shp],h=hearMark(q[0],a);if(h.sc>=.8){if(!(V.heard&&V.heard.sc>=.8)){V.shok=(V.shok||0)+1;addXp(3)}sfx("ok")}else sfx("no");V.heard=h;save();render()})}
+ if(d.shmic!=null){if(V.mic)return micStop();return listen(a=>{V.mic=0;const q=V.shq[V.shp],h=hearMark(q[0],a);if(h.sc>=.8){if(!(V.heard&&V.heard.sc>=.8)){V.shok=(V.shok||0)+1;addXp(3)}sfx("ok")}else sfx("no");V.heard=h;save();render()})}
  if(d.shnext!=null){V.shp++;V.heard=null;if(V.shp>=V.shq.length){markDay();save();sfx("win")}render();const q=V.shq[V.shp];if(q)setTimeout(()=>say(q[0]),300);return}
  if(d.tkgo!=null)return tkStart(+d.tkgo);
- if(d.tkmic!=null){if(V.mic)return;V.heard=null;return listen(tkHeard)}
+ if(d.tkmic!=null){if(V.mic)return micStop();V.heard=null;return listen(tkHeard)}
  if(d.tkhint!=null){V.hint=1;render();return say(TALK[V.tk].l[V.tp][3])}
  if(d.tkskip!=null)return tkNext("");
  const it=V.items&&V.items[V.pos];
@@ -759,7 +766,7 @@ if(d.test!=null)return begin("test");
 
 const hot=window.claude?.hot;
 hot?.snapshot(()=>V);
-const boot=dt=>{if(dt&&dt.view)V=Object.assign(V,dt);if(V.view==="play"&&(!V.items||!V.items[V.pos]))V.view="home";if((V.view==="vcard"||V.view==="vquiz")&&(!V.vq||!bookOf(V.tab)[V.vs]))V.view="sets";if(V.view==="vquiz"&&V.vq&&V.vq[0]&&V.vq[0].j==null)V.view="sets";render()};
+const boot=dt=>{if(dt&&dt.view)V=Object.assign(V,dt);V.mic=0;if((V.view==="shadow"&&!V.shq)||(V.view==="talk"&&!TALK[V.tk]))V.view="speak";if(V.view==="play"&&(!V.items||!V.items[V.pos]))V.view="home";if((V.view==="vcard"||V.view==="vquiz")&&(!V.vq||!bookOf(V.tab)[V.vs]))V.view="sets";if(V.view==="vquiz"&&V.vq&&V.vq[0]&&V.vq[0].j==null)V.view="sets";render()};
 hot?.ready?hot.ready(boot):boot(hot?.data);
 setInterval(topbar,60e3);
 Promise.race([document.fonts.ready,new Promise(r=>setTimeout(r,700))]).then(()=>document.documentElement.classList.remove("ld"));

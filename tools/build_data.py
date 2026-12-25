@@ -2,14 +2,14 @@ import json, hashlib, os, sys, regex, subprocess
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, os.path.dirname(__file__))
-from content import COMIC, W, I
+from content import COMIC, W, I, T
 
 OUT = str(ROOT)  # data.js가 여기에 생겨요
 U = json.load(open(ROOT / "tools" / "U.json", encoding="utf-8"))
 for u, c in zip(U, COMIC):
     u["c"] = c
 book = lambda B: [{"id": i, "t": t, "l": [list(x) for x in l]} for i, t, l in B]
-D = {"U": U, "W": book(W), "I": book(I)}
+D = {"U": U, "W": book(W), "I": book(I), "T": [{"t": t, "l": l} for t, l in T]}
 # 단어장 보강 (tools/fetch_extra.py가 만든 것): 발음 기호 + Tatoeba 예문
 _ex = ROOT / "tools" / "extra.json"
 if _ex.exists():
@@ -57,6 +57,10 @@ for B in (W, I):
             texts.add(x[0]); texts.add(x[3])
             for k in (5, 6):
                 for s in (x[k] if len(x) > k else ()): texts.add(s[1] if k == 5 else s[0])
+            # 동사 변화 버튼이 읽는 말 (index.html vcard와 똑같이 만들어요)
+            if len(x) > 7 and x[7]: texts.add(", ".join([x[0], x[7][0], x[7][1]]).replace("/", " or "))
+for _, l in T:
+    for x in l: texts.add(x[0]); texts.add(x[3])
 aud = {t: "a/" + hashlib.md5(t.encode()).hexdigest()[:10] + ".mp3" for t in sorted(texts)}
 # 소리 파일이 없는 문장은 연결하지 않아요 → 앱이 바로 휴대폰 음성으로 읽어 줘요 (--audio로 만들 때는 모두 연결)
 if "--audio" not in sys.argv:
@@ -84,6 +88,7 @@ if "--audio" in sys.argv:
         if n % 25 == 0: print(n, flush=True)
     # sound effects
     def tone(name, spec):
+        if os.path.exists(f"{OUT}/audio_src/{name}.mp3"): return
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", spec, "-ac", "1", "-b:a", "64k", f"{OUT}/audio_src/{name}.mp3"], check=True)
     tone("ok", "aevalsrc='0.35*sin(2*PI*(if(lt(t,0.11),523,784))*t)*exp(-6*mod(t,0.11))':d=0.26")
     tone("no", "aevalsrc='0.3*sin(2*PI*(if(lt(t,0.13),220,175))*t)*exp(-4*mod(t,0.13))':d=0.3")

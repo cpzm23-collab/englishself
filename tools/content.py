@@ -33,6 +33,12 @@ _ex = {r[0]: [s.split(";") for s in r[1:]] for r in _rows("examples.txt")}
 _fm = {r[0]: r[1:4] for r in _rows("forms.txt")}
 _wd = [tuple(r[:5]) + (_sn.get(r[0], []), _ex.get(r[0], []), _fm.get(r[0], [])) for r in _rows("words.txt")]
 W = [(f"v{i//50+1}", f"자주 쓰는 단어 {i//50+1}단계", _wd[i:i+50]) for i in range(0, len(_wd), 50)]
+# 말하기 > 대화 연습 (tools/talk.txt): '## 제목' 아래 줄마다 상대 말|해석|통과 단어|예시 답|예시 답 해석
+T = []
+for _l in (open(_d / "talk.txt", encoding="utf-8") if (_d / "talk.txt").exists() else []):
+    _l = _l.rstrip("\n")
+    if _l.startswith("## "): T.append((_l[3:].strip(), []))
+    elif _l.strip() and not _l.startswith("#"): T[-1][1].append(_l.split("|"))
 
 I = [
  ("i1","하루 생활",[
